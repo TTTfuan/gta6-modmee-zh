@@ -1,0 +1,2947 @@
+# UTF-8. Simplified Chinese pack for the Modmee character editor.
+# Pick it with Settings > Language in the editor (F5), or put language=zh-CN in modmee.ini.
+#name: 简体中文
+A-Z	A-Z
+BODY	身体
+Back of the head	后脑
+Beard and eyebrow colour	胡须与眉毛颜色
+Body	身体
+Body fat (all parts together)	体脂（所有部位一起）
+Browse files	浏览文件
+Build (the body and the clothes together)	体型（身体与衣服一起）
+Butt height	臀部高度
+CHOOSE WHO TO EDIT	选择要编辑的人
+CLEAR	清除
+Cancel	取消
+Category	分类
+Character	角色
+Cheek fullness	脸颊饱满度
+Cheekbone height	颧骨高度
+Cheekbones out	颧骨外扩
+Cheeks	脸颊
+Chin forward	下巴前伸
+Chin height	下巴高度
+Chin size	下巴大小
+Chin width	下巴宽度
+Choose	选择
+Choose a file to apply it to this person.	选择一个文件，应用到这个人身上。
+Clothes	衣服
+Clothes fit	衣服贴合度
+Confirm	确认
+Copy clothes	复制衣服
+Create preview pictures	生成预览图
+Ctrl+C	Ctrl+C
+Ctrl+V	Ctrl+V
+Default	默认
+Del	Del
+Drag	拖动
+Ear height	耳朵高度
+Ear size	耳朵大小
+Ear tips: height	耳尖：高度
+Ear tips: out	耳尖：外扩
+Earlobe size	耳垂大小
+Ears	耳朵
+Ears out	耳朵外扩
+Editing	正在编辑
+Experimental - head from another person	实验性 - 头部取自另一个人
+Eye depth	眼睛深度
+Eye height	眼睛高度
+Eye size	眼睛大小
+Eyes	眼睛
+Eyes apart	两眼间距
+Face	面部
+Getting ready	准备中
+Give it a name	起个名字
+HAIR COLOUR	发色
+Hair	头发
+Hair and beard	头发与胡须
+Hair colour	发色
+Head	头部
+Head and neck	头部与颈部
+Head depth	头部深度
+Head height	头部高度
+Head width	头部宽度
+Height and build	身高与体型
+Import copied file	导入复制的文件
+Iris size	虹膜大小
+Jason	Jason
+Jaw and chin	下颌与下巴
+Jaw forward	下颌前伸
+Jaw length	下颌长度
+Jaw size	下颌大小
+Jaw width	下颌宽度
+Jewellery and accessories	首饰与配件
+Keep	保留
+LBRB	LBRB
+LOADING INTO THE EDITOR	正在进入编辑器
+LOOK	外观
+Lip fullness	嘴唇饱满度
+Lips	嘴唇
+Looking for the clothes worn now ...	正在查找当前穿着的衣服 ...
+Lucia	Lucia
+Makeup and nails	妆容与美甲
+Motion	动作
+Mouth width	嘴巴宽度
+Muscle (all parts together)	肌肉（所有部位一起）
+NOTHING	无
+Neck sides	颈部两侧
+No shared characters in the folder yet.	文件夹里还没有共享的角色。
+No sliders here for this character.	这个角色在这里没有可调项。
+Nobody here fits '	这里没有符合的人 '
+None	无
+Nose	鼻子
+Nose bridge	鼻梁
+Nose length (shorter)	鼻子长度（更短）
+Nose tip height	鼻尖高度
+Nose width	鼻子宽度
+Not clear what these move	不清楚这些会改变什么
+Nothing to set here in this build.	此版本在这里没有可设置项。
+ORIGINAL	原始
+Open shared folder	打开共享文件夹
+Outfits	服装
+People of the world	世界中的人
+People's outfits	他人的服装
+Piece	单件
+Preview unavailable. You are editing Jason directly.	无法预览。你正在直接编辑 Jason。
+Preview unavailable. You are editing Lucia directly.	无法预览。你正在直接编辑 Lucia。
+Pupil size	瞳孔大小
+Put on	穿上
+READY	就绪
+RECENT	最近
+Read everyone once	读取所有人一次
+Remove	移除
+Rename	重命名
+Reset	重置
+Reset everything to the base look	全部重置为基础外观
+Return to Defaults	恢复默认
+Rotate	旋转
+SAVED CHARACTERS	已保存的角色
+Save	保存
+Save current character	保存当前角色
+Save name	保存名称
+Saved characters	已保存的角色
+Saved outfits	已保存的服装
+Search	搜索
+Search characters - just type	搜索角色 - 直接输入
+Search people's outfits, e.g. hitman	搜索他人的服装，例如 hitman
+Search who to edit, e.g. bartender	搜索要编辑的人，例如 bartender
+Search whose look, e.g. bartender	搜索要借用外观的人，例如 bartender
+Select	选择
+Selected	已选择
+Settings	设置
+Shape of the clothes	衣服的形状
+Share	共享
+Shared characters	共享的角色
+Show last export	显示上次导出
+Skin tone	肤色
+Skin warmth	肤色冷暖
+Stop reading everyone	停止读取所有人
+Story characters	剧情角色
+Surprise me	随机来一个
+Surprise me: a random body	随机来一个：随机身体
+Surprise me: a random face shape	随机来一个：随机脸型
+Surprise me: a whole random character	随机来一个：整个随机角色
+Surprise me: everything	随机来一个：全部
+Surprise me: just the look	随机来一个：只要外观
+Switch	切换
+TAKING PICTURES	正在拍照
+Taking card pictures	正在拍摄卡片图
+Taking picture	正在拍照
+Tattoos	纹身
+Teeth	牙齿
+Teeth size	牙齿大小
+The game's own	游戏自带
+The nearest person	最近的人
+The nearest person to you	离你最近的人
+The other way round	反过来
+The whole body	整个身体
+This piece back as made	这一件恢复原样
+Throat (Adam's apple)	喉咙（喉结）
+Tighter or looser around the body.	贴身或宽松。
+To edit someone else instead, use '1  Choose who to edit'.	要改为编辑别人，请用「1  选择要编辑的人」。
+Tools	工具
+WEARING	穿着中
+Wait for the selected character to load before editing their face.	请等所选角色加载完成后再编辑面部。
+Wear	穿戴
+Wet skin	湿润皮肤
+What the people of the game wear (	游戏中的人所穿的 (
+Clothing filter	服装筛选
+Layered clothing	分层穿衣
+Regional muscle	分区肌肉
+Regional fat	分区体脂
+FIND IN F5	搜索编辑器
+Choose nearby adult	选择附近的成年人
+Scan again	再次扫描
+Private preview	私人预览
+Credits	鸣谢
+[X] 	[x] 
+[x] 	[x] 
+A CARD SWITCHES WHO IS IN THE EDITOR. A SAVED CHARACTER IS TRIED ON FIRST: ENTER OR KEEP KEEPS IT, ESC GOES BACK.	卡片会切换编辑器中的人。已保存的角色会先试穿：Enter 或 KEEP 保留，Esc 返回。
+A card switches who is in the editor. A saved character is tried on first: Enter or KEEP keeps it, Esc goes back.	卡片会切换编辑器中的人。已保存的角色会先试穿：Enter 或 KEEP 保留，Esc 返回。
+A CLICK ON A PIECE OR ESC PAUSES. YOUR OUTFIT STAYS EXACTLY AS IT IS.	点击单件或按 Esc 即可暂停。你的服装会保持原样。
+A click on a piece or Esc pauses. Your outfit stays exactly as it is.	点击单件或按 Esc 即可暂停。你的服装会保持原样。
+A LOADED MODULE'S FOLDER	已加载模块的文件夹
+a loaded module's folder	已加载模块的文件夹
+A MAIN CHARACTER	一名主角
+a main character	一名主角
+A PERSON'S LOOK	他人的外观
+A person's look	他人的外观
+A PERSON'S LOOK BRINGS THEIR CLOTHES ALONG NOW.	现在他人的外观会连同衣服一起带上。
+A person's look brings their clothes along now.	现在他人的外观会连同衣服一起带上。
+A PERSON'S LOOK COMES WITHOUT THEIR CLOTHES NOW.	现在他人的外观不带衣服。
+A person's look comes without their clothes now.	现在他人的外观不带衣服。
+A PERSON'S LOOK GOES ONTO LUCIA AND JASON ONLY.	他人的外观只能用在 Lucia 和 Jason 身上。
+A person's look goes onto Lucia and Jason only.	他人的外观只能用在 Lucia 和 Jason 身上。
+A PERSON'S OUTFIT PUTS ON THE CLOTHES THEY WEAR THAT ARE THEIR OWN (NOT IN THE SHOPS). THE REST STAYS AS WORN: NONE ON THE CLOTHES PAGE TAKES A PIECE OFF.	他人的服装会穿上其自有的衣服（商店里没有的）。其余部分保持原样穿着：在衣服页面选「无」即可脱下单件。
+A person's outfit puts on the clothes they wear that are their own (not in the shops). The rest stays as worn: None on the Clothes page takes a piece off.	他人的服装会穿上其自有的衣服（商店里没有的）。其余部分保持原样穿着：在衣服页面选「无」即可脱下单件。
+A RANDOM BODY (AGAIN FOR ANOTHER; UNDO GOES BACK).	随机一个身体（再来一次换一个；Undo 返回）。
+A random body (again for another; Undo goes back).	随机一个身体（再来一次换一个；Undo 返回）。
+A RANDOM FACE SHAPE (AGAIN FOR ANOTHER; UNDO GOES BACK).	随机一个脸型（再来一次换一个；Undo 返回）。
+A random face shape (again for another; Undo goes back).	随机一个脸型（再来一次换一个；Undo 返回）。
+A RANDOM OUTFIT	随机服装
+a random outfit	随机服装
+A WALKING STYLE GOES ONTO LUCIA AND JASON ONLY.	步行风格只能用在 Lucia 和 Jason 身上。
+A walking style goes onto Lucia and Jason only.	步行风格只能用在 Lucia 和 Jason 身上。
+A WOMAN'S GOES ON WOMEN, A MAN'S ON MEN.	女款穿在女性身上，男款穿在男性身上。
+A woman's goes on women, a man's on men.	女款穿在女性身上，男款穿在男性身上。
+ACCESSORIES	配件
+Accessories	配件
+ADD	添加
+Add	添加
+ADD IT NOW	立即添加
+Add it now	立即添加
+ADD THE CURRENT CLOTHES AND ACCESSORIES TO A FREE SLOT. EXISTING OUTFITS STAY UNTOUCHED.	把当前的衣服和配件添加到空闲槽位。已有服装保持不变。
+Add the current clothes and accessories to a free slot. Existing outfits stay untouched.	把当前的衣服和配件添加到空闲槽位。已有服装保持不变。
+ADDITIONAL TERMS	附加条款
+Additional terms	附加条款
+ADJUST	调整
+Adjust	调整
+ADJUST COLOUR AND CHOOSE PREVIEW COLOUR	调整颜色并选择预览颜色
+Adjust colour and choose Preview colour	调整颜色并选择预览颜色
+ADULTS ONLY. STAND BESIDE AN ADULT AND TRY AGAIN.	仅限成年人。请站在成年人旁边再试一次。
+Adults only. Stand beside an adult and try again.	仅限成年人。请站在成年人旁边再试一次。
+ADVANCED	高级
+Advanced	高级
+ALL	全部
+All	全部
+ALL 40 PLACES ARE TAKEN: REMOVE ONE FIRST (SELECT IT, PRESS DELETE).	40 个位置已全部占用：请先移除一个（选中后按 Delete）。
+All 40 places are taken: remove one first (select it, press Delete).	40 个位置已全部占用：请先移除一个（选中后按 Delete）。
+ALL 40 SLOTS OCCUPIED. NO FILES REPLACED.	40 个槽位已全部占用。未替换任何文件。
+All 40 slots occupied. No files replaced.	40 个槽位已全部占用。未替换任何文件。
+ALL CATEGORIES	全部分类
+All categories	全部分类
+ALL CLOTHES	所有衣服
+All clothes	所有衣服
+ALL CLOTHES. OTHER CUTS MAY CLIP.	所有衣服。其他剪裁可能会穿模。
+All clothes. Other cuts may clip.	所有衣服。其他剪裁可能会穿模。
+ALL HAIR	所有头发
+All hair	所有头发
+ALL ITEMS	所有物品
+All items	所有物品
+ALL MASK FITS ARE SHOWN. SEARCH MASCOT FOR ANIMAL HEADS. FIT VARIES BY BODY.	显示所有面具版本。搜索 Mascot 可找到动物头套。贴合度因身体而异。
+All mask fits are shown. Search Mascot for animal heads. Fit varies by body.	显示所有面具版本。搜索 Mascot 可找到动物头套。贴合度因身体而异。
+ALL PIECES	所有单件
+All pieces	所有单件
+ALL SAVED LOOKS	所有已保存外观
+All saved looks	所有已保存外观
+ALL SECTIONS LOCKED. CHANGE LOCKS ON SAVED.	所有分区已锁定。可在「已保存」中更改锁定。
+All sections locked. Change locks on Saved.	所有分区已锁定。可在「已保存」中更改锁定。
+ALL SECTIONS UNLOCKED.	所有分区已解锁。
+All sections unlocked.	所有分区已解锁。
+ALLOW	允许
+Allow	允许
+ALREADY IN THE GTA WARDROBE.	已在 GTA 衣柜中。
+Already in the GTA wardrobe.	已在 GTA 衣柜中。
+ALTERATIONS	修改
+Alterations	修改
+AN IMPORT IS STILL ON ITS WAY: ONE AT A TIME.	有一个导入仍在进行中：一次只能导入一个。
+An import is still on its way: one at a time.	有一个导入仍在进行中：一次只能导入一个。
+ANATOMY	身体构造
+Anatomy	身体构造
+ANKLE	脚踝
+Ankle	脚踝
+ANKLE, LEFT BACK	脚踝，左后侧
+Ankle, left back	脚踝，左后侧
+ANKLE, LEFT OUTER	脚踝，左外侧
+Ankle, left outer	脚踝，左外侧
+ANKLE, RIGHT OUTER	脚踝，右外侧
+Ankle, right outer	脚踝，右外侧
+ANOTHER CHARACTER: THIS ONE HAS THEIR OWN SETTINGS.	另一个角色：这一个有自己的设置。
+Another character: this one has their own settings.	另一个角色：这一个有自己的设置。
+ANOTHER PERSON'S LOOK GOES ONTO LUCIA AND JASON ONLY.	他人的外观只能用在 Lucia 和 Jason 身上。
+Another person's look goes onto Lucia and Jason only.	他人的外观只能用在 Lucia 和 Jason 身上。
+ANOTHER PROGRAM HOLDS YOUR SAVED SETTINGS. SAVING IS TRIED AGAIN IN FIVE SECONDS.	另一个程序正在占用你的已保存设置。将在五秒后重试保存。
+Another program holds your saved settings. Saving is tried again in five seconds.	另一个程序正在占用你的已保存设置。将在五秒后重试保存。
+ANTISOCIAL/HATEFUL ACTS	反社会/仇恨行为
+Antisocial/hateful acts	反社会/仇恨行为
+ANY AGE	任意年龄
+Any age	任意年龄
+any age	任意年龄
+ANY SKIN	任意肤色
+Any skin	任意肤色
+any skin	任意皮肤
+APPLY BODY	应用身体
+Apply body	应用身体
+APPLY TO THE IRISES	应用到虹膜
+Apply to the irises	应用到虹膜
+AREA	区域
+Area	区域
+ARM	手臂
+Arm	手臂
+ARM LENGTH	手臂长度
+Arm length	手臂长度
+ARM SLEEVE, LEFT	手臂袖套，左侧
+Arm sleeve, left	手臂袖套，左侧
+ARM SLEEVE, RIGHT	手臂袖套，右侧
+Arm sleeve, right	手臂袖套，右侧
+ARMPIT	腋下
+Armpit	腋下
+ARMS	双臂
+Arms	双臂
+ARMS AND SHOULDERS	手臂与肩膀
+Arms and shoulders	手臂与肩膀
+ARROWS CHOOSE   ENTER: TRY ON, AGAIN: KEEP   MENU OR PAD X: MORE   ESC: BACK   TYPE A NAME: FIND A PERSON'S OUTFIT   F5 CLOSE	方向键选择   Enter：试穿，再按：保留   Menu 或手柄 X：更多   Esc：返回   输入名称：查找他人的服装   F5 关闭
+Arrows choose   Enter: try on, again: keep   Menu or pad X: more   Esc: back   Type a name: find a person's outfit   F5 close	方向键选择   Enter：试穿，再按：保留   Menu 或手柄 X：更多   Esc：返回   输入名称：查找他人的服装   F5 关闭
+AS IS	原样
+as is	原样
+AS MADE	制作原样
+as made	制作原样
+AS MEASURED	按实测
+As measured	按实测
+AS THE BODY	随身体
+As the body	随身体
+AS THE GAME HAS IT	游戏自带样式
+as the game has it	游戏自带样式
+ATHLETIC	运动型
+Athletic	运动型
+ATTRIBUTION	署名
+Attribution	署名
+AUTO	自动
+Auto	自动
+AUTO-FIT LAYERS UP TO 4 EXTRA PIECES. MORE LAYERS CAN LOWER FPS.	自动叠穿最多 4 件额外单件。更多层数可能降低 FPS。
+Auto-fit layers up to 4 extra pieces. More layers can lower FPS.	自动叠穿最多 4 件额外单件。更多层数可能降低 FPS。
+AUTO-RIG UNSKINNED	自动绑定未蒙皮模型
+Auto-rig unskinned	自动绑定未蒙皮模型
+AVA-PRIVATE-TTPF	ava-private-ttPF
+ava-private-ttPF	ava-private-ttPF
+AVATAR	虚拟形象
+Avatar	虚拟形象
+AVATAR USE	虚拟形象用途
+Avatar use	虚拟形象用途
+BACK	返回
+Back	背部
+BACK FAT	背部脂肪
+Back fat	背部脂肪
+BACK FAT: LESS	背部脂肪：更少
+Back fat: less	背部脂肪：更少
+BACK FAT: MORE	背部脂肪：更多
+Back fat: more	背部脂肪：更多
+BACK MUSCLE	背部肌肉
+Back muscle	背部肌肉
+BACK OF THE HEAD	后脑
+BACK OF THE NECK	后颈
+Back of the neck	后颈
+BACK OF THE THIGH	大腿后侧
+Back of the thigh	大腿后侧
+BACK TO CHARACTERS	返回角色
+Back to characters	返回角色
+BACK TO CLOTHES	返回衣服页
+Back to Clothes	返回衣服页
+BACK TO ITEMS	返回物品
+Back to items	返回物品
+BACK TO LOOKS	返回外观
+Back to looks	返回外观
+BACK TO MESHES	返回网格
+Back to meshes	返回网格
+BACK TO OUTFITS	返回服装
+Back to outfits	返回服装
+BACK TO SAVED NPCS	返回已保存 NPC
+Back to saved NPCs	返回已保存 NPC
+BACK TO THE FIT	返回贴合
+Back to the fit	返回贴合
+BACK TO THE WARDROBE	返回衣柜
+Back to the wardrobe	返回衣柜
+BACKUP FAILED. DRAFT KEPT IN MEMORY. CHECK MODMEE_SAVED AND RETRY SAVE.	备份失败。草稿已保留在内存中。请检查 modmee_saved，然后重试保存。
+Backup failed. Draft kept in memory. Check modmee_saved and retry Save.	备份失败。草稿已保留在内存中。请检查 modmee_saved，然后重试保存。
+BACKUP STILL UNAVAILABLE. CHECK SPACE AND WRITE ACCESS.	备份仍不可用。请检查空间与写入权限。
+Backup still unavailable. Check space and write access.	备份仍不可用。请检查空间与写入权限。
+BACKUPS WRITTEN. OPEN RECOVERY COPIES.	备份已写入。请打开恢复副本。
+Backups written. Open Recovery copies.	备份已写入。请打开恢复副本。
+BAG	包
+Bag	包
+BAGS	包
+Bags	包
+BASE	基础
+Base	基础
+BEARD AND BROWS	胡须与眉毛
+Beard and brows	胡须与眉毛
+BEARD AND EYEBROW COLOUR	胡须与眉毛颜色
+BEARD AND EYEBROWS	胡须与眉毛
+Beard and eyebrows	胡须与眉毛
+beard and eyebrows	胡须与眉毛
+BEFORE F5	F5 之前
+Before F5	F5 之前
+BEFORE YOUR CHANGES (LET GO TO SEE THEM AGAIN).	你的修改之前（松开即可重新看到）。
+Before your changes (let go to see them again).	你的修改之前（松开即可重新看到）。
+BELLY	腹部
+Belly	腹部
+BELLY & WAIST	腹部与腰部
+Belly & waist	腹部与腰部
+BELLY AND WAIST	腹部与腰部
+Belly and waist	腹部与腰部
+BELLY FAT	腹部脂肪
+Belly fat	腹部脂肪
+BELLY FAT: LESS	腹部脂肪：更少
+Belly fat: less	腹部脂肪：更少
+BELLY FAT: MORE	腹部脂肪：更多
+Belly fat: more	腹部脂肪：更多
+BELLY MUSCLE	腹部肌肉
+Belly muscle	腹部肌肉
+BELLY ROUNDNESS	腹部圆度
+Belly roundness	腹部圆度
+BICEPS	肱二头肌
+Biceps	肱二头肌
+BICEPS MUSCLE	肱二头肌
+Biceps muscle	肱二头肌
+BIKINI BOTTOMS & LEGGINGS	比基尼下装与打底裤
+Bikini Bottoms & Leggings	比基尼下装与打底裤
+BLACK	黑色
+Black	黑色
+BLUE	蓝色
+Blue	蓝色
+BODY AND SKIN	身体与皮肤
+Body and skin	身体与皮肤
+BODY ARMOR	防弹衣
+Body Armor	防弹衣
+BODY DOTS ARE ON: GRAB A DOT AND DRAG. HOLD SHIFT FOR A DOT'S OTHER CONTROLS. RIGHT-CLICK RESETS A DOT.	身体圆点已开启：抓住圆点拖动。按住 Shift 可见圆点的其他控制。右键点击可重置圆点。
+Body dots are on: grab a dot and drag. Hold Shift for a dot's other controls. Right-click resets a dot.	身体圆点已开启：抓住圆点拖动。按住 Shift 可见圆点的其他控制。右键点击可重置圆点。
+BODY FAT (ALL PARTS TOGETHER)	体脂（所有部位一起）
+BODY PRESET OR HEAD UNAVAILABLE. CURRENT CHARACTER UNCHANGED.	身体预设或头部不可用。当前角色未更改。
+Body preset or head unavailable. Current character unchanged.	身体预设或头部不可用。当前角色未更改。
+BODY PRESET UNAVAILABLE.	身体预设不可用。
+Body preset unavailable.	身体预设不可用。
+BODY PRESET: ROLLBACK UNVERIFIED. CHECK YOUR OUTFIT.	身体预设：回滚未经验证。请检查你的服装。
+Body preset: rollback unverified. Check your outfit.	身体预设：回滚未经验证。请检查你的服装。
+BODY PRESETS	身体预设
+Body presets	身体预设
+BODY REPAIR QUEUED. CLOSE THE EDITOR AND WAIT IN FREE ROAM BEFORE SAVING IN A NEW SLOT.	身体修复已排队。请关闭编辑器，在自由模式中等待，然后再保存到新槽位。
+Body repair queued. Close the editor and wait in free roam before saving in a new slot.	身体修复已排队。请关闭编辑器，在自由模式中等待，然后再保存到新槽位。
+BODY SELECTED. CTRL+Z TO UNDO.	已选择身体。Ctrl+Z 撤销。
+Body selected. Ctrl+Z to undo.	已选择身体。Ctrl+Z 撤销。
+BODY TO HEAD	身体到头部
+Body to head	身体到头部
+BODYBUILDER	健美型
+Bodybuilder	健美型
+BODYSUIT	连体衣
+Bodysuit	连体衣
+BODYSUITS	连体衣
+Bodysuits	连体衣
+BODYSUITS & SWIMSUITS	连体衣与泳衣
+Bodysuits & Swimsuits	连体衣与泳衣
+BONE MISSING	骨骼缺失
+Bone missing	骨骼缺失
+BONE PROPORTIONS	骨骼比例
+Bone proportions	骨骼比例
+BOTH	两者
+Both	两者
+BOTH LEADS	两位主角
+Both leads	两位主角
+BOTTOM	下装
+BOTTOMS	下装
+Bottoms	下装
+BOUNCE OFF FIRST (IT KEEPS THE BODY MOVING); ABOUT 8 MIN, STAND STILL	先把弹跳关掉（它会让身体一直晃动）；大约 8 分钟，保持站立不动
+Bounce off first (it keeps the body moving); about 8 min, stand still	先把弹跳关掉（它会让身体一直晃动）；大约 8 分钟，保持站立不动
+BOUNCE SETTLING	弹跳回稳
+Bounce settling	弹跳回稳
+BOUNCE SOFTNESS	弹跳柔软度
+Bounce softness	弹跳柔软度
+BRA	文胸
+Bra	文胸
+BRACELETS	手链
+Bracelets	手链
+BRAS	文胸
+Bras	文胸
+BRAS & BIKINI TOPS	文胸与比基尼上装
+Bras & Bikini Tops	文胸与比基尼上装
+BREAST	胸部
+Breast	胸部
+BREAST BOUNCE	胸部弹跳
+Breast bounce	胸部弹跳
+BREAST HEIGHT	胸部高度
+Breast height	胸部高度
+BREAST SIZE	胸部大小
+Breast size	胸部大小
+BREASTS	乳房
+Breasts	乳房
+BREASTS APART	两乳间距
+Breasts apart	两乳间距
+BREASTS: BIGGER	乳房：更大
+Breasts: bigger	乳房：更大
+BREASTS: CLOSER TOGETHER	乳房：更靠拢
+Breasts: closer together	乳房：更靠拢
+BREASTS: FURTHER APART	乳房：更分开
+Breasts: further apart	乳房：更分开
+BREASTS: HIGHER	乳房：更高
+Breasts: higher	乳房：更高
+BREASTS: LESS ROUND	乳房：更不圆润
+Breasts: less round	乳房：更不圆润
+BREASTS: LOWER	乳房：更低
+Breasts: lower	乳房：更低
+BREASTS: ROUND AND HIGH-SET	乳房：圆润且位置偏高
+Breasts: round and high-set	乳房：圆润且位置偏高
+BREASTS: SMALLER	乳房：更小
+Breasts: smaller	乳房：更小
+BROW COLOUR	眉毛颜色
+brow colour	眉毛颜色
+BROWSE FILES	浏览文件
+BROWSE MODELS	浏览模型
+Browse Models	浏览模型
+BROWSE OUTFITS	浏览服装
+Browse outfits	浏览服装
+BROWSE, CAPTURE OR IMPORT	浏览、拍摄或导入
+Browse, capture or import	浏览、拍摄或导入
+BUILD (THE BODY AND THE CLOTHES TOGETHER)	体型（身体与衣服一起）
+BUILD ITS KIT NOW	现在构建它的套件
+Build its kit now	现在构建它的套件
+BUILDS ITS KIT FIRST	先构建它的套件
+Builds its kit first	先构建它的套件
+BUST OF THE CLOTHES	衣服的胸围
+Bust of the clothes	衣服的胸围
+BUTT	臀部
+Butt	臀部
+BUTT BOUNCE	臀部弹跳
+Butt bounce	臀部弹跳
+BUTT FAT	臀部脂肪
+Butt fat	臀部脂肪
+BUTT FAT: LESS	臀部脂肪：更少
+Butt fat: less	臀部脂肪：更少
+BUTT FAT: MORE	臀部脂肪：更多
+Butt fat: more	臀部脂肪：更多
+BUTT HEIGHT	臀部高度
+BUTT MUSCLE	臀部肌肉
+Butt muscle	臀部肌肉
+BUTT SIZE	臀部大小
+Butt size	臀部大小
+CALF	小腿
+Calf	小腿
+CALVES FAT	小腿脂肪
+Calves fat	小腿脂肪
+CALVES FAT: LESS	小腿脂肪：更少
+Calves fat: less	小腿脂肪：更少
+CALVES FAT: MORE	小腿脂肪：更多
+Calves fat: more	小腿脂肪：更多
+CALVES MUSCLE	小腿肌肉
+Calves muscle	小腿肌肉
+CAMERA  	镜头  
+Camera  	镜头  
+CAMERA HINT / 4 M	镜头提示 / 4 米
+Camera hint / 4 m	镜头提示 / 4 米
+CAMERA HINT ONLY. WALLS AND PEOPLE MAY BLOCK THE VIEW.	仅镜头提示。墙壁和人物可能会挡住视线。
+Camera hint only. Walls and people may block the view.	仅镜头提示。墙壁和人物可能会挡住视线。
+CAN BE PUT BACK THIS SESSION	本次会话内可重新穿上
+Can be put back this session	本次会话内可重新穿上
+CANCEL	取消
+CANCEL   ESC	取消   Esc
+Cancel   Esc	取消   Esc
+CANCEL PREVIEW	取消预览
+Cancel preview	取消预览
+CANCELLED THE FACE PREVIEW.	已取消面部预览。
+Cancelled the face preview.	已取消面部预览。
+CANCELLED.	已取消。
+Cancelled.	已取消。
+CANNOT BACK UP PREVIOUS WORLD PRESET. APPLY CANCELLED.	无法备份先前的世界预设。已取消应用。
+Cannot back up previous world preset. Apply cancelled.	无法备份先前的世界预设。已取消应用。
+CANNOT EXPORT AN INCOMPLETE CHARACTER.	无法导出不完整的角色。
+Cannot export an incomplete character.	无法导出不完整的角色。
+CANNOT IMPORT LEGACY NPC. CHECK FILE, ADULT ELIGIBILITY AND LOCAL STORAGE.	无法导入旧版 NPC。请检查文件、成人资格与本地存储。
+Cannot import legacy NPC. Check file, adult eligibility and local storage.	无法导入旧版 NPC。请检查文件、成人资格与本地存储。
+CANNOT MAKE RECOVERY COPY. CHECK FREE SPACE AND MODMEE_SAVED PERMISSIONS. NOTHING REPLACED.	无法创建恢复副本。请检查剩余空间与 modmee_saved 权限。未替换任何内容。
+Cannot make recovery copy. Check free space and modmee_saved permissions. Nothing replaced.	无法创建恢复副本。请检查剩余空间与 modmee_saved 权限。未替换任何内容。
+CANNOT MEASURE NOW: PUT THE CHARACTER'S OWN LOOK ON FIRST.	现在无法测量：请先穿上角色自己的外观。
+Cannot measure now: put the character's own look on first.	现在无法测量：请先穿上角色自己的外观。
+CANNOT MEASURE NOW: THE BODY HAS NO CONTROLS.	现在无法测量：该身体没有控制项。
+Cannot measure now: the body has no controls.	现在无法测量：该身体没有控制项。
+CANNOT MEASURE NOW: THE BODY'S SKELETON DID NOT OPEN.	现在无法测量：该身体的骨架未能打开。
+Cannot measure now: the body's skeleton did not open.	现在无法测量：该身体的骨架未能打开。
+CANNOT MEASURE NOW: THE BONES' NAMES DID NOT READ.	现在无法测量：未能读取骨骼名称。
+Cannot measure now: the bones' names did not read.	现在无法测量：未能读取骨骼名称。
+CANNOT READ SHAPE FOLDER. PREVIOUS LIST KEPT.	无法读取形状文件夹。已保留之前的列表。
+Cannot read shape folder. Previous list kept.	无法读取形状文件夹。已保留之前的列表。
+CANNOT RENAME AN INCOMPLETE CHARACTER.	无法重命名不完整的角色。
+Cannot rename an incomplete character.	无法重命名不完整的角色。
+CANNOT SAVE PRIVATE COPY. CHECK ADULT ELIGIBILITY, SPACE AND MODMEE_SAVED ACCESS. SOURCE KEPT.	无法保存私人副本。请检查成人资格、空间与 modmee_saved 访问权限。源文件已保留。
+Cannot save private copy. Check adult eligibility, space and modmee_saved access. Source kept.	无法保存私人副本。请检查成人资格、空间与 modmee_saved 访问权限。源文件已保留。
+CANNOT VERIFY THIS PERSON'S OUTFIT. NOTHING CHANGED.	无法验证此人的服装。未做任何更改。
+Cannot verify this person's outfit. Nothing changed.	无法验证此人的服装。未做任何更改。
+CAPTURE NEAREST ADULT	捕捉最近的成年人
+Capture nearest adult	捕捉最近的成年人
+CARDS ON SCREEN FIRST, THEN THE ONES AROUND THEM. SCROLLING IS FINE.	先处理屏幕上的卡片，再处理其周围的卡片。滚动页面也没问题。
+Cards on screen first, then the ones around them. Scrolling is fine.	先处理屏幕上的卡片，再处理其周围的卡片。滚动页面也没问题。
+CASUAL	休闲
+Casual	休闲
+CATEGORY	分类
+CC ATTRIBUTION	CC 署名
+CC Attribution	CC 署名
+CC ATTRIBUTION-NONCOMMERCIAL	CC 署名-非商业性
+CC Attribution-NonCommercial	CC 署名-非商业性
+CC ATTRIBUTION-NONCOMMERCIAL-SHAREALIKE	CC 署名-非商业性-相同方式共享
+CC Attribution-NonCommercial-ShareAlike	CC 署名-非商业性-相同方式共享
+CC ATTRIBUTION-SHAREALIKE	CC 署名-相同方式共享
+CC Attribution-ShareAlike	CC 署名-相同方式共享
+CC0 PUBLIC DOMAIN	CC0 公共领域
+CC0 Public Domain	CC0 公共领域
+CENTRE	居中
+Centre	居中
+CHANGE	更改
+Change	更改
+CHARACTER	角色
+CHARACTER OR PREVIEW CHANGED. REVIEW AGAIN.	角色或预览已更改。请重新检查。
+Character or preview changed. Review again.	角色或预览已更改。请重新检查。
+CHARACTERS	角色
+Characters	角色
+CHECK & PLAY 	检查并游玩 
+Check & play 	检查并游玩 
+CHECK FILES	检查文件
+Check files	检查文件
+CHECK THE LIVE AND STORED BODY. BACKS UP DAMAGED APPEARANCE BEFORE REPAIR.	检查实时与已存档的身体。修复前会备份损坏的外观。
+Check the live and stored body. Backs up damaged appearance before repair.	检查实时与已存档的身体。修复前会备份损坏的外观。
+CHECK YOUR GTA WARDROBE. ANOTHER SAVE IS BLOCKED AFTER AN UNVERIFIED WRITE.	请检查你的 GTA 衣柜。未经验证的写入后，将阻止再次保存。
+Check your GTA wardrobe. Another save is blocked after an unverified write.	请检查你的 GTA 衣柜。未经验证的写入后，将阻止再次保存。
+CHECKING APPEARANCE ...	正在检查外观 ...
+Checking appearance ...	正在检查外观 ...
+CHECKING COMPATIBLE ADULTS...	正在检查符合条件的成年人...
+Checking compatible adults...	正在检查符合条件的成年人...
+CHECKING LAYERS BEFORE APPLYING. CLOSE AGAIN TO SKIP THE WAIT.	应用前正在检查分层。再次关闭即可跳过等待。
+Checking layers before applying. Close again to skip the wait.	应用前正在检查分层。再次关闭即可跳过等待。
+CHECKING THE COLOUR LAYERS ON THIS ITEM...	正在检查此物品的颜色图层...
+Checking the colour layers on this item...	正在检查此物品的颜色图层...
+CHECKING THE SELECTED PERSON.	正在检查所选的人。
+Checking the selected person.	正在检查所选的人。
+CHECKING THE WRIST PREVIEW AGAIN.	正在重新检查手腕预览。
+Checking the wrist preview again.	正在重新检查手腕预览。
+CHEEK FULLNESS	脸颊饱满度
+CHEEKBONE HEIGHT	颧骨高度
+CHEEKBONES OUT	颧骨外扩
+CHEEKS	脸颊
+CHEST	胸部
+Chest	胸部
+CHEST FAT	胸部脂肪
+Chest fat	胸部脂肪
+CHEST FAT: LESS	胸部脂肪：更少
+Chest fat: less	胸部脂肪：更少
+CHEST FAT: MORE	胸部脂肪：更多
+Chest fat: more	胸部脂肪：更多
+CHEST HAIR	胸毛
+Chest Hair	胸毛
+CHEST HEIGHT	胸部高度
+Chest height	胸部高度
+CHEST MUSCLE	胸部肌肉
+Chest muscle	胸部肌肉
+CHEST, CENTRE	胸部，中央
+Chest, centre	胸部，中央
+CHEST, LEFT	胸部，左侧
+Chest, left	胸部，左侧
+CHEST, RIGHT	胸部，右侧
+Chest, right	胸部，右侧
+CHEST: HIGHER	胸部：更高
+Chest: higher	胸部：更高
+CHEST: LOWER	胸部：更低
+Chest: lower	胸部：更低
+CHIN FORWARD	下巴前伸
+CHIN HEIGHT	下巴高度
+CHIN SIZE	下巴大小
+CHIN WIDTH	下巴宽度
+CHOOSE	选择
+CHOOSE A BASE COLOUR OR WAIT FOR THE HAIR TO LOAD.	选择一个基础颜色，或等待头发加载。
+Choose a base colour or wait for the hair to load.	选择一个基础颜色，或等待头发加载。
+CHOOSE A CHARACTER FILE	选择一个角色文件
+Choose a character file	选择一个角色文件
+CHOOSE A CHARACTER TO REPLACE	选择要替换的角色
+Choose a character to replace	选择要替换的角色
+CHOOSE A FILE TO APPLY IT TO THIS PERSON.	选择一个文件，应用到这个人身上。
+CHOOSE A FILE...	选择一个文件...
+Choose a file...	选择一个文件...
+CHOOSE A FOLDER OF DECODED GAME FILES	选择一个存放已解码游戏文件的文件夹
+Choose a folder of decoded game files	选择一个存放已解码游戏文件的文件夹
+CHOOSE A GARMENT FILE	选择一个服装文件
+Choose a garment file	选择一个服装文件
+CHOOSE A HEAD AND BODY TOGETHER	同时选择头部与身体
+Choose a head and body together	同时选择头部与身体
+CHOOSE A HEAD THAT MATCHES THE CURRENT BODY'S SEX.	选择与当前身体性别匹配的头部。
+Choose a head that matches the current body's sex.	选择与当前身体性别匹配的头部。
+CHOOSE A LOOK TO REVIEW   ENTER SELECT   UNDO REVERTS A TRY-ON	选择要查看的外观   Enter 选择   Undo 撤销试穿
+Choose a look to review   Enter select   Undo reverts a try-on	选择要查看的外观   Enter 选择   Undo 撤销试穿
+CHOOSE A MODEL TO LIST EVERY OUTFIT. FACES MAY VARY WITHIN ONE OUTFIT.	选择一个模型以列出全部服装。同一套服装内的面部可能有所差异。
+Choose a model to list every outfit. Faces may vary within one outfit.	选择一个模型以列出全部服装。同一套服装内的面部可能有所差异。
+CHOOSE A NAMED ITEM IN ALL PIECES AND PRESS ENTER TO SEE ITS GAME PRESETS.	在「所有单件」中选择一个具名物品，然后按 Enter 查看其游戏预设。
+Choose a named item in All pieces and press Enter to see its game presets.	在「所有单件」中选择一个具名物品，然后按 Enter 查看其游戏预设。
+CHOOSE A READY FACE, FIT OR BODY SLIDER.	选择现成的面部、贴合或身体滑块。
+Choose a ready face, fit or body slider.	选择现成的面部、贴合或身体滑块。
+CHOOSE ALL BUT BODIES	选择除身体以外的全部
+Choose all but bodies	选择除身体以外的全部
+CHOOSE AN AVAILABLE CHARACTER.	选择一个可用的角色。
+Choose an available character.	选择一个可用的角色。
+CHOOSE AN OUTFIT TO REVIEW   ENTER SELECT   UNDO REVERTS A TRY-ON	选择要查看的服装   Enter 选择   Undo 撤销试穿
+Choose an outfit to review   Enter select   Undo reverts a try-on	选择要查看的服装   Enter 选择   Undo 撤销试穿
+CHOOSE AT LEAST ONE MESH.	至少选择一个网格。
+Choose at least one mesh.	至少选择一个网格。
+CHOOSE NEARBY ADULT	选择附近的成年人
+CHOOSE SOMEONE ELSE FROM THE LIST	从列表中选择其他人
+Choose someone else from the list	从列表中选择其他人
+CHOOSE THE GAME FOLDER	选择游戏文件夹
+Choose the game folder	选择游戏文件夹
+CHOOSE WHAT TO IMPORT   ENTER SELECT	选择要导入的内容   Enter 选择
+Choose what to import   Enter select	选择要导入的内容   Enter 选择
+CHOOSE WHAT TO SAVE AS A FILE   ENTER SELECT	选择要保存为文件的内容   Enter 选择
+Choose what to save as a file   Enter select	选择要保存为文件的内容   Enter 选择
+Choose who to edit	选择要编辑的人
+CHOOSE YOUR VICERPF.EXE	选择你的 vicerpf.exe
+Choose your vicerpf.exe	选择你的 vicerpf.exe
+CHOPPY MULLET FITTED FOR THIS SESSION.	已为本会话适配「碎狼尾」。
+Choppy Mullet fitted for this session.	已为本会话适配「碎狼尾」。
+CLASSIC	经典
+Classic	经典
+Clear	清除
+CLEAR HAIR PICK	清除头发选择
+Clear hair pick	清除头发选择
+CLEAVAGE	乳沟
+Cleavage	乳沟
+CLEAVAGE: LESS	乳沟：更少
+Cleavage: less	乳沟：更少
+CLEAVAGE: MORE	乳沟：更多
+Cleavage: more	乳沟：更多
+CLICK	点击
+Click	点击
+CLICK TO STOP, OR PRESS ESC OR B	点击停止，或按 Esc 或 B
+Click to stop, or press Esc or B	点击停止，或按 Esc 或 B
+CLICK TO TRY ON. CLICK AGAIN OR PRESS ENTER TO KEEP. CLOSE F5 TO APPLY.	点击试穿。再点一次或按 Enter 保留。关闭 F5 即可应用。
+Click to try on. Click again or press Enter to keep. Close F5 to apply.	点击试穿。再点一次或按 Enter 保留。关闭 F5 即可应用。
+CLOSE	关闭
+Close	关闭
+CLOSE   ESC	关闭   Esc
+Close   Esc	关闭   Esc
+CLOSE F5 TO ADD IT. ITS CARD IS CHOSEN WHEN YOU OPEN F5 AGAIN.	关闭 F5 即可添加。再次打开 F5 时会选中它的卡片。
+Close F5 to add it. Its card is chosen when you open F5 again.	关闭 F5 即可添加。再次打开 F5 时会选中它的卡片。
+CLOSE F5 TO PUT IT ON	关闭 F5 即可穿上
+Close F5 to put it on	关闭 F5 即可穿上
+CLOSE MORE	收起
+Close more	再近一点
+CLOTHES	衣服
+CLOTHES AND ACCESSORIES THE LOOK DOES NOT HAVE COME OFF.	外观中没有的衣服和配件会脱下。
+Clothes and accessories the look does not have come off.	外观中没有的衣服和配件会脱下。
+CLOTHES AT THE CHEST	胸部的衣服
+Clothes at the chest	胸部的衣服
+CLOTHES AT THE HIPS	髋部的衣服
+Clothes at the hips	髋部的衣服
+CLOTHES AT THE LEGS	腿部的衣服
+Clothes at the legs	腿部的衣服
+CLOTHES AT THE SHOULDERS AND NECK	肩颈的衣服
+Clothes at the shoulders and neck	肩颈的衣服
+CLOTHES AT THE WAIST	腰部的衣服
+Clothes at the waist	腰部的衣服
+CLOTHES FIT	衣服贴合度
+CLOTHES PAGE, OUTFITS	衣服页面，服装
+Clothes page, Outfits	衣服页面，服装
+CLOTHING	服装
+Clothing	服装
+CLOTHING FILTER	服装筛选
+CLOTHING FIT	衣服贴合度
+Clothing fit	衣服贴合度
+CLOTHING FIT: LAYERED, SAVED IN MODMEE.INI	衣服贴合度：分层穿衣，保存在 modmee.ini 中
+Clothing fit: Layered, saved in modmee.ini	衣服贴合度：分层穿衣，保存在 modmee.ini 中
+COLLAPSE	折叠
+Collapse	折叠
+COLLARBONE	锁骨
+Collarbone	锁骨
+COLLARBONE, CENTRE	锁骨，中央
+Collarbone, centre	锁骨，中央
+COLOUR ESTIMATES USE THE SELECTED HEAD. CHECK NECK FIT IN PREVIEW.	颜色估算使用所选头部。请在预览中检查颈部贴合。
+Colour estimates use the selected head. Check neck fit in preview.	颜色估算使用所选头部。请在预览中检查颈部贴合。
+COLOUR ESTIMATES USE THE STOCK TORSO. CHECK NECK FIT IN PREVIEW.	颜色估算使用原版躯干。请在预览中检查颈部贴合。
+Colour estimates use the stock torso. Check neck fit in preview.	颜色估算使用原版躯干。请在预览中检查颈部贴合。
+COLOURS & PATTERNS	颜色与图案
+Colours & patterns	颜色与图案
+COLOURS SENT. CHECK THE EXPORT TOOL FOR THE OUTPUT FILE.	颜色已发送。请到导出工具中查看输出文件。
+Colours sent. Check the export tool for the output file.	颜色已发送。请到导出工具中查看输出文件。
+COMPACT	紧凑
+Compact	紧凑
+CONFIRM	确认
+CONFIRM GTA WARDROBE SAVE	确认保存到 GTA 衣柜
+Confirm GTA wardrobe save	确认保存到 GTA 衣柜
+CONFIRM WITHIN 6 SECONDS. CHANGING THE OUTFIT CANCELS. CUSTOM DYES AND BODY EDITS STAY IN MODMEE.	请在 6 秒内确认。更换服装会取消操作。自定义染色与身体修改保留在 Modmee 中。
+Confirm within 6 seconds. Changing the outfit cancels. Custom dyes and body edits stay in Modmee.	请在 6 秒内确认。更换服装会取消操作。自定义染色与身体修改保留在 Modmee 中。
+CONFIRM YOU MAY ADAPT THIS WHOLE MODEL FOR GAMEPLAY. EXISTING SLOTS STAY INTACT.	请确认你可以将整个模型改编用于游戏。现有槽位保持不变。
+Confirm you may adapt this whole model for gameplay. Existing slots stay intact.	请确认你可以将整个模型改编用于游戏。现有槽位保持不变。
+CONFIRMATION EXPIRED OR CHANGED. CHECK THE SLOT AGAIN.	确认已过期或已更改。请重新检查该槽位。
+Confirmation expired or changed. Check the slot again.	确认已过期或已更改。请重新检查该槽位。
+CONFLICTING OR UNAVAILABLE GARMENTS. CURRENT CLOTHES KEPT.	服装有冲突或不可用。已保留当前衣服。
+Conflicting or unavailable garments. Current clothes kept.	服装有冲突或不可用。已保留当前衣服。
+COPIED FILE. 	已复制文件。 
+Copied file. 	已复制文件。 
+COPY CLOTHES	复制衣服
+COPY EVERYTHING	复制全部
+Copy everything	复制全部
+COPY FACE	复制面部
+Copy face	复制面部
+COPY JOB	复制任务
+copy job	复制任务
+COPY MADE	已创建副本
+Copy made	已创建副本
+COPY ONE LOCAL .TXT, .MMNPC OR .MMCHAR FILE IN EXPLORER, THEN CTRL+V.	在资源管理器中复制一个本地 .txt、.mmnpc 或 .mmchar 文件，然后 Ctrl+V。
+Copy one local .txt, .mmnpc or .mmchar file in Explorer, then Ctrl+V.	在资源管理器中复制一个本地 .txt、.mmnpc 或 .mmchar 文件，然后 Ctrl+V。
+COPY ONE SHORT LINE OF TEXT TO USE AS A NAME.	复制一行简短文本作为名称。
+Copy one short line of text to use as a name.	复制一行简短文本作为名称。
+COPY ONLY	仅复制
+Copy only	仅复制
+COPY TO A FREE PLACE 1-60	复制到空闲位置 1-60
+Copy to a free place 1-60	复制到空闲位置 1-60
+COPYING A PART OF A PERSON GOES ONTO LUCIA AND JASON ONLY.	复制某个人的局部只能用在 Lucia 和 Jason 身上。
+Copying a part of a person goes onto Lucia and Jason only.	复制某个人的局部只能用在 Lucia 和 Jason 身上。
+CORPORATE USE	企业用途
+Corporate use	企业用途
+COSMETICS	化妆品
+Cosmetics	化妆品
+COULD NOT CONFIRM THAT PERSON. STAND BESIDE THEM AND TRY AGAIN.	无法确认那个人。请站在其旁边再试一次。
+Could not confirm that person. Stand beside them and try again.	无法确认那个人。请站在其旁边再试一次。
+COULD NOT CONFIRM THE NEW LOOK. YOUR PREVIOUS EDITS WERE KEPT.	无法确认新外观。你之前的修改已保留。
+Could not confirm the new look. Your previous edits were kept.	无法确认新外观。你之前的修改已保留。
+COULD NOT EXPORT. CHECK THE GLB SESSION.	无法导出。请检查 GLB 会话。
+Could not export. Check the GLB session.	无法导出。请检查 GLB 会话。
+COULD NOT READ THE COMPLETE CHARACTER. NOTHING CHANGED.	无法读取完整角色。未做任何更改。
+Could not read the complete character. Nothing changed.	无法读取完整角色。未做任何更改。
+COULD NOT RENAME. THE ORIGINAL FILE IS UNCHANGED.	无法重命名。原文件未更改。
+Could not rename. The original file is unchanged.	无法重命名。原文件未更改。
+COULD NOT SAVE DIAGNOSTICS.	无法保存诊断信息。
+Could not save diagnostics.	无法保存诊断信息。
+COULD NOT SAVE FAVORITES. YOUR LIST IS UNCHANGED.	无法保存收藏。你的列表未更改。
+Could not save favorites. Your list is unchanged.	无法保存收藏。你的列表未更改。
+COULD NOT SAVE PICTURE SETTINGS.	无法保存拍照设置。
+Could not save picture settings.	无法保存拍照设置。
+COULD NOT SAVE THE CLOTHING FILTER.	无法保存服装筛选。
+Could not save the clothing filter.	无法保存服装筛选。
+COULD NOT SAVE THE CLOTHING MODE.	无法保存服装模式。
+Could not save the clothing mode.	无法保存服装模式。
+COULD NOT SAVE THE CONTROLLER SETTING.	无法保存手柄设置。
+Could not save the controller setting.	无法保存手柄设置。
+COULD NOT SAVE THE LANGUAGE SETTING.	无法保存语言设置。
+Could not save the language setting.	无法保存语言设置。
+COUPLE OUTFIT. PIECES TAGGED FOR THIS CHARACTER ARE SELECTED. CHOOSE SHARED PIECES.	情侣服装。标记给此角色的单件已选中。请选择共享的单件。
+Couple outfit. Pieces tagged for this character are selected. Choose shared pieces.	情侣服装。标记给此角色的单件已选中。请选择共享的单件。
+COVERALL	连体工作服
+Coverall	连体工作服
+COVERALLS	连体工作服
+Coveralls	连体工作服
+COVERALLS & UNITARDS	连体工作服与紧身连体衣
+Coveralls & Unitards	连体工作服与紧身连体衣
+CREATE PREVIEW PICTURES	生成预览图
+CREDITS	鸣谢
+CROSS-BODY PREVIEW NEEDS COPY_ANY_SEX=1 IN MODMEE.INI.	跨性别预览需要在 modmee.ini 中设置 copy_any_sex=1。
+Cross-body preview needs copy_any_sex=1 in modmee.ini.	跨性别预览需要在 modmee.ini 中设置 copy_any_sex=1。
+CTRL+C	Ctrl+C
+CTRL+F	Ctrl+F
+Ctrl+F	Ctrl+F
+CTRL+K FIND   F3 NUMBER   F6 SLIDER STEP	Ctrl+K 查找   F3 序号   F6 滑块步长
+Ctrl+K find   F3 number   F6 slider step	Ctrl+K 查找   F3 序号   F6 滑块步长
+CTRL+V	Ctrl+V
+CTRL+V PASTE   ENTER / A CONFIRM   ESC / B CANCEL	Ctrl+V 粘贴   Enter / A 确认   Esc / B 取消
+Ctrl+V paste   Enter / A confirm   Esc / B cancel	Ctrl+V 粘贴   Enter / A 确认   Esc / B 取消
+CUSTOM	自定义
+Custom	自定义
+CUSTOM BODY	自定义身体
+Custom Body	自定义身体
+CUSTOM CLOTHING	自定义衣服
+Custom clothing	自定义衣服
+CUSTOM CLOTHING INSPIRED BY VICE CITY STUDIO BY DVS-CODE (GPL-3.0)	自定义衣服，灵感来自 DVS-code 的 Vice City Studio（GPL-3.0）
+Custom clothing inspired by Vice City Studio by DVS-code (GPL-3.0)	自定义衣服，灵感来自 DVS-code 的 Vice City Studio（GPL-3.0）
+DAMAGED OR UNSUPPORTED NPC. CHECK VERSION AND ADULT ELIGIBILITY.	NPC 已损坏或不受支持。请检查版本与成人资格。
+Damaged or unsupported NPC. Check version and adult eligibility.	NPC 已损坏或不受支持。请检查版本与成人资格。
+DEFAULT	默认
+DEL	Del
+DELETE	删除
+Delete	删除
+DESTINATION UNAVAILABLE. NOTHING ACTIVATED.	目标位置不可用。未激活任何内容。
+Destination unavailable. Nothing activated.	目标位置不可用。未激活任何内容。
+DONE	完成
+Done	完成
+DRAFT CANNOT BE CAPTURED SAFELY. WAIT FOR A STABLE PREVIEW OR RESTORE THE ORIGINAL.	草稿无法安全捕捉。请等待预览稳定，或恢复原状。
+Draft cannot be captured safely. Wait for a stable preview or restore the original.	草稿无法安全捕捉。请等待预览稳定，或恢复原状。
+DRAG	拖动
+DRAG TO ADJUST   RIGHT-CLICK TO RESET   PGUP/PGDN TABS   F5 PLAY	拖动调整   右键重置   PgUp/PgDn 切换页签   F5 播放
+Drag to adjust   Right-click to reset   PgUp/PgDn tabs   F5 play	拖动调整   右键重置   PgUp/PgDn 切换页签   F5 播放
+DRESS	连衣裙
+Dress	连衣裙
+DRESS OR FULL BODY	连衣裙或全身
+Dress or full body	连衣裙或全身
+DRESSED	已着装
+Dressed	已着装
+DRESSES	连衣裙
+Dresses	连衣裙
+DRESSES & JUMPSUITS	连衣裙与连身裤
+Dresses & Jumpsuits	连衣裙与连身裤
+DRESSING	穿衣中
+Dressing	穿衣中
+DRESSING THE BODY	正在给身体穿衣
+dressing the body	正在给身体穿衣
+DYE WORN PIECES	给穿着中的单件染色
+Dye worn pieces	给穿着中的单件染色
+E.G. THE CHARACTER IMPORTER'S RIG FOLDER	例如角色导入器的骨架文件夹
+e.g. the character importer's rig folder	例如角色导入器的骨架文件夹
+EAR HEIGHT	耳朵高度
+EAR SIZE	耳朵大小
+EAR TIPS: HEIGHT	耳尖：高度
+EAR TIPS: OUT	耳尖：外扩
+EAR, LEFT BACK	耳朵，左后侧
+Ear, left back	耳朵，左后侧
+EAR, LEFT LOWER	耳朵，左下侧
+Ear, left lower	耳朵，左下侧
+EAR, RIGHT FRONT	耳朵，右前侧
+Ear, right front	耳朵，右前侧
+EAR, RIGHT LOWER	右耳下部
+Ear, right lower	右耳下部
+EARLOBE SIZE	耳垂大小
+EARS	耳朵
+EARS OUT	耳朵外扩
+EAST ASIAN	东亚裔
+East Asian	东亚裔
+east asian	东亚
+EDIT STORY CHARACTER	编辑剧情角色
+Edit story character	编辑剧情角色
+EDIT THE FIT	编辑贴合度
+Edit the fit	编辑贴合度
+EDITABLE	可编辑
+Editable	可编辑
+EDITING	正在编辑
+EDITS A GLB COPY. CHOOSE A MATERIAL OR MASKED REGION, THEN EXPORT.	编辑 GLB 副本。选择材质或遮罩区域，然后导出。
+Edits a GLB copy. Choose a material or masked region, then export.	编辑 GLB 副本。选择材质或遮罩区域，然后导出。
+ELBOW	肘部
+Elbow	肘部
+ELBOW, LEFT BACK	左肘后侧
+Elbow, left back	左肘后侧
+ELBOW, RIGHT BACK	右肘后侧
+Elbow, right back	右肘后侧
+EMPTY	空
+Empty	空
+ENTER	Enter
+Enter	Enter
+ENTER / A	Enter / A
+Enter / A	Enter / A
+ENTER IMPORTS A LOCAL COPY. SELECT THE SAVED COPY SEPARATELY TO LOAD.	Enter 导入本地副本。要载入，请另行选择已保存的副本。
+Enter imports a local copy. Select the saved copy separately to load.	Enter 导入本地副本。要载入，请另行选择已保存的副本。
+ENTER KEEPS A CUT. FOLLOW GAME HAIRSTYLE CLEARS JUST THE CUT. DEFAULT CAN SELECT THE ORIGINAL CUT. A SWAPPED LOOK MAY SUPPLY ITS OWN HAIR.	Enter 保留发型。「跟随游戏发型」只清除发型。「默认」可选择原始发型。换用的外观可能自带头发。
+Enter keeps a cut. Follow game hairstyle clears just the cut. Default can select the original cut. A swapped look may supply its own hair.	Enter 保留发型。「跟随游戏发型」只清除发型。「默认」可选择原始发型。换用的外观可能自带头发。
+ENTER MISMATCH	enter mismatch
+enter mismatch	enter mismatch
+ENTER SAVES THIS NAME. ESC CANCELS.	Enter 保存此名称。Esc 取消。
+Enter saves this name. Esc cancels.	Enter 保存此名称。Esc 取消。
+ENTER UNREADABLE	enter unreadable
+enter unreadable	enter unreadable
+ENTER: LOAD   CTRL+F: COPY FACE   F2: RENAME   CTRL+C: SHARE FILE   CTRL+V: IMPORT FILE   DELETE: REMOVE	Enter：载入   Ctrl+F：复制面部   F2：重命名   Ctrl+C：共享文件   Ctrl+V：导入文件   Delete：移除
+Enter: load   Ctrl+F: copy face   F2: rename   Ctrl+C: share file   Ctrl+V: import file   Delete: remove	Enter：载入   Ctrl+F：复制面部   F2：重命名   Ctrl+C：共享文件   Ctrl+V：导入文件   Delete：移除
+ENTER: LOAD   F2: NAME COPY   CTRL+C: SHARE   CTRL+V: IMPORT	Enter：载入   F2：命名副本   Ctrl+C：共享   Ctrl+V：导入
+Enter: load   F2: name copy   Ctrl+C: share   Ctrl+V: import	Enter：载入   F2：命名副本   Ctrl+C：共享   Ctrl+V：导入
+ENTER: SELECT    ESC: BACK    F5: CLOSE	Enter：选择    Esc：返回    F5：关闭
+Enter: select    Esc: back    F5: close	Enter：选择    Esc：返回    F5：关闭
+ESC	Esc
+Esc	Esc
+ESC / B	Esc / B
+Esc / B	Esc / B
+EVERY SLIDER; THE LOOK AND CLOTHES STAY	所有滑块；外观和衣服保留
+every slider; the look and clothes stay	所有滑块；外观和衣服保留
+EVERYONE	所有人
+Everyone	所有人
+EVERYONE USING THIS MAP. APPLY THE PROFILE BEFORE THE NEXT LAUNCH.	使用这张地图的所有人。请在下次启动前应用该配置。
+Everyone using this map. Apply the profile before the next launch.	使用这张地图的所有人。请在下次启动前应用该配置。
+EVERYTHING BACK	全部还原
+everything back	全部还原
+EVERYTHING IS BACK AT THE BASE LOOK (UNDO BRINGS IT BACK).	一切已恢复为基础外观（撤销可找回）。
+Everything is back at the base look (Undo brings it back).	一切已恢复为基础外观（撤销可找回）。
+EXPAND	展开
+Expand	展开
+EXPERIMENTAL - HEAD FROM ANOTHER PERSON	实验性 - 头部取自另一个人
+EXPORT	导出
+Export	导出
+EXPORT COLOURS	导出颜色
+Export colours	导出颜色
+EXPORT ORIGINAL ONLY	仅导出原件
+Export original only	仅导出原件
+EXPORT USES AN APPLIED NPC RECORD. SAVE AS A CHARACTER FOR A PRIVATE COPY.	导出使用的是已应用的 NPC 记录。另存为角色即可获得私人副本。
+Export uses an applied NPC record. Save as a character for a private copy.	导出使用的是已应用的 NPC 记录。另存为角色即可获得私人副本。
+EYE DEPTH	眼睛深度
+EYE HEIGHT	眼睛高度
+EYE SIZE	眼睛大小
+EYEBROW, LEFT	左眉
+Eyebrow, left	左眉
+EYEBROWS	眉毛
+Eyebrows	眉毛
+EYES	眼睛
+EYES APART	两眼间距
+F5 STAYS OPEN (TEST)	F5 保持打开（测试）
+F5 stays open (test)	F5 保持打开（测试）
+FABRIC COLOURS	布料颜色
+Fabric colours	布料颜色
+FACE	面部
+FACE EDITING IS UNAVAILABLE ON A SWAPPED BODY.	在换用的身体上无法编辑面部。
+Face editing is unavailable on a swapped body.	在换用的身体上无法编辑面部。
+FACE REFRESH UNAVAILABLE ON THIS RENDERER. JAW, CHIN, CHEEK, NOSE AND LIP CHANGES MAY STAY HIDDEN.	此渲染器不支持面部刷新。下颌、下巴、脸颊、鼻子和嘴唇的改动可能不显示。
+Face refresh unavailable on this renderer. Jaw, chin, cheek, nose and lip changes may stay hidden.	此渲染器不支持面部刷新。下颌、下巴、脸颊、鼻子和嘴唇的改动可能不显示。
+FACE, BODY, HAIR, CLOTHES...	面部、身体、头发、衣服……
+face, body, hair, clothes...	面部、身体、头发、衣服……
+FACIAL HAIR	胡须
+Facial Hair	胡须
+FACIAL HAIR & BROW COLOR	胡须与眉毛颜色
+Facial Hair & Brow Color	胡须与眉毛颜色
+FANTASY	奇幻
+Fantasy	奇幻
+FAVORITES	收藏夹
+Favorites	收藏夹
+FAVORITES IN OTHER CATEGORIES	其他分类中的收藏
+Favorites in other categories	其他分类中的收藏
+FEET	双脚
+Feet	双脚
+FILE MISSING OR CHANGED. SELECT IT AGAIN.	文件丢失或已更改。请重新选择。
+File missing or changed. Select it again.	文件丢失或已更改。请重新选择。
+FILE SELECTED IN EXPLORER. DRAG IT INTO CHAT.	已在资源管理器中选中该文件。请把它拖入聊天。
+File selected in Explorer. Drag it into chat.	已在资源管理器中选中该文件。请把它拖入聊天。
+FIND A FULL CHARACTER	查找完整角色
+Find a full character	查找完整角色
+FIND GARMENTS AND ACCESSORIES	查找服饰与配件
+Find garments and accessories	查找服饰与配件
+FINGERS	手指
+Fingers	手指
+FINGERS, LEFT	左手手指
+Fingers, left	左手手指
+FINGERS, RIGHT	右手手指
+Fingers, right	右手手指
+FIT & MOTION	贴合与动作
+Fit & motion	贴合与动作
+FIT ACROSS LAYERS	跨层贴合
+Fit across layers	跨层贴合
+FIT AGAIN	重新贴合
+Fit again	重新贴合
+FIT TO HEAD	贴合头部
+Fit to head	贴合头部
+FIT, NAKED AND MOTION	贴合、裸体与动作
+Fit, naked and motion	贴合、裸体与动作
+FITS BODY	贴合身体
+Fits body	贴合身体
+FITTING A NEW CHARACTER	正在贴合新角色
+Fitting a new character	正在贴合新角色
+FITTING LAYERS. MORE LAYERS CAN LOWER FPS.	正在贴合各层。层数更多可能会降低 FPS。
+Fitting layers. More layers can lower FPS.	正在贴合各层。层数更多可能会降低 FPS。
+FOLLOW GAME HAIRSTYLE	跟随游戏发型
+Follow game hairstyle	跟随游戏发型
+FOOT	脚部
+Foot	脚部
+FOOT, LEFT	左脚
+Foot, left	左脚
+FOREARM	前臂
+Forearm	前臂
+FOREARM, LEFT BACK	左前臂后侧
+Forearm, left back	左前臂后侧
+FOREARM, LEFT OUTER	左前臂外侧
+Forearm, left outer	左前臂外侧
+FOREARM, RIGHT	右前臂
+Forearm, right	右前臂
+FOREARM, RIGHT BACK	右前臂后侧
+Forearm, right back	右前臂后侧
+FOREARM, RIGHT OUTER	右前臂外侧
+Forearm, right outer	右前臂外侧
+FOREARMS FAT	前臂脂肪
+Forearms fat	前臂脂肪
+FOREARMS FAT: LESS	前臂脂肪：更少
+Forearms fat: less	前臂脂肪：更少
+FOREARMS FAT: MORE	前臂脂肪：更多
+Forearms fat: more	前臂脂肪：更多
+FOREARMS MUSCLE	前臂肌肉
+Forearms muscle	前臂肌肉
+FORMAL	正装
+Formal	正装
+FREES AFTER RESTART	重启后释放
+Frees after restart	重启后释放
+FREES AT NEXT GAME START	下次启动游戏时释放
+Frees at next game start	下次启动游戏时释放
+FREEZE NEEDS A READY EDITOR PREVIEW WITH A SUPPORTED SKELETON.	冻结需要已就绪的编辑器预览和受支持的骨架。
+Freeze needs a ready editor preview with a supported skeleton.	冻结需要已就绪的编辑器预览和受支持的骨架。
+FREEZE POSE	冻结姿势
+Freeze pose	冻结姿势
+FRONT	正面
+Front	正面
+FRONT OF THE THIGH	大腿前侧
+Front of the thigh	大腿前侧
+FROZEN PREVIEW	冻结预览
+Frozen preview	冻结预览
+FULL LENGTH	全长
+Full length	全长
+FULL LOOK APPLIED. UNDO RESTORES YOUR PREVIOUS LOOK AND EDITS.	完整外观已应用。撤销可恢复你之前的外观和修改。
+Full look applied. Undo restores your previous look and edits.	完整外观已应用。撤销可恢复你之前的外观和修改。
+FULL VRM AVATAR. CHOOSE A CHARACTER SLOT OR SELECT ONLY SEPARATE CLOTHING MESHES YOU MAY MODIFY.	完整 VRM 虚拟形象。选择一个角色槽位，或只选择你可以修改的独立衣物网格。
+Full VRM avatar. Choose a character slot or select only separate clothing meshes you may modify.	完整 VRM 虚拟形象。选择一个角色槽位，或只选择你可以修改的独立衣物网格。
+FURRVI STUDIO	FurrVI Studio
+FurrVI Studio	FurrVI Studio
+FURRVI STUDIO   /   EXPORT	FurrVI Studio   /   导出
+FurrVI Studio   /   Export	FurrVI Studio   /   导出
+FURRVI STUDIO   /   PROJECTS	FurrVI Studio   /   项目
+FurrVI Studio   /   Projects	FurrVI Studio   /   项目
+FURRVI STUDIO   /   REVIEW	FurrVI Studio   /   审阅
+FurrVI Studio   /   Review	FurrVI Studio   /   审阅
+FURRVI STUDIO   /   SAVED LOOKS	FurrVI Studio   /   已保存外观
+FurrVI Studio   /   Saved looks	FurrVI Studio   /   已保存外观
+FURRVI STUDIO LOOK	FurrVI Studio 外观
+FurrVI Studio look	FurrVI Studio 外观
+GAME	游戏
+Game	游戏
+GAME FILES	游戏文件
+Game files	游戏文件
+GAME FILES NOT SET UP: GARMENTS CAN BE FITTED, PREVIEWED AND SAVED. WEARING THEM NEEDS THE GAME FILES.	游戏文件未配置：服饰可以贴合、预览和保存。穿戴则需要游戏文件。
+Game files not set up: garments can be fitted, previewed and saved. Wearing them needs the game files.	游戏文件未配置：服饰可以贴合、预览和保存。穿戴则需要游戏文件。
+GAME FILES READY: SAVED GARMENTS CAN BE WORN.	游戏文件就绪：已保存的服饰可以穿戴。
+Game files ready: saved garments can be worn.	游戏文件就绪：已保存的服饰可以穿戴。
+GAME FOLDER: NOT FOUND YET (NEEDED FOR VICERPF).	游戏文件夹：尚未找到（vicerpf 需要）。
+Game folder: not found yet (needed for vicerpf).	游戏文件夹：尚未找到（vicerpf 需要）。
+GAME PRESETS	游戏预设
+Game presets	游戏预设
+GARMENT	服饰
+Garment	服饰
+GARMENT RGB UNAVAILABLE ON THIS BUILD.	此版本不支持服饰 RGB。
+Garment RGB unavailable on this build.	此版本不支持服饰 RGB。
+GETTING READY	准备中
+GIVE IT A NAME	起个名字
+GLASSES	眼镜
+Glasses	眼镜
+GLB, GLTF, VRM, OBJ, FBX	GLB、glTF、VRM、OBJ、FBX
+GLB, glTF, VRM, OBJ, FBX	GLB、glTF、VRM、OBJ、FBX
+GLOVES	手套
+Gloves	手套
+GOING BACK	正在返回
+going back	正在返回
+GOING ON ...	正在进行 ……
+going on ...	正在进行 ……
+GREEN	绿色
+Green	绿色
+GRILLS	牙饰
+Grills	牙饰
+GROIN	胯部
+Groin	胯部
+GROUP 1	分组 1
+Group 1	分组 1
+GROUP 2	分组 2
+Group 2	分组 2
+GROUP 3	分组 3
+Group 3	分组 3
+GROUP 4	分组 4
+Group 4	分组 4
+GTA OUTFIT CHANGED. CHECK THE SLOT AGAIN.	GTA 服装已更改。请重新检查该槽位。
+GTA outfit changed. Check the slot again.	GTA 服装已更改。请重新检查该槽位。
+GTA REFUSED THE STAGED CLOTHES. TRY ANOTHER OUTFIT.	GTA 拒绝了预写入的服装。请换一套服装试试。
+GTA refused the staged clothes. Try another outfit.	GTA 拒绝了预写入的服装。请换一套服装试试。
+GTA SLOT CHANGED. NOTHING WRITTEN.	GTA 槽位已更改。未写入任何内容。
+GTA slot changed. Nothing written.	GTA 槽位已更改。未写入任何内容。
+GTAFITS	GTAFits
+GTAFits	GTAFits
+GTAFITS   /   BROWSE OUTFITS	GTAFits   /   浏览服装
+GTAFits   /   Browse outfits	GTAFits   /   浏览服装
+GTAFITS   /   REVIEW	GTAFits   /   审阅
+GTAFits   /   Review	GTAFits   /   审阅
+GTAFITS.COM	gtafits.com
+gtafits.com	gtafits.com
+HAIR	头发
+HAIR AND BEARD	头发与胡须
+HAIR COLOR	发色
+Hair Color	发色
+hair colour	发色
+HAIR, BEARD, EYEBROWS AND CHEST HAIR	头发、胡须、眉毛和胸毛
+hair, beard, eyebrows and chest hair	头发、胡须、眉毛和胸毛
+HAIR: BACK TO THE SELECTED GAME PRESET.	头发：恢复到所选游戏预设。
+Hair: back to the selected game preset.	头发：恢复到所选游戏预设。
+HAIRSTYLES	发型
+Hairstyles	发型
+HAND	手
+Hand	手
+HAND, LEFT	左手
+Hand, left	左手
+HAND, RIGHT	右手
+Hand, right	右手
+HANDING BACK	正在交还
+handing back	正在交还
+HANDING OVER	正在移交
+handing over	正在移交
+HANDS	双手
+Hands	双手
+HAS A PICTURE ON A GARMENT. IT SHOWS ONCE THE GARMENT IS INSTALLED FROM FURRVI STUDIO.	服饰上带有图片。从 FurrVI Studio 安装该服饰后即会显示。
+Has a picture on a garment. It shows once the garment is installed from FurrVI Studio.	服饰上带有图片。从 FurrVI Studio 安装该服饰后即会显示。
+HAT	帽子
+Hat	帽子
+HATS & CAPS	帽子与便帽
+Hats & Caps	帽子与便帽
+HE ALREADY WEARS HIS OWN LOOK.	他已经穿着自己的外观。
+He already wears his own look.	他已经穿着自己的外观。
+HEAD	头部
+HEAD & NECK	头部与颈部
+Head & neck	头部与颈部
+HEAD AND NECK	头部与颈部
+HEAD DEPTH	头部深度
+HEAD HEIGHT	头部高度
+HEAD PICKING CANCELLED.	已取消选择头部。
+Head picking cancelled.	已取消选择头部。
+HEAD TO BODY	头身比
+Head to body	头身比
+HEAD WIDTH	头部宽度
+HEADPHONES & EARBUDS	耳机与耳塞
+Headphones & Earbuds	耳机与耳塞
+HEAVY	厚重
+Heavy	厚重
+HEEL	脚跟
+Heel	脚跟
+HEIGHT AND BUILD	身高与体型
+HEIGHT, SHAPE AND SKIN TONE HERE DO NOT CHANGE IT (WET SKIN DOES).	这里的身高、体型和肤色不会改变它（湿润皮肤则会）。
+height, shape and skin tone here do not change it (wet skin does).	这里的身高、体型和肤色不会改变它（湿润皮肤则会）。
+HELD UNTIL YOU CLOSE F5 OR SWITCH CHARACTERS	保持到关闭 F5 或切换角色为止
+Held until you close F5 or switch characters	保持到关闭 F5 或切换角色为止
+HELMETS	头盔
+Helmets	头盔
+HIDDEN: THESE MOVE NOTHING VISIBLE	已隐藏：这些不会改变任何可见部分
+Hidden: these move nothing visible	已隐藏：这些不会改变任何可见部分
+HIDE	隐藏
+Hide	隐藏
+HIDE LIST	隐藏列表
+Hide list	隐藏列表
+HIDE SHAPE LIBRARY	隐藏体型库
+Hide shape library	隐藏体型库
+HIGHLIGHTED ONLY. PRESS AGAIN TO USE.	仅高亮显示。再按一次即可使用。
+Highlighted only. Press again to use.	仅高亮显示。再按一次即可使用。
+HIP	髋部
+Hip	髋部
+HIP HEIGHT	髋部高度
+Hip height	髋部高度
+HIP WIDTH	髋部宽度
+Hip width	髋部宽度
+HIP, LEFT	左髋
+Hip, left	左髋
+HIP, RIGHT	右髋
+Hip, right	右髋
+HIPS	髋部
+Hips	髋部
+HIPS & BUTT	髋部与臀部
+Hips & butt	髋部与臀部
+HIPS AND BUTT	髋部与臀部
+Hips and butt	髋部与臀部
+HIPS FAT	髋部脂肪
+Hips fat	髋部脂肪
+HIPS FAT: LESS	髋部脂肪：更少
+Hips fat: less	髋部脂肪：更少
+HIPS FAT: MORE	髋部脂肪：更多
+Hips fat: more	髋部脂肪：更多
+HIPS MUSCLE	髋部肌肉
+Hips muscle	髋部肌肉
+HIPS: HIGHER	髋部：更高
+Hips: higher	髋部：更高
+HIPS: LOWER	髋部：更低
+Hips: lower	髋部：更低
+HIS OWN LOOK COMES BACK IN A MOMENT.	他自己的外观稍后就会恢复。
+His own look comes back in a moment.	他自己的外观稍后就会恢复。
+HIS OWN LOOK COULD NOT BE PUT BACK. TRY AGAIN.	他自己的外观未能恢复。请重试。
+His own look could not be put back. Try again.	他自己的外观未能恢复。请重试。
+HIS OWN LOOK IS BACK, BUT THE PREVIOUS SAVE COULD NOT BE CLEARED.	他自己的外观已恢复，但未能清除之前的存档。
+His own look is back, but the previous save could not be cleared.	他自己的外观已恢复，但未能清除之前的存档。
+HIS OWN LOOK IS BACK.	他自己的外观已恢复。
+His own look is back.	他自己的外观已恢复。
+HOLD	按住
+Hold	按住
+HOLD THE PREVIEW STILL WHILE EDITING	编辑时保持预览静止
+Hold the preview still while editing	编辑时保持预览静止
+HOODIE	连帽衫
+Hoodie	连帽衫
+HOODIES	连帽衫
+Hoodies	连帽衫
+HUMANOID	人形
+Humanoid	人形
+I HAVE PERMISSION / ADD CHARACTER	我有权限 / 添加角色
+I have permission / Add character	我有权限 / 添加角色
+IMPORT	导入
+Import	导入
+IMPORT A GARMENT AS A LAYER TO ADJUST ITS FIT SEPARATELY.	将服饰作为一层导入，可单独调整其贴合度。
+Import a garment as a layer to adjust its fit separately.	将服饰作为一层导入，可单独调整其贴合度。
+IMPORT A GARMENT FILE	导入服饰文件
+Import a garment file	导入服饰文件
+IMPORT A VICBBE JSON PRESET IN INSTALL MODMEE, THEN REFRESH HERE.	在 Install Modmee 中导入 VICBBE JSON 预设，然后在此刷新。
+Import a VICBBE JSON preset in Install Modmee, then refresh here.	在 Install Modmee 中导入 VICBBE JSON 预设，然后在此刷新。
+IMPORT AFTER A RESTART	重启后导入
+Import after a restart	重启后导入
+IMPORT AS CHARACTER	作为角色导入
+Import as character	作为角色导入
+IMPORT CLOTHING	导入衣服
+Import clothing	导入衣服
+IMPORT COPIED FILE	导入复制的文件
+IMPORT FAILED. CHECK FREE SPACE AND WRITE ACCESS TO MODMEE_SAVED.	导入失败。请检查剩余空间以及对 modmee_saved 的写入权限。
+Import failed. Check free space and write access to modmee_saved.	导入失败。请检查剩余空间以及对 modmee_saved 的写入权限。
+IMPORT PREVIEW	导入预览
+Import preview	导入预览
+IMPORT THEM	导入它们
+Import them	导入它们
+IMPORT, FIT AND WEAR YOUR OWN GARMENTS	导入、贴合并穿戴你自己的服饰
+Import, fit and wear your own garments	导入、贴合并穿戴你自己的服饰
+IMPORTED CHARACTERS	已导入的角色
+Imported characters	已导入的角色
+IMPORTED MODELS NEED VISE 0.5.2 OR NEWER WITH HOOKS.	导入的模型需要带 hooks 的 VISE 0.5.2 或更新版本。
+Imported models need VISE 0.5.2 or newer with hooks.	导入的模型需要带 hooks 的 VISE 0.5.2 或更新版本。
+IMPORTED ORIGINAL AND EDITS. ENTER LOADS A PARTIAL PRIVATE PREVIEW.	已导入原始模型与修改。Enter 载入部分私人预览。
+Imported original and edits. Enter loads a partial private preview.	已导入原始模型与修改。Enter 载入部分私人预览。
+IMPORTED PRESETS	已导入的预设
+Imported presets	已导入的预设
+IMPORTERS BUILD ON VICEPEDS BY FROSTTYSBOTS (MIT)	导入器基于 FrosttysBots 的 VicePeds（MIT）构建
+Importers build on VicePeds by FrosttysBots (MIT)	导入器基于 FrosttysBots 的 VicePeds（MIT）构建
+IMPORTS READ AGAIN.	已重新读取导入内容。
+Imports read again.	已重新读取导入内容。
+INCLUDES READABLE FIELDS ONLY	仅包含可读取的字段
+Includes readable fields only	仅包含可读取的字段
+INCLUDING YOUR AUTOFIT CONVERTER'S DATA	包含你的 AutoFit 转换器数据
+Including your AutoFit converter's data	包含你的 AutoFit 转换器数据
+INCOMPLETE SAVED CHARACTER. CURRENT CHARACTER UNCHANGED.	已保存的角色不完整。当前角色未更改。
+Incomplete saved character. Current character unchanged.	已保存的角色不完整。当前角色未更改。
+INDIVIDUAL COMMERCIAL USE	个人商用
+Individual commercial use	个人商用
+INVALID NPC SNAPSHOT. IMPORT STOPPED TO PRESERVE VARIANT IDENTITY.	NPC 快照无效。导入已停止，以保留变体标识。
+Invalid NPC snapshot. Import stopped to preserve variant identity.	NPC 快照无效。导入已停止，以保留变体标识。
+IRIS SIZE	虹膜大小
+IT IS.	是的。
+it is.	是的。
+IT PUTS NOBODY'S LOOK ON LUCIA OR JASON: FOR THAT, PRESS 'LUCIA' OR 'JASON' AT THE TOP.	它不会把任何人的外观穿到 Lucia 或 Jason 身上：要那样做，请按顶部的「Lucia」或「Jason」。
+It puts nobody's look on Lucia or Jason: for that, press 'Lucia' or 'Jason' at the top.	它不会把任何人的外观穿到 Lucia 或 Jason 身上：要那样做，请按顶部的「Lucia」或「Jason」。
+IT SHOWS	会显示
+it shows	会显示
+ITEM NOT CONFIRMED ON THIS OUTFIT. SELECT IT AGAIN TO RETRY.	该单件在此服装上未确认。重新选择即可重试。
+Item not confirmed on this outfit. Select it again to retry.	该单件在此服装上未确认。重新选择即可重试。
+ITS BONES ARE RECOGNISED: IT FOLLOWS THE BODY'S JOINTS.	其骨骼已被识别：它会跟随身体关节。
+Its bones are recognised: it follows the body's joints.	其骨骼已被识别：它会跟随身体关节。
+ITS DECODED FILES ARE CHECKED	会检查其解码后的文件
+Its decoded files are checked	会检查其解码后的文件
+JACKET	夹克
+Jacket	夹克
+JACKETS	夹克
+Jackets	夹克
+JACKETS & COATS	夹克与外套
+Jackets & Coats	夹克与外套
+JASON	Jason
+JASON   /   REVIEW	Jason   /   审阅
+Jason   /   Review	Jason   /   审阅
+JASON IS ON THE SCREEN.	Jason 已在屏幕上。
+Jason is on the screen.	Jason 已在屏幕上。
+JASON OR A MAN'S LOOK	Jason 或男性外观
+Jason or a man's look	Jason 或男性外观
+JASON'S	Jason 的
+Jason's	Jason 的
+JASON, THE ONE YOU PLAY.	Jason，你扮演的角色。
+Jason, the one you play.	Jason，你扮演的角色。
+JASON, THEN LUCIA	Jason，然后是 Lucia
+Jason, then Lucia	Jason，然后是 Lucia
+JASON: WHAT YOU CHOOSE HERE IS HIS. YOU STAY LUCIA.	Jason：你在这里选择的是他的外观。你仍是 Lucia。
+Jason: what you choose here is his. You stay Lucia.	Jason：你在这里选择的是他的外观。你仍是 Lucia。
+JAW	下颌
+Jaw	下颌
+JAW AND CHIN	下颌与下巴
+JAW FORWARD	下颌前伸
+JAW LENGTH	下颌长度
+JAW SIZE	下颌大小
+JAW WIDTH	下颌宽度
+JEWELLERY AND ACCESSORIES	首饰与配件
+JEWELLERY, HATS, GLASSES AND ACCESSORIES	首饰、帽子、眼镜和配件
+jewellery, hats, glasses and accessories	首饰、帽子、眼镜和配件
+KEEP	保留
+KEEP BASE LOOK	保留基础外观
+Keep base look	保留基础外观
+KEEP INVENTORY	保留物品栏
+Keep inventory	保留物品栏
+KEEP MY HEAD AND OUTFIT	保留我的头部和服装
+Keep my head and outfit	保留我的头部和服装
+KEEP SHOP HAIRCUTS AND TATTOOS	保留理发店的发型和纹身
+Keep shop haircuts and tattoos	保留理发店的发型和纹身
+KEEPS YOUR HEAD, HAIR, MAKEUP, EDITS AND OUTFIT.	保留你的头部、头发、妆容、修改和服装。
+Keeps your head, hair, makeup, edits and outfit.	保留你的头部、头发、妆容、修改和服装。
+KNEE	膝盖
+Knee	膝盖
+KNEE, LEFT	左膝
+Knee, left	左膝
+KNEE, RIGHT	右膝
+Knee, right	右膝
+KNEE, RIGHT BACK	右膝后侧
+Knee, right back	右膝后侧
+LANGUAGE	语言
+Language	语言
+LARGE	大
+Large	大
+LAST CAPTURE	上次拍摄
+Last capture	上次拍摄
+LATEST	最新
+Latest	最新
+LATIN	拉丁裔
+Latin	拉丁裔
+LAYER FITTED.	该层已贴合。
+Layer fitted.	该层已贴合。
+LAYERED	分层穿衣
+Layered	分层穿衣
+LAYERED CLOTHING	分层穿衣
+LEAVE MISMATCH	leave mismatch
+leave mismatch	leave mismatch
+LEAVE OUT THE PARTS THAT ARE NOT THE GARMENT, SUCH AS A MANNEQUIN.	省去不属于服饰的部分，例如人体模型。
+Leave out the parts that are not the garment, such as a mannequin.	省去不属于服饰的部分，例如人体模型。
+LEAVE UNREADABLE	leave unreadable
+leave unreadable	leave unreadable
+LEAVING PREVIEW ...	正在退出预览……
+Leaving preview ...	正在退出预览……
+LEFT	左
+Left	左
+LEFT HIP	左髋
+Left hip	左髋
+LEFT THIGH	左大腿
+Left thigh	左大腿
+LEFT/RIGHT: CHOOSE GROUP, LENGTH OR SWATCH   UP/DOWN: NEXT ROW   HOME ON WHEEL: RESTORE PRESET	Left/Right：选择分组、长度或色样   Up/Down：下一行   在转盘上按 Home：恢复预设
+Left/Right: choose group, length or swatch   Up/Down: next row   Home on wheel: restore preset	Left/Right：选择分组、长度或色样   Up/Down：下一行   在转盘上按 Home：恢复预设
+LEG	腿
+Leg	腿
+LEG SLEEVE, LEFT	左腿整片纹身
+Leg sleeve, left	左腿整片纹身
+LEG SLEEVE, RIGHT	右腿整片纹身
+Leg sleeve, right	右腿整片纹身
+LEGACY NPC UNAVAILABLE ON THIS INSTALLATION.	此安装不支持旧版 NPC。
+Legacy NPC unavailable on this installation.	此安装不支持旧版 NPC。
+LEGGINGS	打底裤
+Leggings	打底裤
+LEGS	双腿
+Legs	双腿
+LESS	更少
+Less	更少
+LIMITED	有限制
+Limited	有限制
+LINKED TIPS	关联提示
+Linked tips	关联提示
+LIP FULLNESS	嘴唇饱满度
+LIPS	嘴唇
+LISTED BY ID UNDER UNSORTED; ONES THAT MOVE NOTHING VISIBLE ARE HIDDEN.	按 ID 列在「未分类」下；对可见外观没有影响的会隐藏。
+listed by id under Unsorted; ones that move nothing visible are hidden.	按 ID 列在「未分类」下；对可见外观没有影响的会隐藏。
+LIVE	实时
+Live	实时
+LIVE COLOUR	实时颜色
+Live colour	实时颜色
+LIVE COLOUR   DRAG THE WHEEL OR RGB SLIDERS   DONE RETURNS TO THE WARDROBE	实时颜色   拖动转盘或 RGB 滑块   完成后返回衣柜
+Live colour   Drag the wheel or RGB sliders   Done returns to the wardrobe	实时颜色   拖动转盘或 RGB 滑块   完成后返回衣柜
+LOAD	载入
+Load	载入
+LOAD A SECTION ON THE CHARACTER'S REGULAR BODY.	在该角色的常规身体上载入某个部位。
+Load a section on the character's regular body.	在该角色的常规身体上载入某个部位。
+LOAD ONLY A PART	仅载入一个部位
+Load only a part	仅载入一个部位
+LOAD PAUSED. CANNOT BACK UP CURRENT APPEARANCE. FINISH PREVIEWS AND CHECK MODMEE_SAVED.	载入已暂停。无法备份当前外观。请先完成预览并检查 modmee_saved。
+Load paused. Cannot back up current appearance. Finish previews and check modmee_saved.	载入已暂停。无法备份当前外观。请先完成预览并检查 modmee_saved。
+LOAD SHAPE LIBRARY	载入体型库
+Load shape library	载入体型库
+LOAD THIS LEGACY NPC AND SAVE A NEW NAMED COPY.	载入此旧版 NPC，并保存一个新的命名副本。
+Load this legacy NPC and save a new named copy.	载入此旧版 NPC，并保存一个新的命名副本。
+LOADING GTAFITS...	正在载入 GTAFits……
+Loading GTAFits...	正在载入 GTAFits……
+LOADING ONE PRIVATE COPY. WAITING FOR OUTFIT READBACK.	正在载入一个私人副本。等待服装读取结果。
+Loading one private copy. Waiting for outfit readback.	正在载入一个私人副本。等待服装读取结果。
+LOADING OUTFIT...	正在载入服装……
+Loading outfit...	正在载入服装……
+LOADING PREVIEW...	正在载入预览……
+Loading preview...	正在载入预览……
+LOADING PRIVATE NPC PREVIEW. WORLD UNCHANGED.	正在载入私人 NPC 预览。世界保持不变。
+Loading private NPC preview. World unchanged.	正在载入私人 NPC 预览。世界保持不变。
+LOADING THE MODEL	正在加载模型
+loading the model	正在加载模型
+LOADING THEIR FACE...	正在加载他们的面部……
+loading their face...	正在加载他们的面部……
+LOCAL PICTURES   RUN BUILD PICTURES IN THE INSTALLER WITH THE GAME CLOSED   INSERT STARS A STYLE	本地图片   关闭游戏后在安装器中运行「生成预览图」   按 Insert 可收藏样式
+Local pictures   Run Build pictures in the installer with the game closed   Insert stars a style	本地图片   关闭游戏后在安装器中运行「生成预览图」   按 Insert 可收藏样式
+LOCKED FOR SURPRISE ME. CHANGE LOCKS ON SAVED.	已为「随机来一个」锁定。在「已保存」中更改锁定。
+Locked for Surprise me. Change locks on Saved.	已为「随机来一个」锁定。在「已保存」中更改锁定。
+Look	外观
+LOOK 	外观 
+Look 	外观 
+LOOK AGAIN	再次查看
+Look again	再次查看
+LOOK APPLIED, BUT SAVING FAILED. THE PREVIOUS FILE IS UNCHANGED.	外观已应用，但保存失败。之前的文件未更改。
+Look applied, but saving failed. The previous file is unchanged.	外观已应用，但保存失败。之前的文件未更改。
+LOOK CHANGED OR INCOMPLETE. PICK IT AGAIN.	外观已更改或不完整。请重新选择。
+Look changed or incomplete. Pick it again.	外观已更改或不完整。请重新选择。
+LOOK PUT ON	已穿上外观
+Look put on	已穿上外观
+LOOK, FACE, BODY, CLOTHES	外观、面部、身体、衣服
+look, face, body, clothes	外观、面部、身体、衣服
+LOOKING FOR THE CLOTHES WORN NOW ...	正在查找当前穿着的衣服 ...
+LOOKS READ AGAIN.	已重新读取外观。
+Looks read again.	已重新读取外观。
+LOOKUP MISMATCH	lookup mismatch
+lookup mismatch	lookup mismatch
+LOOKUP UNREADABLE	lookup unreadable
+lookup unreadable	lookup unreadable
+LOVE HANDLES	腰侧赘肉
+Love handles	腰侧赘肉
+LOVE HANDLES FAT	腰侧脂肪
+Love handles fat	腰侧脂肪
+LOVE HANDLES FAT: LESS	腰侧脂肪：更少
+Love handles fat: less	腰侧脂肪：更少
+LOVE HANDLES FAT: MORE	腰侧脂肪：更多
+Love handles fat: more	腰侧脂肪：更多
+LOVE HANDLES MUSCLE	腰侧肌肉
+Love handles muscle	腰侧肌肉
+LOW POLY	低多边形
+Low poly	低多边形
+LOW POLY CHARACTER	低多边形角色
+Low poly character	低多边形角色
+LOWER	降低
+Lower	降低
+LOWER BACK	腰背部
+Lower back	腰背部
+LOWER BACK, CENTRE	腰背部中央
+Lower back, centre	腰背部中央
+LOWER HAIR	下层头发
+Lower hair	下层头发
+lower hair	压低头发
+LOWER HAIR COLOUR - DRAG ON THE RING AND THE SQUARE	下层发色 - 在色环和色块上拖动
+Lower hair colour - drag on the ring and the square	下层发色 - 在色环和色块上拖动
+LOWER HAIR: THE GAME'S OWN COLOUR. IT SHOWS WITH NAKED OR IN A SCENE.	下层头发：游戏自带颜色。裸体或在场景中时会显示。
+Lower hair: the game's own colour. It shows with Naked or in a scene.	下层头发：游戏自带颜色。裸体或在场景中时会显示。
+LOWER LEG, LEFT	左小腿
+Lower leg, left	左小腿
+LOWER LEG, LEFT BACK	左小腿后侧
+Lower leg, left back	左小腿后侧
+LOWER LEG, LEFT FRONT	左小腿前侧
+Lower leg, left front	左小腿前侧
+LOWER LEG, LEFT OUTER	左小腿外侧
+Lower leg, left outer	左小腿外侧
+LOWER LEG, RIGHT	右小腿
+Lower leg, right	右小腿
+LOWER LEG, RIGHT BACK	右小腿后侧
+Lower leg, right back	右小腿后侧
+LOWER LEG, RIGHT OUTER	右小腿外侧
+Lower leg, right outer	右小腿外侧
+LUCIA	Lucia
+LUCIA   /   REVIEW	Lucia   /   审阅
+Lucia   /   Review	Lucia   /   审阅
+LUCIA IS ON THE SCREEN.	Lucia 已在屏幕上。
+Lucia is on the screen.	Lucia 已在屏幕上。
+LUCIA'S OWN HAIR	Lucia 自己的头发
+Lucia's own hair	Lucia 自己的头发
+LUCIA'S OWN LOOK.	Lucia 自己的外观。
+Lucia's own look.	Lucia 自己的外观。
+LUCIA, THE ONE YOU PLAY.	Lucia，你扮演的角色。
+Lucia, the one you play.	Lucia，你扮演的角色。
+LUCIA: WHAT YOU CHOOSE HERE IS HERS. YOU STAY JASON.	Lucia：你在这里选择的是她的外观。你仍是 Jason。
+Lucia: what you choose here is hers. You stay Jason.	Lucia：你在这里选择的是她的外观。你仍是 Jason。
+MAKEUP	妆容
+Makeup	妆容
+MAKEUP AND NAILS	妆容与美甲
+makeup and nails	妆容与美甲
+MAKEUP AND NAILS ARE MADE FOR WOMEN: ON A MAN'S BODY THEY MAY NOT SHOW.	妆容与美甲是为女性制作的：在男性身体上可能不显示。
+Makeup and nails are made for women: on a man's body they may not show.	妆容与美甲是为女性制作的：在男性身体上可能不显示。
+MAKEUP AND NAILS DO NOT SHOW ON A MAN'S BODY, SO NOTHING WAS CHANGED.	妆容与美甲在男性身体上不显示，因此未更改任何内容。
+Makeup and nails do not show on a man's body, so nothing was changed.	妆容与美甲在男性身体上不显示，因此未更改任何内容。
+MAKEUP AND TATTOOS	妆容与纹身
+makeup and tattoos	妆容与纹身
+MAKING THE BODY	正在制作身体
+making the body	正在制作身体
+MAKING THE COPY	正在制作副本
+Making the copy	正在制作副本
+MAN'S	男式
+man's	男式
+MASKS	面具
+Masks	面具
+MATCHES IN OTHER CATEGORIES	其他分类中的匹配项
+Matches in other categories	其他分类中的匹配项
+MATCHING CUTS ARE PREFERRED. OTHER CUTS MAY CLIP.	会优先使用匹配的发型。其他发型可能穿模。
+Matching cuts are preferred. Other cuts may clip.	会优先使用匹配的发型。其他发型可能穿模。
+MATCHING FIT	匹配贴合
+Matching fit	匹配贴合
+MATCHING PIECES CANNOT BE SEPARATED.	匹配的单件无法分开。
+Matching pieces cannot be separated.	匹配的单件无法分开。
+MEASURE THE BODY SLIDERS	测量身体滑块
+Measure the body sliders	测量身体滑块
+MEASURE WORKS ON LUCIA OR JASON, NOT ON A PERSON OF THE WORLD.	测量功能适用于 Lucia 或 Jason，不适用于世界中的人。
+Measure works on Lucia or Jason, not on a person of the world.	测量功能适用于 Lucia 或 Jason，不适用于世界中的人。
+MEASURED, BUT THE LIST COULD NOT BE WRITTEN NEXT TO THE MOD.	已测量，但无法把列表写到 mod 旁边。
+Measured, but the list could not be written next to the mod.	已测量，但无法把列表写到 mod 旁边。
+MEASURING STOPPED: THE BODY MEASURED WENT AWAY. THE LIST IS AS IT WAS.	测量已停止：被测量的身体离开了。列表保持原样。
+Measuring stopped: the body measured went away. The list is as it was.	测量已停止：被测量的身体离开了。列表保持原样。
+MEASURING THE BODY SLIDERS - STAND STILL.	正在测量身体滑块 - 请站住别动。
+Measuring the body sliders - stand still.	正在测量身体滑块 - 请站住别动。
+MEMORY ONLY UNTIL EXIT	仅存于内存，退出后释放
+Memory only until exit	仅存于内存，退出后释放
+MEN	男性
+Men	男性
+MENU	Menu
+Menu	Menu
+MESHES	网格
+Meshes	网格
+MESHES AND TYPE	网格与类型
+Meshes and type	网格与类型
+MIDDLE EASTERN	中东裔
+Middle Eastern	中东裔
+middle eastern	中东
+MIDDLE OF THE BACK	背部中央
+Middle of the back	背部中央
+MIDDLE-AGED	中年
+Middle-aged	中年
+middle-aged	中年
+MISSING OR INCOMPLETE SAVED CHARACTER. NOTHING CHANGED.	已保存的角色缺失或不完整。未做任何更改。
+Missing or incomplete saved character. Nothing changed.	已保存的角色缺失或不完整。未做任何更改。
+MODEL DATA CONDITIONS OF USE	模型数据使用条件
+Model Data Conditions of Use	模型数据使用条件
+MODELS	模型
+Models	模型
+MODMEE DOES NOT KNOW WHERE YOUR WORKSHOP PROJECTS ARE. CHOOSE THE FILE OF ONE OF THEM, AND IT LISTS THE OTHERS FROM THEN ON.	Modmee 不知道你的 Workshop 项目在哪里。选择其中一个项目的文件，之后就会列出其余项目。
+Modmee does not know where your Workshop projects are. Choose the file of one of them, and it lists the others from then on.	Modmee 不知道你的 Workshop 项目在哪里。选择其中一个项目的文件，之后就会列出其余项目。
+MODMEE FOLDER AND AUTOFIT DATA	Modmee 文件夹与 AutoFit 数据
+Modmee folder and AutoFit data	Modmee 文件夹与 AutoFit 数据
+MODMEE PRESETS ARE SHAREABLE FILES IN MODMEE_SAVED. USE THEM ON CHARACTERS WITH THE SAME BODY TYPE.	Modmee 预设是 modmee_saved 中的可共享文件。请在体型相同的角色上使用。
+Modmee presets are shareable files in modmee_saved. Use them on characters with the same body type.	Modmee 预设是 modmee_saved 中的可共享文件。请在体型相同的角色上使用。
+MODMEE_SAVED HAS TOO MANY OUTFIT FILES TO LIST THEM ALL.	modmee_saved 中的服装文件过多，无法全部列出。
+modmee_saved has too many outfit files to list them all.	modmee_saved 中的服装文件过多，无法全部列出。
+MORE	更多
+More	更多
+MORE HIDES THE CONTROLS THAT MOVE NOTHING VISIBLE AGAIN.	再按一次「更多」，会重新隐藏不改变任何可见部分的控件。
+More hides the controls that move nothing visible again.	再按一次「更多」，会重新隐藏不改变任何可见部分的控件。
+MORE LISTS EVERY CONTROL NOW, THE ONES THAT MOVE NOTHING VISIBLE AT THE BOTTOM.	「更多」现在会列出全部控件，不改变任何可见部分的排在底部。
+More lists every control now, the ones that move nothing visible at the bottom.	「更多」现在会列出全部控件，不改变任何可见部分的排在底部。
+MORE SAVED OUTFITS	更多已保存服装
+More saved outfits	更多已保存服装
+MORE SLIDERS	更多滑块
+More sliders	更多滑块
+MORE: THE BODY CONTROLS WITHOUT A PAGE OF THEIR OWN, BY BODY AREA FROM HEAD TO FEET. ONES NOBODY COULD NAME ARE 	更多：没有独立页面的身体控件，按身体部位从头到脚排列。没人能说清用途的是 
+More: the body controls without a page of their own, by body area from head to feet. Ones nobody could name are 	更多：没有独立页面的身体控件，按身体部位从头到脚排列。没人能说清用途的是 
+MOTION	动作
+MOUTH WIDTH	嘴巴宽度
+MOVE WITHIN 4 M OF A PERSON FIRST.	请先移动到某人 4 米以内。
+Move within 4 m of a person first.	请先移动到某人 4 米以内。
+MOVEMENT PREVIEW UNAVAILABLE.	动作预览不可用。
+Movement preview unavailable.	动作预览不可用。
+MOVES IT TO A BACKUP FOLDER	将其移至备份文件夹
+Moves it to a backup folder	将其移至备份文件夹
+MOVES NOTHING VISIBLE	不改变任何可见部分
+Moves nothing visible	不改变任何可见部分
+MUCH MORE	多得多
+Much more	多得多
+MUSCLE (ALL PARTS TOGETHER)	肌肉（所有部位一起）
+NAILS	美甲
+Nails	美甲
+NAKED (TO ADJUST THE BODY)	裸体（用于调整身体）
+Naked (to adjust the body)	裸体（用于调整身体）
+NAME SAVED. NEW BACKUP FAILED. PREVIOUS COPY KEPT.	名称已保存。新备份失败。已保留之前的副本。
+Name saved. New backup failed. Previous copy kept.	名称已保存。新备份失败。已保留之前的副本。
+NAME UNCHANGED.	名称未更改。
+Name unchanged.	名称未更改。
+NAMED COPY SAVED. ORIGINAL RETAINED. SELECT AND PRESS CTRL+C TO SHARE.	已保存命名副本。原件保留。选中后按 Ctrl+C 即可共享。
+Named copy saved. Original retained. Select and press Ctrl+C to share.	已保存命名副本。原件保留。选中后按 Ctrl+C 即可共享。
+NAMES THEM ANEW: ABOUT 8 MIN, STAND STILL	重新命名：约 8 分钟，请保持不动。
+names them anew: about 8 min, stand still	重新命名：约 8 分钟，请保持不动。
+NECK	颈部
+Neck	颈部
+NECK AND HEAD	颈部与头部
+Neck and head	颈部与头部
+NECK FAT	颈部脂肪
+Neck fat	颈部脂肪
+NECK FAT: LESS	颈部脂肪：更少
+Neck fat: less	颈部脂肪：更少
+NECK FAT: MORE	颈部脂肪：更多
+Neck fat: more	颈部脂肪：更多
+NECK MUSCLE	颈部肌肉
+Neck muscle	颈部肌肉
+NECK SIDES	颈部两侧
+NECK, FRONT	颈部前侧
+Neck, front	颈部前侧
+NECK, LEFT	颈部左侧
+Neck, left	颈部左侧
+NECK, RIGHT	颈，右侧
+Neck, right	颈，右侧
+NECKLACES & CHAINS	项链与链条
+Necklaces & Chains	项链与链条
+NEEDS THE GAME FILES	需要游戏文件
+Needs the game files	需要游戏文件
+NEW OUTFIT	新建服装
+New outfit	新建服装
+NEW SLOT	新建槽位
+New slot	新建槽位
+NEWEST	最新
+Newest	最新
+NEXT	下一个
+Next	下一个
+NEXT GARMENT	下一件衣服
+Next garment	下一件衣服
+NEXT MATERIAL	下一个材质
+Next material	下一个材质
+NEXT PAGE	下一页
+Next page	下一页
+NO AVAILABLE CHARACTER DATA. CHECK MISSING CONTENT.	没有可用的角色数据。请检查缺失的内容。
+No available character data. Check missing content.	没有可用的角色数据。请检查缺失的内容。
+NO CHECKED APPEARANCE FOR THIS CHARACTER IN THIS LOAD.	本次加载中该角色没有已核对的外观。
+No checked appearance for this character in this load.	本次加载中该角色没有已核对的外观。
+NO CLOTHES OR ACCESSORIES ARE SELECTED, SO THERE IS NOTHING TO KEEP AS AN OUTFIT.	未选择任何衣服或配饰，因此没有可保存为服装的内容。
+No clothes or accessories are selected, so there is nothing to keep as an outfit.	未选择任何衣服或配饰，因此没有可保存为服装的内容。
+NO COMPATIBLE ITEMS	没有兼容物品
+No compatible items	没有兼容物品
+NO COMPATIBLE RECORDS. USE READ EVERYONE ONCE IN SAVED CHARACTERS.	没有兼容的记录。请在「已保存的角色」中使用「读取所有人一次」。
+No compatible records. Use Read everyone once in Saved characters.	没有兼容的记录。请在「已保存的角色」中使用「读取所有人一次」。
+NO CONFIRMED FREE GTA WARDROBE SLOT. NOTHING REPLACED.	没有已确认的空闲 GTA 衣柜槽位。未替换任何内容。
+No confirmed free GTA wardrobe slot. Nothing replaced.	没有已确认的空闲 GTA 衣柜槽位。未替换任何内容。
+NO DESTINATIONS FOUND	未找到目标位置
+No destinations found	未找到目标位置
+NO EDITABLE COLOUR LAYERS ON THIS COPY.	此副本没有可编辑的颜色层。
+No editable colour layers on this copy.	此副本没有可编辑的颜色层。
+NO EDITABLE RGB LAYER ON THIS FIT. ITS STOCK COLOURS STILL WORK.	当前这身衣服上没有可编辑的 RGB 层。其自带颜色仍然可用。
+No editable RGB layer on this fit. Its stock colours still work.	当前这身衣服上没有可编辑的 RGB 层。其自带颜色仍然可用。
+NO FOLDERS OR MODEL FILES HERE.	这里没有文件夹或模型文件。
+No folders or model files here.	这里没有文件夹或模型文件。
+NO FREE CHARACTER SLOT. EXISTING CHARACTERS STAY INTACT. REMOVE ONE UNDER MODELS > YOUR IMPORTED CHARACTERS TO IMPORT THIS ONE.	没有空闲角色槽位。现有角色保持不变。请在「模型 > 你导入的角色」下移除一个，以便导入这个。
+No free character slot. Existing characters stay intact. Remove one under Models > Your imported characters to import this one.	没有空闲角色槽位。现有角色保持不变。请在「模型 > 你导入的角色」下移除一个，以便导入这个。
+NO HAIRSTYLE PICK TO CLEAR.	没有可清除的发型选择。
+No hairstyle pick to clear.	没有可清除的发型选择。
+NO IMAGE	无图片
+No image	无图片
+NO LOCAL MEASUREMENTS. CHECK NECK AND ADJUST SKIN MANUALLY.	没有本地测量数据。请检查颈部并手动调整皮肤。
+No local measurements. Check neck and adjust skin manually.	没有本地测量数据。请检查颈部并手动调整皮肤。
+NO LOOKS SAVED IN FURRVI STUDIO YET. SAVE ONE THERE, THEN PRESS REFRESH.	FurrVI Studio 中还没有已保存的外观。请先在那里保存一个，然后按「刷新」。
+No looks saved in FurrVI Studio yet. Save one there, then press Refresh.	FurrVI Studio 中还没有已保存的外观。请先在那里保存一个，然后按「刷新」。
+NO MATCHING BODIES.	没有匹配的身体。
+No matching bodies.	没有匹配的身体。
+NO MATCHING FAVORITES. CHOOSE ALL AND CLICK A STAR OR PRESS INSERT.	没有匹配的收藏。请选择「全部」，然后点击星标或按 Insert。
+No matching favorites. Choose All and click a star or press Insert.	没有匹配的收藏。请选择「全部」，然后点击星标或按 Insert。
+NO MATCHING FIT	没有匹配的适配
+No matching fit	没有匹配的适配
+NO MATCHING FIT FOR THIS BODY. OUTFIT UNCHANGED.	该身体没有匹配的适配。服装未更改。
+No matching fit for this body. Outfit unchanged.	该身体没有匹配的适配。服装未更改。
+NO MATCHING MODELS. CHECK THE SEARCH AND PEOPLE LIST.	没有匹配的模型。请检查搜索内容与人物列表。
+No matching models. Check the search and people list.	没有匹配的模型。请检查搜索内容与人物列表。
+NO MATCHING PRESETS. CLEAR THE SEARCH TO SEE ALL COLOURS.	没有匹配的预设。清除搜索即可查看所有颜色。
+No matching presets. Clear the search to see all colours.	没有匹配的预设。清除搜索即可查看所有颜色。
+NO MATCHING STYLES. CLEAR THE SEARCH TO SEE ALL STYLES.	没有匹配的样式。清除搜索即可查看所有样式。
+No matching styles. Clear the search to see all styles.	没有匹配的样式。清除搜索即可查看所有样式。
+NO MODEL FILES IN THE FOLDER YET.	文件夹里还没有模型文件。
+No model files in the folder yet.	文件夹里还没有模型文件。
+NO PERSON OF THE LIST HAS CLOTHES OF THEIR OWN FOR THIS BODY.	列表中没有人拥有适合该身体的专属衣服。
+No person of the list has clothes of their own for this body.	列表中没有人拥有适合该身体的专属衣服。
+NO PICK HINT	无选择提示
+No pick hint	无选择提示
+NO PIECE WORN NOW CAN BE RESHAPED HERE (TOPS, TROUSERS, DRESSES AND SUITS CAN).	当前穿着的单件都无法在这里重塑形状（上衣、长裤、连衣裙和套装可以）。
+No piece worn now can be reshaped here (tops, trousers, dresses and suits can).	当前穿着的单件都无法在这里重塑形状（上衣、长裤、连衣裙和套装可以）。
+NO PIECES SELECTED.	未选择单件。
+No pieces selected.	未选择单件。
+NO PROJECTS IN YOUR WORKSHOP FOLDER YET.	你的 Workshop 文件夹里还没有项目。
+No projects in your Workshop folder yet.	你的 Workshop 文件夹里还没有项目。
+NO READABLE ADULTS WITHIN 4 M.	4 米内没有可读取的成年人。
+No readable adults within 4 m.	4 米内没有可读取的成年人。
+NO READABLE OUTFIT LIST. CAPTURE AN ENCOUNTERED ADULT INSTEAD.	没有可读取的服装列表。请改为捕捉遇到的成年人。
+No readable outfit list. Capture an encountered adult instead.	没有可读取的服装列表。请改为捕捉遇到的成年人。
+NO RECENT PICKS HERE. CHOOSE ALL TO BROWSE.	这里没有最近的选择。选择「全部」可浏览。
+No recent picks here. Choose All to browse.	这里没有最近的选择。选择「全部」可浏览。
+NO SAVED GARMENTS YET.	还没有已保存的衣服。
+No saved garments yet.	还没有已保存的衣服。
+NO SHARED CHARACTERS IN THE FOLDER YET.	文件夹里还没有共享的角色。
+NO SKINNED PARTS FOUND. SWITCH TO AUTO-RIG ONLY FOR A FULL, UPRIGHT A OR T POSE.	未找到蒙皮部件。请改用「仅自动绑定」，模型需为完整、直立的 A 形或 T 形姿势。
+No skinned parts found. Switch to auto-rig only for a full, upright A or T pose.	未找到蒙皮部件。请改用「仅自动绑定」，模型需为完整、直立的 A 形或 T 形姿势。
+NO SLIDER LIST FOUND: THE MODMEE_CONTROLS_DEFAULT FILES BELONG NEXT TO THE MOD.	未找到滑条列表：modmee_controls_default 文件应放在 mod 旁边。
+No slider list found: the modmee_controls_default files belong next to the mod.	未找到滑条列表：modmee_controls_default 文件应放在 mod 旁边。
+NO SLIDERS HERE FOR THIS CHARACTER.	这个角色在这里没有可调项。
+NO STABLE, ELIGIBLE ADULT WITHIN 4 M. NO OTHER PERSON SUBSTITUTED.	4 米内没有稳定且符合条件的成年人。未替换为其他人。
+No stable, eligible adult within 4 m. No other person substituted.	4 米内没有稳定且符合条件的成年人。未替换为其他人。
+NO STORY INVENTORY	无剧情物品栏
+No story inventory	无剧情物品栏
+NO STORY SLOTS FOR THIS CHARACTER YET. SAVE CURRENT CHARACTER OR IMPORT A COPIED FILE.	该角色还没有剧情槽位。请保存当前角色或导入复制的文件。
+No story slots for this character yet. Save current character or import a copied file.	该角色还没有剧情槽位。请保存当前角色或导入复制的文件。
+NO TOP OR BOTTOM FOR THIS BODY WAS FOUND, SO THE CLOTHES WERE LEFT AS THEY ARE.	未找到该身体可用的上衣或下装，因此衣服保持原样。
+No top or bottom for this body was found, so the clothes were left as they are.	未找到该身体可用的上衣或下装，因此衣服保持原样。
+NO UPLOAD	无上传
+No upload	无上传
+NO USABLE BONES: IT IS FITTED BY ITS SIZE AND PLACE.	没有可用骨骼：它按大小和位置进行装配。
+No usable bones: it is fitted by its size and place.	没有可用骨骼：它按大小和位置进行装配。
+NO USABLE DATA.	没有可用数据。
+No usable data.	没有可用数据。
+NO WORLD CHANGE	无世界更改
+No world change	无世界更改
+NO-BLOCK	no-block
+no-block	no-block
+NO-PRESET	no-preset
+no-preset	no-preset
+NO-TABLE	no-table
+no-table	no-table
+NOBODY CLOSE TO YOU: STAND NEAR THE PERSON FIRST, THEN PRESS THIS AGAIN.	你附近没有人：请先靠近那个人，然后再按一次。
+Nobody close to you: stand near the person first, then press this again.	你附近没有人：请先靠近那个人，然后再按一次。
+NOBODY FITS. CLEAR THE SEARCH BOX OR CHOOSE 'ANY AGE' AND 'ANY SKIN'.	没有符合的人。请清除搜索框，或选择「任意年龄」和「任意肤色」。
+Nobody fits. Clear the search box or choose 'Any age' and 'Any skin'.	没有符合的人。请清除搜索框，或选择「任意年龄」和「任意肤色」。
+NOBODY FITS. CLEAR THE SEARCH BOX OR CHOOSE 'EVERYONE', 'ANY AGE' AND 'ANY SKIN' ON THE PEOPLE PAGE.	没有符合的人。请在「人物」页面清除搜索框，或选择「所有人」「任意年龄」和「任意肤色」。
+Nobody fits. Clear the search box or choose 'Everyone', 'Any age' and 'Any skin' on the People page.	没有符合的人。请在「人物」页面清除搜索框，或选择「所有人」「任意年龄」和「任意肤色」。
+NOBODY FITS. CLEAR THE SEARCH BOX OR CHOOSE 'EVERYONE', 'ANY AGE' AND 'ANY SKIN'.	没有符合的人。请清除搜索框，或选择「所有人」「任意年龄」和「任意肤色」。
+Nobody fits. Clear the search box or choose 'Everyone', 'Any age' and 'Any skin'.	没有符合的人。请清除搜索框，或选择「所有人」「任意年龄」和「任意肤色」。
+NOBODY HERE FITS '	这里没有符合的人 '
+NOBODY NEAR YOU CAN BE EDITED (ADULTS ONLY). STAND NEXT TO THE PERSON, THEN PRESS THIS AGAIN.	你附近没有可编辑的人（仅限成年人）。请站到那个人身边，然后再按一次。
+Nobody near you can be edited (adults only). Stand next to the person, then press this again.	你附近没有可编辑的人（仅限成年人）。请站到那个人身边，然后再按一次。
+NOBODY OF THAT NAME.	没有叫这个名字的人。
+Nobody of that name.	没有叫这个名字的人。
+NOD	点头
+Nod	点头
+NON-PROFIT ACTIVITIES ONLY	仅限非营利活动
+Non-profit activities only	仅限非营利活动
+NONE	无
+NONE OF THESE PIECES CAN GO ON NOW. NOTHING CHANGED.	这些单件现在都无法穿上。未做任何更改。
+None of these pieces can go on now. Nothing changed.	这些单件现在都无法穿上。未做任何更改。
+NONE YET	暂无
+none yet	暂无
+NOSE	鼻子
+NOSE BRIDGE	鼻梁
+NOSE LENGTH (SHORTER)	鼻子长度（更短）
+NOSE TIP HEIGHT	鼻尖高度
+NOSE WIDTH	鼻子宽度
+NOT CHECKED	未检查
+not checked	未检查
+NOT CHECKED YET.	尚未核对。
+Not checked yet.	尚未核对。
+NOT CLEAR WHAT THESE MOVE	不清楚这些会改变什么
+NOT CONFIRMED	未确认
+Not confirmed	未确认
+NOT REQUIRED	非必需
+Not required	非必需
+NOT SET	未设置
+Not set	未设置
+NOT SHOWN HERE: OUTFIT 	此处未显示：服装 
+Not shown here: Outfit 	此处未显示：服装 
+NOT-READY	not-ready
+not-ready	not-ready
+NOTHING FITS THE SEARCH. CLEAR THE SEARCH BOX TO SEE THEM ALL.	没有符合搜索的结果。清除搜索框即可查看全部。
+Nothing fits the search. Clear the search box to see them all.	没有符合搜索的结果。清除搜索框即可查看全部。
+NOTHING HERE MOVES A VISIBLE PART OF THIS BODY. SHOW ALL CONTROLS LISTS THE REST; MEASURE NAMES THEM ANEW.	这里没有能移动该身体可见部位的项。「显示全部控件」会列出其余项；「测量」会重新命名它们。
+Nothing here moves a visible part of this body. Show all controls lists the rest; Measure names them anew.	这里没有能移动该身体可见部位的项。「显示全部控件」会列出其余项；「测量」会重新命名它们。
+NOTHING MORE GOES INTO THE GAME'S WARDROBE.	没有更多内容能放入游戏衣柜了。
+Nothing more goes into the game's wardrobe.	没有更多内容能放入游戏衣柜了。
+NOTHING ON THIS PAGE FITS THE SEARCH. CLEAR THE SEARCH BOX TO SEE THEM ALL.	此页面没有符合搜索的内容。清除搜索框即可查看全部。
+Nothing on this page fits the search. Clear the search box to see them all.	此页面没有符合搜索的内容。清除搜索框即可查看全部。
+NOTHING TO CHOOSE HERE.	这里没有可选择的项。
+Nothing to choose here.	这里没有可选择的项。
+NOTHING TO REDO.	没有可重做的内容。
+Nothing to redo.	没有可重做的内容。
+NOTHING TO SAVE YET. IMPORT A GARMENT OR A CHARACTER FIRST, WITH CUSTOM CLOTHING OR MODELS.	还没有可保存的内容。请先通过「自定义衣服」或「模型」导入衣服或角色。
+Nothing to save yet. Import a garment or a character first, with Custom clothing or Models.	还没有可保存的内容。请先通过「自定义衣服」或「模型」导入衣服或角色。
+NOTHING TO SAVE YET: PICK CLOTHES ON THE CLOTHES PAGE FIRST.	还没有可保存的内容：请先在「衣服」页面挑选衣服。
+Nothing to save yet: pick clothes on the Clothes page first.	还没有可保存的内容：请先在「衣服」页面挑选衣服。
+NOTHING TO SET HERE IN THIS BUILD.	此版本在这里没有可设置项。
+NOTHING TO UNDO.	没有可撤销的内容。
+Nothing to undo.	没有可撤销的内容。
+NPC PREVIEW CANCELLED OR TIMED OUT. SAVED COPY KEPT. RETRY LOAD.	NPC 预览已取消或超时。已保存的副本保留。请重试「载入」。
+NPC preview cancelled or timed out. Saved copy kept. Retry Load.	NPC 预览已取消或超时。已保存的副本保留。请重试「载入」。
+NPC UNAVAILABLE OR DAMAGED. NO PREVIEW STARTED.	NPC 不可用或已损坏。未开始预览。
+NPC unavailable or damaged. No preview started.	NPC 不可用或已损坏。未开始预览。
+NPC VARIANTS	NPC 变体
+NPC variants	NPC 变体
+NPCS / ENTER LOADS A PRIVATE PREVIEW	NPCs / Enter 载入私人预览
+NPCs / Enter loads a private preview	NPCs / Enter 载入私人预览
+OFF	关闭
+Off	关
+OFF IN MODMEE.INI (WALK_STYLE=0): THE GAME'S OWN WALK.	modmee.ini 中为关（walk_style=0）：使用游戏自带行走。
+Off in modmee.ini (walk_style=0): the game's own walk.	modmee.ini 中为关（walk_style=0）：使用游戏自带行走。
+OFF: A PERSON'S LOOK GOES ON WITHOUT ITS FRECKLES, MOLES AND AGE SPOTS THERE. LUCIA'S AND JASON'S OWN ARE NOT TOUCHED.	关：穿上人物外观时，不带其雀斑、痣和老年斑。Lucia 和 Jason 自身的不受影响。
+Off: a person's look goes on without its freckles, moles and age spots there. Lucia's and Jason's own are not touched.	关：穿上人物外观时，不带其雀斑、痣和老年斑。Lucia 和 Jason 自身的不受影响。
+OLDER	更早
+Older	更早
+OLDER BUILDS	旧版本
+older builds	旧版本
+ON	开启
+ON NOW	当前启用
+on now	当前启用
+ON: THE CHARACTER WEARS THE LOOK OF THE PERSON YOU PICKED (PAGE SOMEONE'S LOOK). OFF: THEIR OWN LOOK.	开：角色穿上你所选人物的外观（「借用外观」页面）。关：使用其自身外观。
+On: the character wears the look of the person you picked (page Someone's look). Off: their own look.	开：角色穿上你所选人物的外观（「借用外观」页面）。关：使用其自身外观。
+ONE CLICK OR ENTER SWITCHES. WHAT YOU CHANGED ON THE ONE IN THE EDITOR STAYS ON THEM.	单击或按 Enter 即可切换。你在编辑器中对此人所做的更改仍会保留在其身上。
+One click or Enter switches. What you changed on the one in the editor stays on them.	单击或按 Enter 即可切换。你在编辑器中对此人所做的更改仍会保留在其身上。
+ONE PER CATEGORY. AN EXTRA LAYER MAY LOWER FPS.	每个分类一件。额外一层可能会降低 FPS。
+One per category. An extra layer may lower FPS.	每个分类一件。额外一层可能会降低 FPS。
+ONLY FOR THE CHARACTER YOU PLAY NOW.	仅对当前游玩的角色有效。
+Only for the character you play now.	仅对当前游玩的角色有效。
+ONLY MATCHING CUTS ARE SHOWN. CHANGING THE FILTER KEEPS YOUR CURRENT OUTFIT.	仅显示匹配的发型。更改筛选后仍会保留你当前的服装。
+Only matching cuts are shown. Changing the filter keeps your current outfit.	仅显示匹配的发型。更改筛选后仍会保留你当前的服装。
+OPEN OR REFRESH	打开或刷新
+Open or refresh	打开或刷新
+OPEN SHARED FOLDER	打开共享文件夹
+OPEN THE FOLDER	打开文件夹
+Open the folder	打开文件夹
+OPEN THIS ON LUCIA OR JASON IN FREE ROAM.	请在自由漫游中对 Lucia 或 Jason 打开这个。
+Open this on Lucia or Jason in free roam.	请在自由漫游中对 Lucia 或 Jason 打开这个。
+OPEN VEST	开襟背心
+Open vest	开襟背心
+Original	原始
+ORIGINAL / 	原始 / 
+Original / 	原始 / 
+ORIGINAL CUT	原版发型
+Original cut	原版发型
+ORIGINAL EYES IN THE EDITOR ONLY	仅在编辑器中使用原版眼睛。
+Original eyes in the editor only	仅在编辑器中使用原版眼睛。
+ORIGINAL LOOK PREVIEWED.	已预览原版外观。
+Original look previewed.	已预览原版外观。
+ORIGINAL PIECES NOT CONFIRMED. RETRY LOAD WHEN THE OUTFIT IS AVAILABLE.	原版单件未确认。待服装可用后重试「加载」。
+Original pieces not confirmed. Retry Load when the outfit is available.	原版单件未确认。待服装可用后重试「加载」。
+ORIGINAL PRESET REQUESTED.	已请求原版预设。
+Original preset requested.	已请求原版预设。
+ORIGINAL SNAPSHOT	原始快照
+Original snapshot	原始快照
+OTHER	其他
+Other	其他
+OTHER STYLES	其他样式
+Other styles	其他样式
+OUTFIT 	服装 
+Outfit 	服装 
+OUTFIT CHANGED, MISSING OR UNREADABLE. RESELECT IT ON OUTFITS.	服装已更改、缺失或无法读取。请在「服装」页面重新选择。
+Outfit changed, missing or unreadable. Reselect it on Outfits.	服装已更改、缺失或无法读取。请在「服装」页面重新选择。
+OUTFIT CHANGED. WAIT FOR IT TO SETTLE.	服装已更改。请等其稳定。
+Outfit changed. Wait for it to settle.	服装已更改。请等其稳定。
+OUTFIT IDS SELECT CLOTHES. SAVE A PREVIEW TO FREEZE READABLE APPEARANCE.	服装 ID 用于选择衣服。保存一份预览可固定可读取的外观。
+Outfit IDs select clothes. Save a preview to freeze readable appearance.	服装 ID 用于选择衣服。保存一份预览可固定可读取的外观。
+OUTFIT PRESET. USE F5 > OUTFITS FOR SAVED OUTFITS. IMPORT EXPECTS A CHARACTER FILE.	服装预设。已保存的服装请使用 F5 > 服装。导入需要角色文件。
+Outfit preset. Use F5 > Outfits for saved outfits. Import expects a character file.	服装预设。已保存的服装请使用 F5 > 服装。导入需要角色文件。
+OUTFIT READ BACK FROM GTA. CHECK THE WARDROBE BEFORE YOUR NEXT NORMAL SAVE.	已从 GTA 读回服装。请在下次正常保存前检查衣柜。
+Outfit read back from GTA. Check the wardrobe before your next normal save.	已从 GTA 读回服装。请在下次正常保存前检查衣柜。
+OUTFIT, CHARACTER OR WARDROBE CHANGED. SAVE CANCELLED.	服装、角色或衣柜已更改。保存已取消。
+Outfit, character or wardrobe changed. Save cancelled.	服装、角色或衣柜已更改。保存已取消。
+OUTFITS	服装
+OUTFITS & UNIFORMS	服装与制服
+Outfits & Uniforms	服装与制服
+OWN LOOK	自身外观
+own look	自身外观
+OWN LOOK FIRST	先用自身外观
+own look first	先用自身外观
+PAGE	页
+Page	页
+PANTS	长裤
+Pants	长裤
+PART BY PART: CHEST, BELLY AND THE OTHER PARTS IN THE STRIP AT THE TOP, OR DRAG THE DOTS ON THE BODY ITSELF.	逐部位调整：胸部、腹部以及顶部条带中的其他部位，或直接拖动身体上的圆点。
+Part by part: Chest, Belly and the other parts in the strip at the top, or drag the dots on the body itself.	逐部位调整：胸部、腹部以及顶部条带中的其他部位，或直接拖动身体上的圆点。
+PART BY PART: CHEST, BELLY AND THE OTHER PARTS IN THE STRIP AT THE TOP.	逐部位调整：胸部、腹部以及顶部条带中的其他部位。
+Part by part: Chest, Belly and the other parts in the strip at the top.	逐部位调整：胸部、腹部以及顶部条带中的其他部位。
+PARTIAL APPEARANCE. COLOURS, HEIGHT AND HIDDEN DETAILS MAY DIFFER. F2 SAVES A NAMED COPY.	外观不完整。颜色、身高和隐藏细节可能不同。按 F2 可保存一个命名副本。
+Partial appearance. Colours, height and hidden details may differ. F2 saves a named copy.	外观不完整。颜色、身高和隐藏细节可能不同。按 F2 可保存一个命名副本。
+PARTIAL LOAD. BASE LOOK UNAVAILABLE. CHECK THE PEOPLE LIST.	部分加载。基础外观不可用。请检查人物列表。
+Partial load. Base look unavailable. Check the people list.	部分加载。基础外观不可用。请检查人物列表。
+PARTIAL ONLY. SOME FIELDS UNAVAILABLE OR DIFFERENT.	仅部分可用。部分字段不可用或不同。
+Partial only. Some fields unavailable or different.	仅部分可用。部分字段不可用或不同。
+PASTE OUTFIT LINK	粘贴服装链接
+Paste outfit link	粘贴服装链接
+PELVIS	骨盆
+Pelvis	骨盆
+PENIS	阴茎
+Penis	阴茎
+PENIS: SHAPE 2	阴茎：形状 2
+Penis: shape 2	阴茎：形状 2
+PENIS: SHAPE 3	阴茎：形状 3
+Penis: shape 3	阴茎：形状 3
+PENIS: SHAPE 4	阴茎：形状 4
+Penis: shape 4	阴茎：形状 4
+PENIS: SIZE	阴茎：大小
+Penis: size	阴茎：大小
+PEOPLE	人物
+People	人物
+PEOPLE LIST MISSING, UNREADABLE OR EMPTY. RESTORE MODMEE_PEOPLE.TXT BESIDE MODMEE.ASI. RETRYING AUTOMATICALLY.	人物列表缺失、无法读取或为空。请将 modmee_people.txt 放回 modmee.asi 旁边。正在自动重试。
+People list missing, unreadable or empty. Restore modmee_people.txt beside modmee.asi. Retrying automatically.	人物列表缺失、无法读取或为空。请将 modmee_people.txt 放回 modmee.asi 旁边。正在自动重试。
+PEOPLE OF THE WORLD	世界中的人
+PEOPLE'S OUTFITS	他人的服装
+PERSON	人物
+Person	人物
+PERSON CHANGED OR LEFT. SCAN AGAIN. NOBODY CAPTURED.	人物已更改或已离开。请再次扫描。未捕捉到任何人。
+Person changed or left. Scan again. Nobody captured.	人物已更改或已离开。请再次扫描。未捕捉到任何人。
+PGDN	PgDn
+PgDn	PgDn
+PGUP	PgUp
+PgUp	PgUp
+PICK A PLACE.	选择一个位置。
+Pick a place.	选择一个位置。
+PICK SOMEONE TO PREVIEW. ONLY A CONFIRMED APPLY TO ALL UPDATES MATCHING NPCS.	请选择一个人进行预览。只有确认后的「应用到全部」才会更新匹配的 NPC。
+Pick someone to preview. Only a confirmed Apply to all updates matching NPCs.	请选择一个人进行预览。只有确认后的「应用到全部」才会更新匹配的 NPC。
+PICK THE PIECES TO WEAR   ENTER SELECT   UNDO REVERTS A TRY-ON	挑选要穿的单件   Enter 选择   Undo 撤销试穿
+Pick the pieces to wear   Enter select   Undo reverts a try-on	挑选要穿的单件   Enter 选择   Undo 撤销试穿
+PICTURE	图片
+Picture	图片
+PIECE	单件
+PIECES MADE FOR THE OTHER SEX'S BODY GO ON TOO. SOME SIT LOOSELY OR CUT INTO THE BODY, AND A FEW DO NOT SHOW AT ALL.	为另一种性别身体制作的单件也能穿上。有些会松垮或嵌入身体，还有少数完全不会显示。
+Pieces made for the other sex's body go on too. Some sit loosely or cut into the body, and a few do not show at all.	为另一种性别身体制作的单件也能穿上。有些会松垮或嵌入身体，还有少数完全不会显示。
+PIERCINGS & EARRINGS	穿孔与耳环
+Piercings & Earrings	穿孔与耳环
+PLATINUM	铂金
+Platinum	铂金
+PLATINUM UNDERCUT MULLET CAN FLOAT ON THIS HEAD. FIT USES CHOPPY MULLET FOR THIS SESSION AND KEEPS YOUR SAVED CUT.	Platinum Undercut Mullet 在这个头部上可能会悬浮。本次会话的适配将改用 Choppy Mullet，并保留你已保存的发型。
+Platinum Undercut Mullet can float on this head. Fit uses Choppy Mullet for this session and keeps your saved cut.	Platinum Undercut Mullet 在这个头部上可能会悬浮。本次会话的适配将改用 Choppy Mullet，并保留你已保存的发型。
+PLAY	播放
+Play	播放
+PLAY AS NEEDS VISE ABI 1.6 WITH HOOKS, SCRIPT TICK AND GAME NATIVES. CHECK THE HOST BEFORE IMPORTING.	Play as 需要 VISE ABI 1.6（含钩子、脚本 tick 与游戏 natives）。导入前请检查宿主。
+Play as needs VISE ABI 1.6 with hooks, script tick and game natives. Check the host before importing.	Play as 需要 VISE ABI 1.6（含钩子、脚本 tick 与游戏 natives）。导入前请检查宿主。
+PLAYER OR CLOTHES CHANGED. CHECK THE SLOT AGAIN.	玩家或衣服已更改。请再次检查该槽位。
+Player or clothes changed. Check the slot again.	玩家或衣服已更改。请再次检查该槽位。
+POLITICAL/RELIGIOUS ACTS	政治/宗教行为
+Political/religious acts	政治/宗教行为
+POSE HELD. YOU CAN STILL MOVE THE CAMERA AND ADJUST SLIDERS.	姿势已保持。你仍可移动相机并调整滑条。
+Pose held. You can still move the camera and adjust sliders.	姿势已保持。你仍可移动相机并调整滑条。
+POSE JOB	姿势任务
+pose job	姿势任务
+POSES AND ANGLES	姿势与角度
+Poses and angles	姿势与角度
+PRESS AGAIN	再按一次
+press again	再按一次
+PRESS AGAIN TO REMOVE	再按一次以移除
+press again to remove	再按一次以移除
+PRESS F5 TO PLAY. OPEN IT AGAIN TO KEEP EDITING.	按 F5 返回游玩。再次打开可继续编辑。
+Press F5 to play. Open it again to keep editing.	按 F5 返回游玩。再次打开可继续编辑。
+PRESS TWICE	按两次
+press twice	按两次
+PREVIEW	预览
+Preview	预览
+PREVIEW (UPDATING THE EXACT FIT...)	预览（正在更新精确适配……）
+Preview (updating the exact fit...)	预览（正在更新精确适配……）
+PREVIEW BODY ONLY. KEEP HEAD AND OUTFIT.	仅预览身体。保留头部与服装。
+Preview body only. Keep head and outfit.	仅预览身体。保留头部与服装。
+PREVIEW CANCELLED.	预览已取消。
+Preview cancelled.	预览已取消。
+PREVIEW CANCELLED. WORLD EDITS UNCHANGED.	预览已取消。世界更改保持不变。
+Preview cancelled. World edits unchanged.	预览已取消。世界更改保持不变。
+PREVIEW COLOUR	预览颜色
+Preview colour	预览颜色
+PREVIEW DISABLED FOR THIS SESSION.	本次会话已禁用预览。
+Preview disabled for this session.	本次会话已禁用预览。
+PREVIEW MODEL UNAVAILABLE.	预览模型不可用。
+Preview model unavailable.	预览模型不可用。
+PREVIEW MOVEMENT RESUMED.	预览动作已恢复。
+Preview movement resumed.	预览动作已恢复。
+PREVIEW ON MODMEE'S APPROXIMATE BODY	在 Modmee 的近似身体上预览
+Preview on Modmee's approximate body	在 Modmee 的近似身体上预览
+PREVIEW ON THE GAME'S BODY	在游戏的身体上预览
+Preview on the game's body	在游戏的身体上预览
+PREVIEW ONLY	仅预览
+Preview only	仅预览
+PREVIEW ONLY. CHECKING EQUIPPED PIECES AND BODY CONTROLS.	仅预览。正在检查已穿戴的单件与身体控件。
+Preview only. Checking equipped pieces and body controls.	仅预览。正在检查已穿戴的单件与身体控件。
+PREVIEW ORIGINAL BODY	预览原版身体
+Preview original body	预览原版身体
+PREVIEW READY. APPLY TO KEEP IT OR CANCEL TO GO BACK.	预览就绪。按「应用」保留，或按「取消」返回。
+Preview ready. Apply to keep it or Cancel to go back.	预览就绪。按「应用」保留，或按「取消」返回。
+PREVIEW RGB	预览 RGB
+Preview RGB	预览 RGB
+PREVIEW ROTATION UNAVAILABLE.	预览旋转不可用。
+Preview rotation unavailable.	预览旋转不可用。
+PREVIEW STUDIO	预览工作室
+Preview studio	预览工作室
+PREVIEW UNAVAILABLE. YOU ARE EDITING JASON DIRECTLY.	无法预览。你正在直接编辑 Jason。
+PREVIEW UNAVAILABLE. YOU ARE EDITING LUCIA DIRECTLY.	无法预览。你正在直接编辑 Lucia。
+PREVIOUS	上一个
+Previous	上一个
+PREVIOUS GARMENT	上一件衣服
+Previous garment	上一件衣服
+PREVIOUS MATERIAL	上一个材质
+Previous material	上一个材质
+PREVIOUS PAGE	上一页
+Previous page	上一页
+PREVIOUS SAVED OUTFITS	之前的已保存服装
+Previous saved outfits	之前的已保存服装
+PRIVATE AVATAR PREVIEW	私人化身预览
+Private avatar preview	私人化身预览
+PRIVATE DRAFT. SAVE EDITS IN SAVED CHARACTERS. APPLY TO ALL TWICE CHANGES THE WORLD.	私人草稿。请在「已保存的角色」中保存编辑。按两次「应用到全部」才会更改世界。
+Private draft. Save edits in Saved characters. Apply to all twice changes the world.	私人草稿。请在「已保存的角色」中保存编辑。按两次「应用到全部」才会更改世界。
+PRIVATE NPC COPY	私人 NPC 副本
+Private NPC copy	私人 NPC 副本
+PRIVATE PREVIEW	私人预览
+PROFILE CHANGED OR BUSY. CHECK THE FILE.	配置文件已更改或正被占用。请检查该文件。
+Profile changed or busy. Check the file.	配置文件已更改或正被占用。请检查该文件。
+PROFILE SAVED. APPLY BEFORE LAUNCHING AGAIN.	配置文件已保存。请先应用再重新启动。
+Profile saved. Apply before launching again.	配置文件已保存。请先应用再重新启动。
+PROJECTS	项目
+Projects	项目
+PROJECTS READ AGAIN.	已重新读取项目。
+Projects read again.	已重新读取项目。
+PROPORTIONS AND SKIN	比例与皮肤
+Proportions and skin	比例与皮肤
+PROVIDED BY SKETCHFAB	由 Sketchfab 提供
+Provided by Sketchfab	由 Sketchfab 提供
+PUPIL SIZE	瞳孔大小
+PUT A PERSON'S LOOK ON LUCIA FIRST: THE HEAD GOES ONTO THAT BODY.	请先将人物的外观穿到 Lucia 身上：头部会装到那个身体上。
+Put a person's look on Lucia first: the head goes onto that body.	请先将人物的外观穿到 Lucia 身上：头部会装到那个身体上。
+PUT BACK THE LAST DELETED	恢复上次删除的内容
+Put back the last deleted	恢复上次删除的内容
+PUT ON	穿上
+PUT THE OUTFIT ON FIRST (IT CHANGED OR THE LIST MOVED).	请先穿上服装（它已更改或列表已移动）。
+Put the outfit on first (it changed or the list moved).	请先穿上服装（它已更改或列表已移动）。
+PUTTING THE LOOK ON	正在穿上外观
+Putting the look on	正在穿上外观
+RANDOM	随机
+Random	随机
+RANDOM ACCESSORIES	随机配件
+random accessories	随机配件
+RANDOM HAIR	随机头发
+random hair	随机头发
+RANDOM MAKEUP AND NAILS	随机妆容与美甲
+random makeup and nails	随机妆容与美甲
+RANDOM SLIDERS ON THIS PAGE	随机调整本页滑块
+random sliders on this page	随机调整本页滑块
+RANDOM TATTOOS	随机纹身
+random tattoos	随机纹身
+READ EVERYONE ONCE	读取所有人一次
+READ FROM THE FILE'S MATERIALS AND TEXTURES, GATHERED INTO REGIONS. THE GAME PAINTS EACH REGION ONE COLOUR: PRINTS AND FINE DETAIL DO NOT TRANSFER.	从文件的材质与贴图中读取，并归并成若干区域。游戏会给每个区域涂上单一颜色：印花和细节无法转移。
+Read from the file's materials and textures, gathered into regions. The game paints each region one colour: prints and fine detail do not transfer.	从文件的材质与贴图中读取，并归并成若干区域。游戏会给每个区域涂上单一颜色：印花和细节无法转移。
+READ THEM WITH MY VICERPF.EXE	用我的 vicerpf.exe 读取它们
+Read them with my vicerpf.exe	用我的 vicerpf.exe 读取它们
+READABLE FIELDS MATCH. HIDDEN DETAILS UNVERIFIED.	可读取字段一致。隐藏细节未验证。
+Readable fields match. Hidden details unverified.	可读取字段一致。隐藏细节未验证。
+READING EVERYONE TAKES SOME MINUTES; YOU CAN KEEP PLAYING. NOTHING IS PUT ON ANYONE. AFTER THAT EVERY LOOK GOES ON IN ABOUT A SECOND.	读取所有人需要几分钟；期间可以继续游玩。不会给任何人穿上任何东西。之后每次穿外观只需约一秒。
+Reading everyone takes some minutes; you can keep playing. Nothing is put on anyone. After that every look goes on in about a second.	读取所有人需要几分钟；期间可以继续游玩。不会给任何人穿上任何东西。之后每次穿外观只需约一秒。
+READING THE GAME'S WARDROBE...	正在读取游戏衣柜……
+Reading the game's wardrobe...	正在读取游戏衣柜……
+READING THE WARDROBE. TRY IMPORTING AGAIN IN A MOMENT.	正在读取衣柜。请稍候再重试导入。
+Reading the wardrobe. Try importing again in a moment.	正在读取衣柜。请稍候再重试导入。
+READING...	正在读取……
+Reading...	正在读取……
+Ready	就绪
+Recent	最近
+RECENT IN OTHER CATEGORIES	其他分类中的最近
+Recent in other categories	其他分类中的最近
+RECENT WARDROBE PICKS THIS SESSION.	本次会话中最近的衣柜选择。
+Recent wardrobe picks this session.	本次会话中最近的衣柜选择。
+RECOVERY / ENTER RESTORES A COPY	恢复 / Enter 恢复副本
+Recovery / Enter restores a copy	恢复 / Enter 恢复副本
+RECOVERY COPIES	恢复副本
+Recovery copies	恢复副本
+RED	红色
+Red	红色
+REDISTRIBUTION	重新分发
+Redistribution	重新分发
+REDISTRIBUTION OF ALTERED MODEL	修改后模型的重新分发
+Redistribution of altered model	修改后模型的重新分发
+REDO	重做
+Redo	重做
+REFRESH	刷新
+Refresh	刷新
+REFRESH FROM DISK	从磁盘刷新
+Refresh from disk	从磁盘刷新
+REFRESH OUTFIT IDS	刷新服装 ID
+Refresh outfit IDs	刷新服装 ID
+REFRESH OUTFITS	刷新服装
+Refresh outfits	刷新服装
+REFRESH SHAPE LIBRARY	刷新形状库
+Refresh shape library	刷新形状库
+REFRESHING SAVED OUTFITS...	正在刷新已保存的服装……
+Refreshing saved outfits...	正在刷新已保存的服装……
+REGIONAL FAT	分区体脂
+REGIONAL MUSCLE	分区肌肉
+RELEASE THE WHEEL OR SELECT PREVIEW RGB. APPLY SAVES THE COLOUR FOR WHEN F5 CLOSES.	松开滚轮，或选择「预览 RGB」。「应用」会保存颜色，待 F5 关闭后生效。
+Release the wheel or select Preview RGB. Apply saves the colour for when F5 closes.	松开滚轮，或选择「预览 RGB」。「应用」会保存颜色，待 F5 关闭后生效。
+RELEVANT	相关
+Relevant	相关
+REMOVE	移除
+REMOVE GAME LAYERS	移除游戏层
+Remove game layers	移除游戏层
+RENAME	重命名
+REPAIR NEEDS THE PLAYED STORY CHARACTER. FINISH THE CURRENT CHANGE AND SWITCH NAKED OFF.	修复需要正在游玩的剧情角色。请完成当前更改并关闭「裸体」。
+Repair needs the played story character. Finish the current change and switch Naked off.	修复需要正在游玩的剧情角色。请完成当前更改并关闭「裸体」。
+REPLACE WITH THIS LOOK	用此外观替换
+Replace with this look	用此外观替换
+REQUIRED	必需
+Required	必需
+REQUIRES COPY_ANY_SEX=1	需要 copy_any_sex=1
+Requires copy_any_sex=1	需要 copy_any_sex=1
+RESEARCH BY KLVS AND Z-ROX	研究由 KLVS 与 Z-ROX 完成
+Research by KLVS and Z-ROX	研究由 KLVS 与 Z-ROX 完成
+RESET	重置
+RESET EVERYTHING TO THE BASE LOOK	全部重置为基础外观
+RESET FIT	重置适配
+Reset fit	重置适配
+RESET IRISES	重置虹膜
+Reset irises	重置虹膜
+RESET NOT CONFIRMED.	重置未确认。
+Reset not confirmed.	重置未确认。
+RESET PREVIEW	重置预览
+Reset preview	重置预览
+RESTORE	恢复
+Restore	恢复
+RESTORE AS NEW	恢复为新
+Restore as new	恢复为新
+RESTORE FAILED. CHECK MODMEE_SAVED ACCESS. EXISTING SAVES KEPT.	恢复失败。请检查 modmee_saved 的访问权限。现有存档已保留。
+Restore failed. Check modmee_saved access. Existing saves kept.	恢复失败。请检查 modmee_saved 的访问权限。现有存档已保留。
+RESTORE LAST CHECKED APPEARANCE	恢复上次核对的外观
+Restore last checked appearance	恢复上次核对的外观
+RESTORE ORIGINAL BODY	恢复原版身体
+Restore original body	恢复原版身体
+RESTORE ORIGINAL COLOUR	恢复原版颜色
+Restore original colour	恢复原版颜色
+RESTORE ORIGINAL FACE	恢复原版面部
+Restore original face	恢复原版面部
+RESTORE THE ORIGINAL COLOUR	恢复原本的颜色
+Restore the original colour	恢复原本的颜色
+RESTORED THE LAST CHECKED F5 ENTRY. UNDO GOES BACK.	已恢复上次核对的 F5 条目。按 Undo 可返回。
+Restored the last checked F5 entry. Undo goes back.	已恢复上次核对的 F5 条目。按 Undo 可返回。
+RESUME MOVEMENT	恢复动作
+Resume movement	恢复动作
+RETRY	重试
+Retry	重试
+RETRY 	重试 
+Retry 	重试 
+RETRY UNSAVED NPC BACKUPS	重试未保存的 NPC 备份
+Retry unsaved NPC backups	重试未保存的 NPC 备份
+RETURN TO DEFAULTS	恢复默认
+RETURN TO JASON	返回 Jason
+Return to Jason	返回 Jason
+RETURN TO LUCIA	返回 Lucia
+Return to Lucia	返回 Lucia
+RETURN TO THIS LOOK'S BODY	返回此外观对应的身体
+Return to this look's body	返回此外观对应的身体
+RETURNING TO CHARACTER	正在返回角色
+Returning to Character	正在返回角色
+REVIEW	查看
+Review	查看
+REVIEW CLOTHES, HAIR AND BODY ART. UNDO BEFORE CLOSING F5 TO REVERT.	查看衣服、头发和身体彩绘。关闭 F5 前按 Undo 可还原。
+Review clothes, hair and body art. Undo before closing F5 to revert.	查看衣服、头发和身体彩绘。关闭 F5 前按 Undo 可还原。
+REVIEW FULL MODEL	查看完整模型
+Review full model	查看完整模型
+REVIEW OUTFIT	查看服装
+Review outfit	查看服装
+RIBS	肋骨
+Ribs	肋骨
+RIBS, LEFT	肋骨，左侧
+Ribs, left	肋骨，左侧
+RIBS, RIGHT	肋骨，右侧
+Ribs, right	肋骨，右侧
+RIGGED	已绑定
+Rigged	已绑定
+RIGGED CHARACTER	已绑定角色
+Rigged character	已绑定角色
+RIGHT	右
+Right	右侧
+RIGHT CLICK	右键点击
+Right click	右键点击
+RIGHT HIP	右髋部
+Right hip	右髋部
+RIGHT THIGH	右大腿
+Right thigh	右大腿
+RINGS	戒指
+Rings	戒指
+RIPPED	破洞
+Ripped	破洞
+ROOTS	发根
+Roots	发根
+ROSE	玫瑰
+Rose	玫瑰
+ROTATE	旋转
+RUN	运行
+Run	运行
+RUNS HIDDEN, ABOUT A MINUTE	隐藏运行，约一分钟
+Runs hidden, about a minute	隐藏运行，约一分钟
+SAVE	保存
+SAVE AS A MODMEE OUTFIT	保存为 Modmee 服装
+Save as a Modmee outfit	保存为 Modmee 服装
+SAVE CURRENT CHARACTER	保存当前角色
+SAVE FAILED. CHECK MODMEE_SAVED WRITE ACCESS, DISK SPACE AND ACTIVE PREVIEWS.	保存失败。请检查 modmee_saved 的写入权限、磁盘空间与进行中的预览。
+Save failed. Check modmee_saved write access, disk space and active previews.	保存失败。请检查 modmee_saved 的写入权限、磁盘空间与进行中的预览。
+SAVE FIT	保存适配
+Save fit	保存适配
+SAVE HERE	保存到这里
+Save here	保存到这里
+SAVE IT IF YOU LIKE IT	喜欢就保存下来
+save it if you like it	喜欢就保存下来
+SAVE LAST CAPTURE	保存上次捕捉
+Save last capture	保存上次捕捉
+SAVE LOCAL DIAGNOSTIC REPORT	保存本地诊断报告
+Save local diagnostic report	保存本地诊断报告
+SAVE NAME	保存名称
+SAVE SHARED COLOURS	保存共享颜色
+Save shared colours	保存共享颜色
+SAVE TO GTA WARDROBE	保存到 GTA 衣柜
+Save to GTA wardrobe	保存到 GTA 衣柜
+SAVE VARIANT	保存变体
+Save variant	保存变体
+SAVED	已保存
+Saved	已保存
+SAVED CHARACTER MISSING. REOPEN SAVED CHARACTERS OR RESTORE A RECOVERY COPY.	已保存的角色缺失。请重新打开「已保存的角色」，或从恢复副本恢复。
+Saved character missing. Reopen Saved characters or restore a recovery copy.	已保存的角色缺失。请重新打开「已保存的角色」，或从恢复副本恢复。
+SAVED COPY CHANGED. CANCEL AND SELECT IT AGAIN.	已保存的副本已更改。请取消并重新选择。
+Saved copy changed. Cancel and select it again.	已保存的副本已更改。请取消并重新选择。
+SAVED IN MODMEE.INI BY THE EDITOR	由编辑器保存在 modmee.ini 中
+Saved in modmee.ini by the editor	由编辑器保存在 modmee.ini 中
+SAVED LOOKS	已保存的外观
+Saved looks	已保存的外观
+SAVED LOOKS AND PROJECTS	已保存的外观与项目
+Saved looks and projects	已保存的外观与项目
+SAVED OUTFITS	已保存的服装
+SAVED PLUGINS/MODMEE_DIAGNOSTICS.TXT LOCALLY.	已在本地保存 plugins/modmee_diagnostics.txt。
+Saved plugins/modmee_diagnostics.txt locally.	已在本地保存 plugins/modmee_diagnostics.txt。
+SAVED PRIVATE NPC. ORIGINAL IN RECOVERY COPIES. PARTIAL APPEARANCE. ENTER SAVES NAME, ESC KEEPS COPY.	已保存私人 NPC。原版保存在「恢复副本」中。外观不完整。Enter 保存名称，Esc 保留副本。
+Saved private NPC. Original in Recovery copies. Partial appearance. Enter saves name, Esc keeps copy.	已保存私人 NPC。原版保存在「恢复副本」中。外观不完整。Enter 保存名称，Esc 保留副本。
+SAVED VARIANTS AND IMPORTS	已保存的变体与导入内容
+Saved variants and imports	已保存的变体与导入内容
+SAVED; ITS KIT NEEDS THE GAME FILES	已保存；其套件需要游戏文件
+Saved; its kit needs the game files	已保存；其套件需要游戏文件
+SAVES SOMETHING YOU IMPORTED AS A .GLB FILE, TO WORK ON IT IN FURRVI STUDIO OR BLENDER. YOUR IMPORT STAYS AS IT IS, AND THE CREDIT OF ITS MAKER GOES INTO THE FILE.	将你导入的内容保存为 .glb 文件，以便在 FurrVI Studio 或 Blender 中继续处理。你的导入保持原样，制作者的署名会写入该文件。
+Saves something you imported as a .glb file, to work on it in FurrVI Studio or Blender. Your import stays as it is, and the credit of its maker goes into the file.	将你导入的内容保存为 .glb 文件，以便在 FurrVI Studio 或 Blender 中继续处理。你的导入保持原样，制作者的署名会写入该文件。
+SCAN AGAIN	再次扫描
+SCROLL LOCK	Scroll Lock
+Scroll Lock	Scroll Lock
+SEARCH	搜索
+SEARCH ADULT BODIES BY NAME OR SKIN TAG	按名称或肤色标签搜索成人身体
+Search adult bodies by name or skin tag	按名称或肤色标签搜索成人身体
+SEARCH BY DESIGN, BODY AREA OR ITEM ID	按图案、身体部位或物品 ID 搜索
+Search by design, body area or item ID	按图案、身体部位或物品 ID 搜索
+SEARCH CHARACTERS - JUST TYPE	搜索角色 - 直接输入
+SEARCH MODEL, NAME OR GROUP	搜索模型、名称或分组
+Search model, name or group	搜索模型、名称或分组
+SEARCH PEOPLE'S OUTFITS, E.G. HITMAN	搜索他人的服装，例如 hitman
+SEARCH PEOPLE, E.G. BARTENDER	搜索人物，例如 bartender
+Search people, e.g. bartender	搜索人物，例如 bartender
+SEARCH TITLES IN THIS FEED	搜索此信息流中的标题
+Search titles in this feed	搜索此信息流中的标题
+SEARCH WHO TO EDIT, E.G. BARTENDER	搜索要编辑的人，例如 bartender
+SEARCH WHOSE LOOK, E.G. BARTENDER	搜索要借用外观的人，例如 bartender
+SEARCH YOUR STUDIO LOOKS	搜索你的 Studio 外观
+Search your Studio looks	搜索你的 Studio 外观
+SEATING HIM AGAIN	正在让他重新坐下
+seating him again	正在让他重新坐下
+SELECT	选择
+SELECT A CHARACTER TO SEE ITS STATUS.	选择一个角色以查看其状态。
+Select a character to see its status.	选择一个角色以查看其状态。
+SELECT LUCIA OR JASON BEFORE LOADING A STORY SAVE.	加载剧情存档前请先选择 Lucia 或 Jason。
+Select Lucia or Jason before loading a story save.	加载剧情存档前请先选择 Lucia 或 Jason。
+SELECT THE CORRECT STORY CHARACTER AND RETRY.	请选择正确的剧情角色并重试。
+Select the correct story character and retry.	请选择正确的剧情角色并重试。
+SELECT TO ADD A DESIGN. SELECT AGAIN TO REMOVE IT. CLOSE F5 TO APPLY.	选择可添加一个图案。再次选择可移除。关闭 F5 以应用。
+Select to add a design. Select again to remove it. Close F5 to apply.	选择可添加一个图案。再次选择可移除。关闭 F5 以应用。
+SELECTED	已选择
+SELECTED PERSON READ.	已读取所选人物。
+Selected person read.	已读取所选人物。
+SELECTION CHANGED. ENTRY CANCELLED.	选择已更改。已取消进入。
+Selection changed. Entry cancelled.	选择已更改。已取消进入。
+SEPARATE IRIS, PUPIL AND TEETH SURFACES UNLOCK MORE SLIDERS ON IMPORT.	将虹膜、瞳孔和牙齿表面分离，可在导入后解锁更多滑条。
+Separate iris, pupil and teeth surfaces unlock more sliders on import.	将虹膜、瞳孔和牙齿表面分离，可在导入后解锁更多滑条。
+SEPARATE TIPS	分离发梢
+Separate tips	分离发梢
+SESSION COLOUR LIMIT REACHED.	已达到本次会话的颜色上限。
+Session colour limit reached.	已达到本次会话的颜色上限。
+SET OF ACCESSORIES	一套配件
+set of accessories	一套配件
+SET OF TATTOOS	一套纹身
+set of tattoos	一套纹身
+SET UP	进行设置
+Set up	进行设置
+SETTINGS	设置
+SEVERAL LAYERS MATCH. SELECT A SINGLE PIECE TO COLOUR.	有多个层匹配。请选择一件单件来上色。
+Several layers match. Select a single piece to colour.	有多个层匹配。请选择一件单件来上色。
+SEXUAL ACTS	性行为
+Sexual acts	性行为
+SHAKE	摇头
+Shake	摇头
+SHAPE OF THE CLOTHES	衣服的形状
+SHAPE REFRESH INTERRUPTED. PREVIOUS LIST KEPT.	形状刷新已中断。已保留先前列表。
+Shape refresh interrupted. Previous list kept.	形状刷新已中断。已保留先前列表。
+SHARE	共享
+SHARED CHARACTERS	共享的角色
+SHARED MAP. AFFECTS MATCHING PEOPLE AFTER INSTALLATION. NO LIVE PREVIEW.	共享贴图。安装后会影响匹配的人物。无实时预览。
+Shared map. Affects matching people after installation. No live preview.	共享贴图。安装后会影响匹配的人物。无实时预览。
+SHIN	小腿
+Shin	小腿
+SHIRT	衬衫
+Shirt	衬衫
+SHIRTS	衬衫
+Shirts	衬衫
+SHOES	鞋子
+Shoes	鞋子
+SHOP	商店
+Shop	商店
+SHORTS	短裤
+Shorts	短裤
+SHOULDER	肩
+Shoulder	肩
+SHOULDER BLADE	肩胛骨
+Shoulder blade	肩胛骨
+SHOULDER WIDTH (EACH SIDE)	肩宽（单侧）
+Shoulder width (each side)	肩宽（单侧）
+SHOULDER, LEFT	肩，左侧
+Shoulder, left	肩，左侧
+SHOULDER, RIGHT	肩，右侧
+Shoulder, right	肩，右侧
+SHOULDERS & ARMS	肩与手臂
+Shoulders & arms	肩与手臂
+SHOULDERS FAT	肩部体脂
+Shoulders fat	肩部体脂
+SHOULDERS FAT: LESS	肩部体脂：减少
+Shoulders fat: less	肩部体脂：减少
+SHOULDERS FAT: MORE	肩部体脂：增加
+Shoulders fat: more	肩部体脂：增加
+SHOULDERS MUSCLE	肩部肌肉
+Shoulders muscle	肩部肌肉
+SHOW	显示
+Show	显示
+SHOW ALL CONTROLS	显示全部控件
+Show all controls	显示全部控件
+SHOW LAST EXPORT	显示上次导出
+SHOWING CLOTHES FOR THIS BODY.	正在显示适合该身体的衣服。
+Showing clothes for this body.	正在显示适合该身体的衣服。
+SHOWING YOUR ORIGINAL PLATINUM UNDERCUT MULLET.	正在显示你原本的 Platinum Undercut Mullet。
+Showing your original Platinum Undercut Mullet.	正在显示你原本的 Platinum Undercut Mullet。
+SIDE OF THE BACK	背部侧面
+Side of the back	背部侧面
+SIDE OF THE NECK	颈部侧面
+Side of the neck	颈部侧面
+SILVER	银色
+Silver	银色
+SIX-PACK	六块腹肌
+Six-Pack	六块腹肌
+SIX-SECOND PREVIEW. STOP RETURNS TO IDLE.	六秒预览。按「停止」返回待机。
+Six-second preview. Stop returns to idle.	六秒预览。按「停止」返回待机。
+SKEL_*_CALF	SKEL_*_Calf
+SKEL_*_Calf	SKEL_*_Calf
+SKEL_*_FOREARM BM_*_BRACHIORADIALIS	SKEL_*_Forearm BM_*_Brachioradialis
+SKEL_*_Forearm BM_*_Brachioradialis	SKEL_*_Forearm BM_*_Brachioradialis
+SKEL_*_HAND	SKEL_*_Hand
+SKEL_*_Hand	SKEL_*_Hand
+SKEL_*_THIGH BM_*_THIGHINNER BM_*_QUADRICEPS BM_*_HAMSTRINGS	SKEL_*_Thigh BM_*_ThighInner BM_*_Quadriceps BM_*_Hamstrings
+SKEL_*_Thigh BM_*_ThighInner BM_*_Quadriceps BM_*_Hamstrings	SKEL_*_Thigh BM_*_ThighInner BM_*_Quadriceps BM_*_Hamstrings
+SKEL_HEAD BM_*_CHEEK BM_CHIN BM_OCCIPITALIS	SKEL_Head BM_*_Cheek BM_Chin BM_Occipitalis
+SKEL_Head BM_*_Cheek BM_Chin BM_Occipitalis	SKEL_Head BM_*_Cheek BM_Chin BM_Occipitalis
+SKEL_PELVIS	SKEL_Pelvis
+SKEL_Pelvis	SKEL_Pelvis
+SKELETON	骨骼
+Skeleton	骨骼
+SKETCHFAB	Sketchfab
+Sketchfab	Sketchfab
+SKETCHFAB / VROID HUB	Sketchfab / VRoid Hub
+Sketchfab / VRoid Hub	Sketchfab / VRoid Hub
+SKETCHFAB DOWNLOADS	Sketchfab 下载
+Sketchfab downloads	Sketchfab 下载
+SKIN MATCH OFF	皮肤匹配关闭
+skin match off	皮肤匹配关闭
+SKIN MATCH OFF: THE HEAD AND BODY KEEP THEIR OWN TONES.	肤色匹配已关：头部与身体保持各自色调。
+Skin match off: the head and body keep their own tones.	肤色匹配已关：头部与身体保持各自色调。
+SKIN SURFACE	皮肤表面
+Skin surface	皮肤表面
+SKIN TONE	肤色
+SKIN WARMTH	肤色冷暖
+SKIN: BODY TO HEAD	皮肤：身体到头部
+skin: body to head	皮肤：身体到头部
+SKIN: HEAD TO BODY	皮肤：头部到身体
+skin: head to body	皮肤：头部到身体
+SKIRTS	裙子
+Skirts	裙子
+SMOOTH	平滑
+Smooth	平滑
+SNAPSHOT INVALID OR COULD NOT BE WRITTEN. EXISTING PRESETS KEPT.	快照无效或无法写入。已有预设保留。
+Snapshot invalid or could not be written. Existing presets kept.	快照无效或无法写入。已有预设保留。
+SOCKS	袜子
+Socks	袜子
+SOLO	单人
+Solo	单人
+SOME CLOTHING COULD NOT BE INDEXED. SEE SAVED CHARACTERS FOR DIAGNOSTICS.	部分衣物无法建立索引。诊断信息见「已保存的角色」。
+Some clothing could not be indexed. See Saved characters for diagnostics.	部分衣物无法建立索引。诊断信息见「已保存的角色」。
+SOMEONE'S LOOK	他人的外观
+Someone's look	他人的外观
+SORT EXISTING PRESETS BY COLOUR NAME. SELECT A PRESET BELOW TO WEAR IT.	按颜色名称排序现有预设。在下方选择一个预设即可穿戴。
+Sort existing presets by colour name. Select a preset below to wear it.	按颜色名称排序现有预设。在下方选择一个预设即可穿戴。
+SOURCE	来源
+Source	来源
+SOURCE MODEL PREVIEW	来源模型预览
+Source model preview	来源模型预览
+SOURCE POSE AND APPROXIMATE COLOURS. NEEDS THE OPTIONAL CHARACTER SETUP (PLAYABLE CHARACTERS IN GARMENT-STUDIO.MD).	来源姿态与近似颜色。需要可选的角色设置（见 GARMENT-STUDIO.md 中的 Playable characters）。
+Source pose and approximate colours. Needs the optional character setup (Playable characters in GARMENT-STUDIO.md).	来源姿态与近似颜色。需要可选的角色设置（见 GARMENT-STUDIO.md 中的 Playable characters）。
+SOUTH ASIAN	南亚
+South Asian	南亚
+south asian	南亚
+SPORT	运动
+Sport	运动
+STAND WITHIN 4 M OF THEM	站到他们 4 米以内
+Stand within 4 m of them	站到他们 4 米以内
+stand within 4 m of them	站到他们 4 米以内
+START OVER OR REPAIR	重新开始或修复
+Start over or repair	重新开始或修复
+STARTING THE CONVERTER	正在启动转换器
+starting the converter	正在启动转换器
+STILL BUSY WITH THE LAST CHOICE: TRY IN A MOMENT.	上一个选择还在处理中：请稍后再试。
+Still busy with the last choice: try in a moment.	上一个选择还在处理中：请稍后再试。
+STILL LOADING THE LOOK OR WARDROBE. TRY AGAIN IN A MOMENT.	外观或衣柜仍在加载。请稍后再试。
+Still loading the look or wardrobe. Try again in a moment.	外观或衣柜仍在加载。请稍后再试。
+STILL LOADING THE PREVIOUS LOOK. TRY AGAIN IN A MOMENT.	上一个外观仍在加载。请稍后再试。
+Still loading the previous look. Try again in a moment.	上一个外观仍在加载。请稍后再试。
+STILL PUTTING THE LAST LOOK ON: TRY AGAIN IN A MOMENT.	上一个外观还在穿戴中：请稍后再试。
+Still putting the last look on: try again in a moment.	上一个外观还在穿戴中：请稍后再试。
+STILL WAITING FOR THE OUTFIT OR SAVE. TRY CUSTOM AGAIN.	服装或保存仍在等待中。请再次尝试自定义。
+Still waiting for the outfit or save. Try Custom again.	服装或保存仍在等待中。请再次尝试自定义。
+STOCK HAIR COLOUR IDS CHECKED ONLY. INDEPENDENT PALETTE OVERRIDES UNAVAILABLE.	仅检查原生发色 ID。独立调色板覆盖不可用。
+Stock hair colour IDs checked only. Independent palette overrides unavailable.	仅检查原生发色 ID。独立调色板覆盖不可用。
+STOCK ID	原生 ID
+Stock ID	原生 ID
+STOMACH	腹部
+Stomach	腹部
+STOMACH, CENTRE	腹部，中央
+Stomach, centre	腹部，中央
+STOP	停止
+Stop	停止
+STOP MEASURING BODY SLIDERS	停止测量身体滑块
+Stop measuring body sliders	停止测量身体滑块
+STOP READING EVERYONE	停止读取所有人
+STORY BACKUPS APPEAR ON THEIR OWN CHARACTER. RESTORE KEEPS CURRENT EDITS.	剧情备份会显示在其所属角色上。恢复时会保留当前编辑。
+Story backups appear on their own character. Restore keeps current edits.	剧情备份会显示在其所属角色上。恢复时会保留当前编辑。
+STORY CHARACTER	剧情角色
+Story character	剧情角色
+STORY CHARACTERS	剧情角色
+STREAKS	挑染
+Streaks	挑染
+STYLES	样式
+Styles	样式
+SURPRISE ME	随机来一个
+SURPRISE ME KEEPS THE BASE LOOK AND SECTIONS MARKED KEEP.	「随机来一个」会保留基础外观和标记为「保留」的部分。
+Surprise me keeps the base look and sections marked Keep.	「随机来一个」会保留基础外观和标记为「保留」的部分。
+SURPRISE ME LOCKS	随机来一个锁定的部分
+Surprise me locks	随机来一个锁定的部分
+SURPRISE ME: A RANDOM BODY	随机来一个：随机身体
+SURPRISE ME: A RANDOM FACE SHAPE	随机来一个：随机脸型
+SURPRISE ME: A WHOLE RANDOM CHARACTER	随机来一个：整个随机角色
+SURPRISE ME: EVERYTHING	随机来一个：全部
+SURPRISE ME: JUST THE LOOK	随机来一个：只要外观
+SURPRISE ME: UNLOCKED PARTS	随机来一个：未锁定部分
+Surprise me: unlocked parts	随机来一个：未锁定部分
+SWAY	摆动
+Sway	摆动
+SWEATSHIRT	卫衣
+Sweatshirt	卫衣
+SWEATSHIRTS	卫衣
+Sweatshirts	卫衣
+SWITCH	切换
+SWITCH BODIES	切换身体
+Switch bodies	切换身体
+SWITCH NAKED OFF FIRST.	请先关闭 Naked。
+Switch Naked off first.	请先关闭 Naked。
+SWITCH TO LAYERED AND WEAR	切换到分层穿衣并穿上
+Switch to Layered and wear	切换到分层穿衣并穿上
+SWITCH TO LAYERED AND WEAR NOW	立即切换到分层穿衣并穿上
+Switch to Layered and wear now	立即切换到分层穿衣并穿上
+T-SHIRTS & TOPS	T 恤与上衣
+T-Shirts & Tops	T 恤与上衣
+TAKE HIS OWN LOOK BACK FIRST, THEN READ EVERYONE.	先让他恢复自己的外观，再读取所有人。
+Take his own look back first, then read everyone.	先让他恢复自己的外观，再读取所有人。
+TAKE OFF	脱下
+Take off	脱下
+TAKING CARD PICTURES	正在拍摄卡片图
+TAKING PICTURE	正在拍照
+TARGET CHANGED. RESELECT THE SAVED CHARACTER.	目标已更改。请重新选择已保存的角色。
+Target changed. Reselect the saved character.	目标已更改。请重新选择已保存的角色。
+TARGET CHANGED. SELECT THE INTENDED CHARACTER AND RETRY LOAD.	目标已更改。请选择目标角色，然后重试加载。
+Target changed. Select the intended character and retry Load.	目标已更改。请选择目标角色，然后重试加载。
+TATTOOS	纹身
+TEAL	青绿色
+Teal	青绿色
+TEETH	牙齿
+TEETH FORWARD / BACK	牙齿前移 / 后移
+Teeth forward / back	牙齿前移 / 后移
+TEETH SIZE	牙齿大小
+TEETH UP / DOWN	牙齿上移 / 下移
+Teeth up / down	牙齿上移 / 下移
+TEETH: FIT THE HEAD WORN	牙齿：适配当前佩戴的头部
+Teeth: fit the head worn	牙齿：适配当前佩戴的头部
+TEMPLE, RIGHT	太阳穴，右侧
+Temple, right	太阳穴，右侧
+THANKS TO THE WORLDSMITH CONTRIBUTORS	感谢 WorldSmith 的贡献者
+Thanks to the WorldSmith contributors	感谢 WorldSmith 的贡献者
+THAT BODY NEEDS ITS SAVED BASE LOOK. SELECT ALL TO SWITCH LOOKS.	该身体需要其已保存的基础外观。请选择「全部」来切换外观。
+That body needs its saved base look. Select All to switch looks.	该身体需要其已保存的基础外观。请选择「全部」来切换外观。
+THAT IS LUCIA OR JASON: USE THEIR OWN BUTTON.	这是 Lucia 或 Jason：请使用他们各自的按钮。
+That is Lucia or Jason: use their own button.	这是 Lucia 或 Jason：请使用他们各自的按钮。
+THAT IS NOT A PERSON MODEL THIS GAME KNOWS.	这不是本游戏认识的人物模型。
+That is not a person model this game knows.	这不是本游戏认识的人物模型。
+THAT IS THE PERSON WHOSE BODY IS ON ALREADY.	这个人的身体已经用上了。
+That is the person whose body is on already.	这个人的身体已经用上了。
+THAT LOOK DID NOT LOAD: PICK IT AGAIN.	该外观未能加载：请重新选择。
+That look did not load: pick it again.	该外观未能加载：请重新选择。
+THAT OUTFIT IS NO LONGER LISTED. NO DEFAULT SUBSTITUTED.	该服装已不在列表中。没有替换为默认项。
+That outfit is no longer listed. No default substituted.	该服装已不在列表中。没有替换为默认项。
+THAT PERSON CANNOT BE EDITED (ADULTS ONLY, AND THEY MUST HAVE BEEN READ ONCE).	无法编辑该人（仅限成年人，且必须已读取过一次）。
+That person cannot be edited (adults only, and they must have been read once).	无法编辑该人（仅限成年人，且必须已读取过一次）。
+THAT PERSON CANNOT BE EDITED: ADULTS ONLY.	无法编辑该人：仅限成年人。
+That person cannot be edited: adults only.	无法编辑该人：仅限成年人。
+THAT PIECE IS BACK AS MADE (UNDO BRINGS THE SHAPE BACK).	该单件已恢复原样（撤销可恢复形状）。
+That piece is back as made (Undo brings the shape back).	该单件已恢复原样（撤销可恢复形状）。
+THAT WALK IS UNAVAILABLE ON THE PREVIEW.	该走路姿态在预览中不可用。
+That walk is unavailable on the preview.	该走路姿态在预览中不可用。
+THE GAME'S OWN	游戏自带
+THE NEAREST PERSON	最近的人
+THE NEAREST PERSON TO YOU	离你最近的人
+THE OTHER WAY ROUND	反过来
+THE WHOLE BODY	整个身体
+THEIR LOOK	其外观
+Their look	其外观
+THEIR OWN	他们自己的
+their own	他们自己的
+THEIR SPEED ONLY FOR NOW: WALK_MOTION=1 IN MODMEE.INI (TEST) BRINGS THEIR WALK ANIMATIONS.	目前只有他们的速度：在 modmee.ini 中设置 walk_motion=1（测试）即可启用他们的走路动画。
+Their speed only for now: walk_motion=1 in modmee.ini (test) brings their walk animations.	目前只有他们的速度：在 modmee.ini 中设置 walk_motion=1（测试）即可启用他们的走路动画。
+THEIR WALK	他们的走路姿态
+their walk	他们的走路姿态
+THESE ARE FINISHED ALREADY: MODMEE TAKES THEM AS THEY ARE AND CHANGES NOTHING IN THEIR FOLDERS.	这些已经完成：Modmee 会原样使用它们，不改动其文件夹中的任何内容。
+These are finished already: Modmee takes them as they are and changes nothing in their folders.	这些已经完成：Modmee 会原样使用它们，不改动其文件夹中的任何内容。
+THESE PIECES CANNOT BE COMBINED. NOTHING APPLIED.	这些单件无法组合。未应用任何更改。
+These pieces cannot be combined. Nothing applied.	这些单件无法组合。未应用任何更改。
+THEY ARE.	是的。
+they are.	是的。
+THIGH	大腿
+Thigh	大腿
+THIGH, LEFT BACK	大腿，左后
+Thigh, left back	大腿，左后
+THIGH, LEFT FRONT	大腿，左前
+Thigh, left front	大腿，左前
+THIGH, LEFT OUTER	大腿，左外侧
+Thigh, left outer	大腿，左外侧
+THIGH, RIGHT BACK	大腿，右后
+Thigh, right back	大腿，右后
+THIGH, RIGHT FRONT	大腿，右前
+Thigh, right front	大腿，右前
+THIGH, RIGHT OUTER	大腿，右外侧
+Thigh, right outer	大腿，右外侧
+THIGHS FAT	大腿脂肪
+Thighs fat	大腿脂肪
+THIGHS FAT: LESS	大腿脂肪：减少
+Thighs fat: less	大腿脂肪：减少
+THIGHS FAT: MORE	大腿脂肪：增加
+Thighs fat: more	大腿脂肪：增加
+THIGHS MUSCLE	大腿肌肉
+Thighs muscle	大腿肌肉
+THIS CHARACTER	此角色
+This character	此角色
+this character	此角色
+THIS DESIGN HAS ONE LISTED PRESET. CHOOSE ALL PIECES FOR OTHER DESIGNS.	该设计只列出了一个预设。请选择「全部单件」查看其他设计。
+This design has one listed preset. Choose All pieces for other designs.	该设计只列出了一个预设。请选择「全部单件」查看其他设计。
+THIS HAIRCUT WAS MADE FOR A DIFFERENT HEAD AND MAY FLOAT.	此发型是为其他头部制作的，可能会悬空。
+This haircut was made for a different head and may float.	此发型是为其他头部制作的，可能会悬空。
+THIS ITEM HAS NO COLOUR LAYER OF ITS OWN. CUSTOM COLOUR FOR IT IS A TEST (GARMENT_ANY).	此物品没有自己的颜色图层。为其自定义颜色属于测试功能（garment_any）。
+This item has no colour layer of its own. Custom colour for it is a test (garment_any).	此物品没有自己的颜色图层。为其自定义颜色属于测试功能（garment_any）。
+THIS ITEM HAS NO COLOUR PRESET OF ITS OWN. CUSTOM COLOUR FOR IT IS A TEST (GARMENT_ANY).	此物品没有自己的颜色预设。为其自定义颜色属于测试功能（garment_any）。
+This item has no colour preset of its own. Custom colour for it is a test (garment_any).	此物品没有自己的颜色预设。为其自定义颜色属于测试功能（garment_any）。
+THIS ITEM TAKES ITS COLOUR FROM A TEXTURE OTHER PEOPLE SHARE. ITS STOCK COLOURS STILL WORK.	此物品的颜色来自他人共享的贴图。其原生颜色仍然可用。
+This item takes its colour from a texture other people share. Its stock colours still work.	此物品的颜色来自他人共享的贴图。其原生颜色仍然可用。
+THIS LIST PICKS WHO IS IN THE EDITOR. PICK ANYONE IN THE GAME: SAVE KEEPS A PRIVATE COPY. ONLY CONFIRMED APPLY TO ALL CHANGES THE WORLD.	此列表决定谁进入编辑器。可选中游戏中的任何人：保存会留下一份私人副本。只有确认「应用到所有人」才会改变游戏世界。
+This list picks who is in the editor. Pick anyone in the game: Save keeps a private copy. Only confirmed Apply to all changes the world.	此列表决定谁进入编辑器。可选中游戏中的任何人：保存会留下一份私人副本。只有确认「应用到所有人」才会改变游戏世界。
+THIS MODEL IS TOO LARGE: AT MOST 500,000 TRIANGLES AND 256 MIB.	此模型过大：最多 500,000 个三角形、256 MiB。
+This model is too large: at most 500,000 triangles and 256 MiB.	此模型过大：最多 500,000 个三角形、256 MiB。
+THIS PAGE WORKS FOR LUCIA AND JASON.	此页面适用于 Lucia 和 Jason。
+This page works for Lucia and Jason.	此页面适用于 Lucia 和 Jason。
+THIS PERSON	此人
+This person	此人
+THIS PERSON COULD NOT BE LOADED. NOTHING CHANGED.	无法加载此人。未做任何更改。
+This person could not be loaded. Nothing changed.	无法加载此人。未做任何更改。
+THIS PIECE BACK AS MADE	这一件恢复原样
+THIS PREVIEW CANNOT HOLD A POSE.	此预览无法保持姿势。
+This preview cannot hold a pose.	此预览无法保持姿势。
+THIS SESSION	本次会话
+This session	本次会话
+THIS STYLE HAS NO HAT VERSION. SURPRISE ME ON THE HAIR PAGE PICKS A CUT WITH A HAT VERSION.	此发型没有戴帽版本。头发页面的「随机来一个」会选择带戴帽版本的发型。
+This style has no hat version. Surprise Me on the hair page picks a cut with a hat version.	此发型没有戴帽版本。头发页面的「随机来一个」会选择带戴帽版本的发型。
+THROAT (ADAM'S APPLE)	喉咙（喉结）
+THUMB	拇指
+Thumb	拇指
+THUMB, RIGHT	拇指，右侧
+Thumb, right	拇指，右侧
+TIGHTER AROUND THE BODY (LOOSER DOES NOT FIT IN THE SPACE THE GAME KEEPS FOR THE PIECE).	更贴身（更宽松会放不进游戏为该单件预留的空间）。
+Tighter around the body (looser does not fit in the space the game keeps for the piece).	更贴身（更宽松会放不进游戏为该单件预留的空间）。
+TIGHTER OR LOOSER AROUND THE BODY.	贴身或宽松。
+TILT	倾斜
+Tilt	倾斜
+TIPS	发梢
+Tips	发梢
+TIPS FOLLOW THE BASE PALETTE.	发梢跟随基础色板。
+Tips follow the base palette.	发梢跟随基础色板。
+TIPS USE THEIR OWN COLOUR.	发梢使用自己的颜色。
+Tips use their own colour.	发梢使用自己的颜色。
+TO EDIT A PERSON OF THE WORLD INSTEAD, PRESS 'ANY PERSON' AT THE TOP.	若要改为编辑世界中的人，请按顶部的「任何人」。
+To edit a person of the world instead, press 'Any person' at the top.	若要改为编辑世界中的人，请按顶部的「任何人」。
+TO EDIT SOMEONE ELSE INSTEAD, USE '1  CHOOSE WHO TO EDIT'.	要改为编辑别人，请用「1  选择要编辑的人」。
+TO WEAR IT IN THE GAME, SET UP GAME FILES ONCE.	要在游戏中穿戴它，需先设置一次游戏文件。
+To wear it in the game, set up Game files once.	要在游戏中穿戴它，需先设置一次游戏文件。
+TOES	脚趾
+Toes	脚趾
+TOOLS	工具
+TOP	上衣
+Top	上衣
+TOP AND BOTTOM OVERLAP. CURRENT OUTFIT KEPT. TRY ANOTHER.	上衣与下装重叠。已保留当前服装。请尝试其他组合。
+Top and bottom overlap. Current outfit kept. Try another.	上衣与下装重叠。已保留当前服装。请尝试其他组合。
+TOP OF THE SHOULDER	肩部上方
+Top of the shoulder	肩部上方
+TOPS	上衣
+Tops	上衣
+TORSO, CENTRE	躯干，中央
+Torso, centre	躯干，中央
+TORSO, FRONT	躯干，前侧
+Torso, front	躯干，前侧
+TORSO, RIGHT	躯干，右侧
+Torso, right	躯干，右侧
+TRICEPS	肱三头肌
+Triceps	肱三头肌
+TRICEPS MUSCLE	肱三头肌肌肉
+Triceps muscle	肱三头肌肌肉
+TRY ON	试穿
+Try on	试穿
+TRY ON SELECTED	试穿所选
+Try on selected	试穿所选
+TRYING ON	正在试穿
+trying on	正在试穿
+TYPE A NAME OR PASTE WITH CTRL+V. ENTER SAVES. ESC CANCELS.	输入名称或按 Ctrl+V 粘贴。Enter 保存。Esc 取消。
+Type a name or paste with Ctrl+V. Enter saves. Esc cancels.	输入名称或按 Ctrl+V 粘贴。Enter 保存。Esc 取消。
+TYPE A NAME OR PRESS ESC TO CANCEL.	输入名称，或按 Esc 取消。
+Type a name or press Esc to cancel.	输入名称，或按 Esc 取消。
+TYPE A NEW NAME	输入新名称
+type a new name	输入新名称
+TYPE A NUMBER	输入数字
+Type a number	输入数字
+TYPE TO FILTER   UP/DOWN CHOOSE   ENTER KEEPS A PRESET   HOME RESTORES DEFAULT   ESC OR F5 CLOSE	输入以筛选   Up/Down 选择   Enter 保留预设   Home 恢复默认   Esc 或 F5 关闭
+Type to filter   Up/Down choose   Enter keeps a preset   Home restores default   Esc or F5 close	输入以筛选   Up/Down 选择   Enter 保留预设   Home 恢复默认   Esc 或 F5 关闭
+TYPE TO SEARCH   ARROWS CHOOSE   ENTER: TRY ON, AGAIN: KEEP   MENU OR PAD X: MORE   ESC: BACK   F5 CLOSE	输入以搜索   方向键选择   Enter：试穿，再按一次：保留   Menu 或 pad X：更多   Esc：返回   F5 关闭
+Type to search   Arrows choose   Enter: try on, again: keep   Menu or pad X: more   Esc: back   F5 close	输入以搜索   方向键选择   Enter：试穿，再按一次：保留   Menu 或 pad X：更多   Esc：返回   F5 关闭
+TYPE TO SEARCH   ENTER TO PREVIEW   APPLY TO KEEP   CTRL+Z UNDO   ESC OR F5 CLOSE (DISCARD PREVIEW)	输入以搜索   Enter 预览   应用以保留   Ctrl+Z 撤销   Esc 或 F5 关闭（放弃预览）
+Type to search   Enter to preview   Apply to keep   Ctrl+Z undo   Esc or F5 close (discard preview)	输入以搜索   Enter 预览   应用以保留   Ctrl+Z 撤销   Esc 或 F5 关闭（放弃预览）
+TYPE TO SEARCH   ENTER: APPLY PRESET   HOME: DEFAULT   PGUP/PGDN PAGE   ESC OR F5 CLOSE	输入以搜索   Enter：应用预设   Home：默认   PgUp/PgDn 翻页   Esc 或 F5 关闭
+Type to search   Enter: apply preset   Home: default   PgUp/PgDn page   Esc or F5 close	输入以搜索   Enter：应用预设   Home：默认   PgUp/PgDn 翻页   Esc 或 F5 关闭
+TYPE TO SEARCH   UP/DOWN CHOOSE   ENTER: BRING THEM INTO THE EDITOR   LEFT/RIGHT ON A ROW OF CHOICES   PGUP/PGDN PAGE   ESC OR F5 CLOSE	输入以搜索   Up/Down 选择   Enter：将其带入编辑器   Left/Right 在一排选项间移动   PgUp/PgDn 翻页   Esc 或 F5 关闭
+Type to search   Up/Down choose   Enter: bring them into the editor   Left/Right on a row of choices   PgUp/PgDn page   Esc or F5 close	输入以搜索   Up/Down 选择   Enter：将其带入编辑器   Left/Right 在一排选项间移动   PgUp/PgDn 翻页   Esc 或 F5 关闭
+TYPE TO SEARCH   UP/DOWN CHOOSE   ENTER: COPY FROM THAT PERSON   LEFT/RIGHT ON THE COPY ROW: WHAT TO COPY   PGUP/PGDN PAGE   ESC OR F5 CLOSE	输入以搜索   Up/Down 选择   Enter：从那个人复制   Left/Right 在「复制」行上：选择复制内容   PgUp/PgDn 翻页   Esc 或 F5 关闭
+Type to search   Up/Down choose   Enter: copy from that person   Left/Right on the Copy row: what to copy   PgUp/PgDn page   Esc or F5 close	输入以搜索   Up/Down 选择   Enter：从那个人复制   Left/Right 在「复制」行上：选择复制内容   PgUp/PgDn 翻页   Esc 或 F5 关闭
+TYPE TO SEARCH   UP/DOWN CHOOSE   ENTER: PUT IT ON (AGAIN: TAKE IT OFF, FOR TATTOOS, MAKEUP AND JEWELLERY)   DEL: NONE   HOME: DEFAULT   PGUP/PGDN PAGE   ESC OR F5 CLOSE	输入以搜索   Up/Down 选择   Enter：穿上（再按一次：脱下，适用于纹身、妆容与首饰）   Del：无   Home：默认   PgUp/PgDn 翻页   Esc 或 F5 关闭
+Type to search   Up/Down choose   Enter: put it on (again: take it off, for tattoos, makeup and jewellery)   Del: none   Home: default   PgUp/PgDn page   Esc or F5 close	输入以搜索   Up/Down 选择   Enter：穿上（再按一次：脱下，适用于纹身、妆容与首饰）   Del：无   Home：默认   PgUp/PgDn 翻页   Esc 或 F5 关闭
+TYPE TO SEARCH   UP/DOWN CHOOSE   ENTER: PUT THAT LOOK ON   PGUP/PGDN PAGE   ESC OR F5 CLOSE (BACK UP DRAFT)	输入以搜索   Up/Down 选择   Enter：穿上该外观   PgUp/PgDn 翻页   Esc 或 F5 关闭（备份草稿）
+Type to search   Up/Down choose   Enter: put that look on   PgUp/PgDn page   Esc or F5 close (back up draft)	输入以搜索   Up/Down 选择   Enter：穿上该外观   PgUp/PgDn 翻页   Esc 或 F5 关闭（备份草稿）
+TYPE TO SEARCH   UP/DOWN CHOOSE   ENTER: SWITCH   PGUP/PGDN PAGE   ESC OR F5 CLOSE	输入以搜索   Up/Down 选择   Enter：切换   PgUp/PgDn 翻页   Esc 或 F5 关闭
+Type to search   Up/Down choose   Enter: switch   PgUp/PgDn page   Esc or F5 close	输入以搜索   Up/Down 选择   Enter：切换   PgUp/PgDn 翻页   Esc 或 F5 关闭
+TYPE WORDS OR PASTE UNICODE	输入文字或粘贴 Unicode
+Type words or paste Unicode	输入文字或粘贴 Unicode
+UNAVAILABLE	不可用
+Unavailable	不可用
+UNAVAILABLE DURING A TRANSITION OR SAVE.	过渡或保存期间不可用。
+Unavailable during a transition or save.	过渡或保存期间不可用。
+UNDO	撤销
+Undo	撤销
+UNKNOWN	未知
+Unknown	未知
+UNKNOWN OR CONFLICTING TARGET. ASK FOR A LUCIA OR JASON EXPORT.	目标未知或有冲突。请索取 Lucia 或 Jason 的导出文件。
+Unknown or conflicting target. Ask for a Lucia or Jason export.	目标未知或有冲突。请索取 Lucia 或 Jason 的导出文件。
+UNNAMED (GUESSED)	未命名（推测）
+Unnamed (guessed)	未命名（推测）
+UNSORTED: NOT KNOWN WHAT THESE MOVE	未分类：不清楚这些会改变什么
+Unsorted: not known what these move	未分类：不清楚这些会改变什么
+UP ONE FOLDER	向上一级文件夹
+Up one folder	向上一级文件夹
+UP TO 8 ADULTS	最多 8 名成年人
+Up to 8 adults	最多 8 名成年人
+UP/DOWN CHOOSE   ENTER: PUT THAT OUTFIT ON   TYPE A NAME: FIND A PERSON'S OUTFIT   DELETE: REMOVE A SAVED ONE   CTRL+Z UNDO   ESC OR F5 CLOSE	Up/Down 选择   Enter：穿上该服装   输入名称：查找某人的服装   Delete：移除已保存的一项   Ctrl+Z 撤销   Esc 或 F5 关闭
+Up/Down choose   Enter: put that outfit on   Type a name: find a person's outfit   Delete: remove a saved one   Ctrl+Z undo   Esc or F5 close	Up/Down 选择   Enter：穿上该服装   输入名称：查找某人的服装   Delete：移除已保存的一项   Ctrl+Z 撤销   Esc 或 F5 关闭
+UP/DOWN CHOOSE   LEFT/RIGHT CHANGE   ENTER: THE NEXT CHOICE, OR DO IT   PGUP/PGDN PAGE   ESC OR F5 CLOSE	Up/Down 选择   Left/Right 更改   Enter：下一个选项，或直接执行   PgUp/PgDn 翻页   Esc 或 F5 关闭
+Up/Down choose   Left/Right change   Enter: the next choice, or do it   PgUp/PgDn page   Esc or F5 close	Up/Down 选择   Left/Right 更改   Enter：下一个选项，或直接执行   PgUp/PgDn 翻页   Esc 或 F5 关闭
+UP/DOWN CHOOSE   LEFT/RIGHT MOVE A SLIDER   DELETE: BACK TO ITS START   PGUP/PGDN PAGE   CTRL+Z UNDO   ESC OR F5 CLOSE	Up/Down 选择   Left/Right 移动滑块   Delete：恢复初始值   PgUp/PgDn 翻页   Ctrl+Z 撤销   Esc 或 F5 关闭
+Up/Down choose   Left/Right move a slider   Delete: back to its start   PgUp/PgDn page   Ctrl+Z undo   Esc or F5 close	Up/Down 选择   Left/Right 移动滑块   Delete：恢复初始值   PgUp/PgDn 翻页   Ctrl+Z 撤销   Esc 或 F5 关闭
+UP/DOWN CHOOSE   LEFT/RIGHT MOVE A SLIDER   DELETE: BACK TO THEIR OWN   PGUP/PGDN PAGE   ESC OR F5 CLOSE (BACK UP DRAFT)	Up/Down 选择   Left/Right 移动滑块   Delete：恢复其自身数值   PgUp/PgDn 翻页   Esc 或 F5 关闭（备份草稿）
+Up/Down choose   Left/Right move a slider   Delete: back to their own   PgUp/PgDn page   Esc or F5 close (back up draft)	Up/Down 选择   Left/Right 移动滑块   Delete：恢复其自身数值   PgUp/PgDn 翻页   Esc 或 F5 关闭（备份草稿）
+UP/DOWN CHOOSE. ENTER HIGHLIGHTS WITHOUT ACTIVATING.	Up/Down 选择。Enter 仅高亮而不激活。
+Up/Down choose. Enter highlights without activating.	Up/Down 选择。Enter 仅高亮而不激活。
+UP/DOWN SELECT   LEFT/RIGHT SWITCH   ENTER ACCEPT   TYPE A SEARCH OR CHOOSE A PRESET	Up/Down 选择   Left/Right 切换   Enter 确认   输入搜索或选择预设
+Up/Down select   Left/Right switch   Enter accept   Type a search or choose a preset	Up/Down 选择   Left/Right 切换   Enter 确认   输入搜索或选择预设
+UPPER	上部
+Upper	上部
+UPPER ARM	上臂
+Upper arm	上臂
+upper arm	上臂
+UPPER ARM, LEFT BACK	上臂，左后
+Upper arm, left back	上臂，左后
+UPPER ARM, LEFT FRONT	上臂，左前
+Upper arm, left front	上臂，左前
+UPPER ARM, LEFT OUTER	上臂，左外侧
+Upper arm, left outer	上臂，左外侧
+UPPER ARM, RIGHT BACK	上臂，右后
+Upper arm, right back	上臂，右后
+UPPER ARM, RIGHT OUTER	上臂，右外侧
+Upper arm, right outer	上臂，右外侧
+UPPER ARMS FAT	上臂脂肪
+Upper arms fat	上臂脂肪
+UPPER ARMS FAT: LESS	上臂脂肪：减少
+Upper arms fat: less	上臂脂肪：减少
+UPPER ARMS FAT: MORE	上臂脂肪：增加
+Upper arms fat: more	上臂脂肪：增加
+UPPER ARMS MUSCLE	上臂肌肉
+Upper arms muscle	上臂肌肉
+UPPER BACK	上背部
+Upper back	上背部
+UPPER BACK, CENTRE	上背部，中央
+Upper back, centre	上背部，中央
+UPPER BACK, LEFT	上背部，左侧
+Upper back, left	上背部，左侧
+UPPER BACK, RIGHT	上背部，右侧
+Upper back, right	上背部，右侧
+UPPER BODY	上半身
+upper body	上半身
+USE A FOLDER OF DECODED FILES	使用已解码文件的文件夹
+Use a folder of decoded files	使用已解码文件的文件夹
+USE CLOTHES TO ADJUST MAPPED LAYERS. SKIN EFFECTS NEED SEPARATE MATERIALS.	用「衣服」调整已映射的图层。皮肤效果需要单独的材质。
+Use Clothes to adjust mapped layers. Skin effects need separate materials.	用「衣服」调整已映射的图层。皮肤效果需要单独的材质。
+USE IN NPC EDITOR	在 NPC 编辑器中使用
+Use in NPC editor	在 NPC 编辑器中使用
+USE JASON BODY	使用 Jason 身体
+Use Jason body	使用 Jason 身体
+USE LAYERED FIT	使用分层贴合
+Use Layered fit	使用分层贴合
+USE LUCIA BODY	使用 Lucia 身体
+Use Lucia body	使用 Lucia 身体
+USE MODEL RIG	使用模型骨架
+Use model rig	使用模型骨架
+USE SAVED CHARACTERS FOR CTRL+V IMPORT AND CTRL+C SHARING.	用「已保存的角色」进行 Ctrl+V 导入与 Ctrl+C 共享。
+Use Saved characters for Ctrl+V import and Ctrl+C sharing.	用「已保存的角色」进行 Ctrl+V 导入与 Ctrl+C 共享。
+USE THE FILE'S COLOUR	使用文件自带颜色
+Use the file's colour	使用文件自带颜色
+USE THE PLAYED CHARACTER ON THEIR OWN RIG WITH BODY MESHES ENABLED.	使用正在游玩的角色，采用其自身骨架并启用身体网格。
+Use the played character on their own rig with body meshes enabled.	使用正在游玩的角色，采用其自身骨架并启用身体网格。
+USE THIS FOLDER	使用此文件夹
+Use this folder	使用此文件夹
+USING THE ORIGINAL LOOK. SELECT A PERSON BELOW TO COPY A LOOK.	正在使用原始外观。在下方选择一个人来复制外观。
+Using the original look. Select a person below to copy a look.	正在使用原始外观。在下方选择一个人来复制外观。
+VARIANT UNAVAILABLE. CHECK THE MODEL, ADULT ELIGIBILITY AND OUTFIT APIS.	变体不可用。请检查模型、成年资格与服装 API。
+Variant unavailable. Check the model, adult eligibility and outfit APIs.	变体不可用。请检查模型、成年资格与服装 API。
+VEST	背心
+Vest	背心
+VESTS	背心
+Vests	背心
+VESTS & GILETS	背心与马甲
+Vests & Gilets	背心与马甲
+VICEPEDS   /   CHARACTERS	VicePeds   /   角色
+VicePeds   /   Characters	VicePeds   /   角色
+VICEPEDS CHARACTERS	VicePeds 角色
+VicePeds characters	VicePeds 角色
+VIOLENT ACTS	暴力行为
+Violent acts	暴力行为
+VODKA'S GAME FOLDER	Vodka 的游戏文件夹
+Vodka's game folder	Vodka 的游戏文件夹
+VODKA'S RUN COMMAND	Vodka 的运行命令
+Vodka's run command	Vodka 的运行命令
+VROID HUB	VRoid Hub
+VRoid Hub	VRoid Hub
+VROID HUB   /   FULL AVATAR	VRoid Hub   /   完整形象
+VRoid Hub   /   Full avatar	VRoid Hub   /   完整形象
+VROID HUB ACCOUNT	VRoid Hub 账户
+VRoid Hub account	VRoid Hub 账户
+VULVA	外阴
+Vulva	外阴
+WAIST	腰部
+Waist	腰部
+WAIT A MOMENT, THEN CONFIRM ONCE.	稍等片刻，然后确认一次。
+Wait a moment, then confirm once.	稍等片刻，然后确认一次。
+WAIT FOR SURPRISE ME TO FINISH.	请等待「随机来一个」完成。
+Wait for Surprise me to finish.	请等待「随机来一个」完成。
+WAIT FOR THE CHARACTER PREVIEW TO SETTLE.	请等待角色预览稳定下来。
+Wait for the character preview to settle.	请等待角色预览稳定下来。
+WAIT FOR THE CONVERTER OR CANCEL IT FIRST.	请等待转换器完成，或先将其取消。
+Wait for the converter or cancel it first.	请等待转换器完成，或先将其取消。
+WAIT FOR THE CURRENT CHARACTER CHANGE TO FINISH.	请等待当前角色更改完成。
+Wait for the current character change to finish.	请等待当前角色更改完成。
+WAIT FOR THE CURRENT LOOK TO FINISH.	请等待当前外观完成。
+Wait for the current look to finish.	请等待当前外观完成。
+WAIT FOR THE CURRENT PREVIEW AND WARDROBE TO FINISH, THEN RETRY LOAD.	请等待当前预览和衣柜处理完成，然后重试加载。
+Wait for the current preview and wardrobe to finish, then retry Load.	请等待当前预览和衣柜处理完成，然后重试加载。
+WAIT FOR THE CURRENT PREVIEW TO CLOSE.	请等待当前预览关闭。
+Wait for the current preview to close.	请等待当前预览关闭。
+WAIT FOR THE F5 PREVIEW MODEL.	请等待 F5 预览模型。
+Wait for the F5 preview model.	请等待 F5 预览模型。
+WAIT FOR THE NPC PREVIEW TO FINISH READING, THEN SAVE.	请等 NPC 预览读取完成后再保存。
+Wait for the NPC preview to finish reading, then save.	请等 NPC 预览读取完成后再保存。
+WAIT FOR THE OUTFIT TO FINISH FITTING, THEN SAVE THE PRESET.	请等服装试装完成后再保存预设。
+Wait for the outfit to finish fitting, then save the preset.	请等服装试装完成后再保存预设。
+WAIT FOR THE PLAYED CHARACTER'S F5 COPY AND CURRENT OUTFIT TO FINISH LOADING.	请等待正在游玩角色的 F5 副本与当前服装加载完成。
+Wait for the played character's F5 copy and current outfit to finish loading.	请等待正在游玩角色的 F5 副本与当前服装加载完成。
+WAIT FOR THE PREVIEW.	请等待预览。
+Wait for the preview.	请等待预览。
+WAIT FOR THE SELECTED CHARACTER TO LOAD BEFORE EDITING THEIR FACE.	请等所选角色加载完成后再编辑面部。
+WAIT FOR THE SELECTED LOOK BEFORE SAVING.	保存前请等待所选外观就绪。
+Wait for the selected look before saving.	保存前请等待所选外观就绪。
+WAITING FOR ALL DETAIL LEVELS TO CONFIRM THE SHAPE.	正在等待所有细节层级确认形状。
+Waiting for all detail levels to confirm the shape.	正在等待所有细节层级确认形状。
+WAITING FOR THE CHOSEN OUTFIT ...	正在等待所选服装 ……
+Waiting for the chosen outfit ...	正在等待所选服装 ……
+WAITING FOR THE CLOTHING CATALOG.	正在等待衣物目录。
+Waiting for the clothing catalog.	正在等待衣物目录。
+WAITING FOR THE SELECTED FACE. KEEP WHEN IT IS READY.	正在等待所选面部。就绪后请保留。
+Waiting for the selected face. Keep when it is ready.	正在等待所选面部。就绪后请保留。
+WAITING FOR THE WARDROBE INDEX. CLOSE F5 ONCE IN FREE ROAM IF NEEDED.	正在等待衣柜索引。如有需要，请先在自由漫游中关闭一次 F5。
+Waiting for the wardrobe index. Close F5 once in free roam if needed.	正在等待衣柜索引。如有需要，请先在自由漫游中关闭一次 F5。
+WALK	步行
+Walk	步行
+WALK ON NOW	当前走路姿态
+walk on now	当前走路姿态
+WALK, RUN AND JUMP LIKE SOMEONE ELSE. FIGHTING, AIMING AND WEAPONS STAY YOURS.	像别人那样走路、奔跑和跳跃。战斗、瞄准和武器仍归你。
+Walk, run and jump like someone else. Fighting, aiming and weapons stay yours.	像别人那样走路、奔跑和跳跃。战斗、瞄准和武器仍归你。
+WALKING STYLE	步态
+Walking style	步态
+walking style	步态
+WARDROBE CHANGED. REVIEW THE LIST AGAIN.	衣柜已更改。请重新查看列表。
+Wardrobe changed. Review the list again.	衣柜已更改。请重新查看列表。
+WARDROBE STILL LOADING. RETRY IMPORT SHORTLY.	衣柜仍在加载。请稍后重试导入。
+Wardrobe still loading. Retry Import shortly.	衣柜仍在加载。请稍后重试导入。
+WARDROBE UNAVAILABLE. SAVE DIAGNOSTICS UNDER SAVED CHARACTERS AND CHECK THE LAUNCHER.	衣柜不可用。请在「已保存的角色」下保存诊断信息，并检查启动器。
+Wardrobe unavailable. Save diagnostics under Saved characters and check the launcher.	衣柜不可用。请在「已保存的角色」下保存诊断信息，并检查启动器。
+WATCHES	手表
+Watches	手表
+WEAR	穿戴
+WEAR NOW	立即穿戴
+Wear now	立即穿戴
+WEAR ONE ITEM PER CATEGORY OVER THIS MODEL. SELECT AGAIN TO REMOVE.	在此模型上每个类别穿戴一件。再次选择即可移除。
+Wear one item per category over this model. Select again to remove.	在此模型上每个类别穿戴一件。再次选择即可移除。
+WEARING AN IMPORT NEEDS THREE OF THE GAME'S OWN GARMENT FILES AND, FOR THE BEST FIT, THE LEAD'S BODY. MODMEE SHIPS NO GAME DATA 	穿戴导入的衣物需要三个游戏自带的服装文件，若要最佳贴合，还需要主角的身体。Modmee 不附带任何游戏数据 
+Wearing an import needs three of the game's own garment files and, for the best fit, the lead's body. Modmee ships no game data 	穿戴导入的衣物需要三个游戏自带的服装文件，若要最佳贴合，还需要主角的身体。Modmee 不附带任何游戏数据 
+WET SKIN	湿润皮肤
+WHAT THE PEOPLE OF THE GAME WEAR (	游戏中的人所穿的 (
+WHAT YOU WEAR BESIDES STAYS ON, BECAUSE THIS LOOK IS NOT COMPLETE HERE.	你另外穿戴的会保留，因为这个外观在这里并不完整。
+What you wear besides stays on, because this look is not complete here.	你另外穿戴的会保留，因为这个外观在这里并不完整。
+WHITE	白色
+White	白色
+WHO IS IT FOR? IT IS FITTED TO THAT BODY. BOTH MAKES TWO PIECES, ONE AFTER THE OTHER.	给谁穿的？它会贴合那个身体。选「两者」会先后生成两件。
+Who is it for? It is fitted to that body. Both makes two pieces, one after the other.	给谁穿的？它会贴合那个身体。选「两者」会先后生成两件。
+WHOEVER STANDS CLOSEST	站得最近的人
+whoever stands closest	站得最近的人
+WHOLE BACK	整个背部
+Whole back	整个背部
+WHOLE BODY	整个身体
+whole body	整个身体
+WHOLE CHEST	整个胸部
+Whole chest	整个胸部
+WHOLE COLLARBONE	整个锁骨
+Whole collarbone	整个锁骨
+WHOLE LOOK	整个外观
+Whole look	整个外观
+WHOLE LOOK AND CLOTHES	整个外观和衣服
+whole look and clothes	整个外观和衣服
+WINDOWS DOES NOT SAY WHERE YOUR DOCUMENTS FOLDER IS, SO THERE IS NO PLACE TO SAVE TO.	Windows 没有告知你的文档文件夹在哪里，因此没有可保存的位置。
+Windows does not say where your Documents folder is, so there is no place to save to.	Windows 没有告知你的文档文件夹在哪里，因此没有可保存的位置。
+WITHIN 4 M	4 米以内
+Within 4 m	4 米以内
+WOMAN'S	女式
+woman's	女式
+WOMEN	女性
+Women	女性
+WORLDSMITH BY WORLDSMITHH	worldsmith by worldsmithh
+worldsmith by worldsmithh	worldsmith by worldsmithh
+WRIST	手腕
+Wrist	手腕
+WRIST, LEFT	手腕，左侧
+Wrist, left	手腕，左侧
+WRIST, LEFT BACK	手腕，左后
+Wrist, left back	手腕，左后
+WRIST, LEFT FRONT	手腕，左前
+Wrist, left front	手腕，左前
+WRIST, LEFT OUTER	手腕，左外侧
+Wrist, left outer	手腕，左外侧
+WRIST, RIGHT	手腕，右侧
+Wrist, right	手腕，右侧
+WRIST, RIGHT BACK	手腕，右后
+Wrist, right back	手腕，右后
+WRITE GLB COPY	写入 GLB 副本
+Write GLB copy	写入 GLB 副本
+WRITE TEXTURE COPY	写入贴图副本
+Write texture copy	写入贴图副本
+WRONG LEAD OR BODY. SWITCH TO THE MATCHING CHARACTER TO TRY THIS OUTFIT.	主角或身体不匹配。请切换到对应的角色来试穿这套服装。
+Wrong lead or body. Switch to the matching character to try this outfit.	主角或身体不匹配。请切换到对应的角色来试穿这套服装。
+YOU CAN KEEP PLAYING AND KEEP THIS OPEN. THE FIRST IMPORT READS SOME GAME FILES FIRST (ABOUT A MINUTE).	你可以继续游戏并保持本界面开启。首次导入会先读取一些游戏文件（约一分钟）。
+You can keep playing and keep this open. The first import reads some game files first (about a minute).	你可以继续游戏并保持本界面开启。首次导入会先读取一些游戏文件（约一分钟）。
+YOU CAN KEEP PLAYING. NOTHING IS WORN UNTIL YOU CHOOSE WEAR.	你可以继续游戏。在选择「穿戴」之前不会穿上任何衣物。
+You can keep playing. Nothing is worn until you choose Wear.	你可以继续游戏。在选择「穿戴」之前不会穿上任何衣物。
+YOUNG ADULT	青年
+Young adult	青年
+young adult	青年
+YOUR CURRENT CHARACTER STAYS ACTIVE. USE PLAY AS AFTER A NORMAL RESTART.	当前角色保持启用。正常重启后请使用「以此角色游玩」。
+Your current character stays active. Use Play as after a normal restart.	当前角色保持启用。正常重启后请使用「以此角色游玩」。
+YOUR FURRVI STUDIO LOOKS ARE ON THE CLOTHES PAGE, UNDER FURRVI STUDIO.	你的 FurrVI Studio 外观在「衣服」页面中，位于 FurrVI Studio 之下。
+Your FurrVI Studio looks are on the Clothes page, under FurrVI Studio.	你的 FurrVI Studio 外观在「衣服」页面中，位于 FurrVI Studio 之下。
+YOUR SAVED GARMENTS GO INTO THE GAME'S WARDROBE WHEN F5 IS CLOSED.	关闭 F5 后，你保存的衣物会进入游戏衣柜。
+Your saved garments go into the game's wardrobe when F5 is closed.	关闭 F5 后，你保存的衣物会进入游戏衣柜。
+YOUR SAVED SETTINGS COULD NOT BE READ. THAT FILE IS KEPT, CHANGES ARE SAVED AGAIN.	无法读取你已保存的设置。该文件会保留，更改会重新保存。
+Your saved settings could not be read. That file is kept, changes are saved again.	无法读取你已保存的设置。该文件会保留，更改会重新保存。

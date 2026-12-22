@@ -1,0 +1,147 @@
+# Models and Custom clothing (0.42.0)
+
+**F5 → Clothes → Custom clothing** imports your own garment, fits it to Lucia or Jason, lets you adjust and recolour it with a private preview, saves it by name and puts it on — all inside F5. Inspired by [Vice City Studio](https://github.com/DVS-code/Vice-City-Studio) by DVS-code ([notice](https://github.com/Modmee/modmee-character-editor/blob/v0.42.0/NOTICE-vicecitystudio.md)). The importers for clothes and characters also build on [VicePeds](https://github.com/FrosttysBots/VicePeds) by FrosttysBots (MIT, `NOTICE-vicepeds.md`).
+
+Fitting and saving have been tested offline. In a short game test of 0.42.0 imported clothes went on and stayed on, but they showed the wrong colours, and the sleeves of a jacket did not follow the arms. See [Limits](#limits-and-live-checks-still-needed).
+
+## Browse Models
+
+Open **F5 → Models** on the regular Lucia or Jason in free roam. **Clothes → Custom clothing → Browse Models** still opens the same browser. A pending conversion or fit keeps its place when switching to Models.
+
+- **Import local file** works without an account. Select **Import as character** for a full model (at 8/8 it first asks which imported character to replace, or offers **Preview only**) or **Import as clothing** to choose wearable meshes. Confirm the file is yours to adapt and use. A generated front view appears for supported files after inspection. For a garment, the source image shows the whole model. The fitted preview follows mesh selection.
+- **Sketchfab** has Clothing and Characters presets. **VRoid Hub** needs a verified app registration that this build does not include, so its tab shows **Sign-in unavailable**. Change the provider or filters with Left/Right or the D-pad. Type a keyword or choose a preset, then choose **Search**. Only submitted words go to the provider. Local files, game data, saves and outfits stay on your computer.
+- Use the arrow keys or D-pad to move around the three-column grid. Enter, A or a click opens the credits, source, licence conditions and permitted actions. A missing image leaves the listing usable. The page controls follow the results. Back returns to the selected card. Esc or B also goes back from account help, the local picker, the character preview and mesh selection.
+- **Cancel** stops the active browser worker. Check the result before retrying a download. Closing F5 or changing the actor while browsing discards that browser session. A conversion already handed to the studio can continue after closing F5. Reopen it to check the outcome.
+- The Models header shows how many of the eight character slots this PC uses, counted from the plugins folder the way the converter counts them. **Your imported characters** lists each one with its name (`#N` when two share a name), credit, picture and status. Open one and press **Remove** twice within 4 s: its folder and module move to `modmee_characters\removed\<stamp>-slotN` with a `REMOVED.txt` note. Nothing is deleted. A character the game has loaded keeps its slot until the next game start: its module moves at once, its folder on the first Models visit after the restart, and **Keep it** undoes the removal until then. The character being played cannot be removed.
+- At 8/8, **Import as character** opens a chooser of the imported characters. **Replace** (twice within 4 s) frees a character the game has not loaded and continues the import. Local files can use **Preview only** instead. Clothing import is independent of character slots.
+
+### Sketchfab
+
+**Public search and independent local import need no account.** Choose a preset and **Search**, or type a query and press Enter. Open a result to see its author, source and licence. Use Back to return to the same card.
+
+**Sketchfab sign-in is experimental.** **Sign in with Sketchfab** opens a Modmee window on the Sketchfab website. Your login stays in that window on this PC and Modmee never sees your password. Signed-in downloads use the download the website offers its signed-in users, not Sketchfab's Download API. They have been checked in the game for clothing: downloaded models were fitted and saved as clothing. Importing a download as a playable character needs the optional setup under [Playable characters](#playable-characters). VRoid Hub sign-in is unavailable in this build. **Import local file** is a separate tool for your own permitted models.
+
+#### Direct downloads (experimental)
+
+The public downloadable catalogue supports relevance, recent uploads and CC0. Sketchfab provides the models. Before importing, check the displayed author, source and terms. The helper takes the GLB download up to 96 MiB. When a model offers only glTF, its archive is packed into one GLB in memory within the same limit. It rejects external file references, restricted or unknown licences and NoDerivs. NonCommercial and ShareAlike conditions still apply. Credit the model author and Sketchfab, include the licence and source link and identify changes. Keep those details with any use or adaptation. Do not distribute downloaded assets through the editor.
+
+**Clothing** and **Characters** switch the quick searches. They are keyword presets. The provider does not guarantee a match has a complete skeleton or separate garments. The available routes depend on the listing, sign-in and character capacity. Choosing a route accepts the displayed terms and rechecks the listing before the download.
+
+* **Import as character** shows the full model in a static pose, using approximate material colours. Review the requirements below and choose a skeleton mode before adding a slot.
+* **Import as clothing** opens the mesh picker. Choose only the wearable parts and fit them as described below.
+
+The checked source remains under `plugins\modmee_garments\sketchfab\<sha256>\` with `CREDIT.txt`. A second listing with identical model bytes gets a separate credit notice. The published model cache is limited to 64 entries and 1 GiB of model data. An interrupted transfer can leave an incoming folder outside this count. With the worker stopped, inspect and move incomplete incoming folders out of the library if needed. It never automatically evicts a file needed for refitting. Moving a cache folder removes that refit source. Each saved browser garment has credits in the plan, library entry and `CREDIT.txt`. Expand the garment in Custom clothing to view them. Independent files retain their own available metadata. Selecting a listing never opens a local file picker.
+
+### VRoid Hub
+
+Hub models are full avatars. The following features require a supported build and sign-in. Filters include relevance, newest and permission to alter. Read **Model Data Conditions of Use**. For eligible, downloadable, preview-enabled models, **Accept terms and preview avatar** requests a version-specific download licence. Only a static front view with approximate material colours comes back from the worker. It attempts to invalidate the licence at the end. A forced cancellation or network failure can leave a licence pending until expiry. The worker does not save, cache, export or equip Hub avatar bytes. Models with unknown, restricted, vendor-protected or unsupported terms may be unavailable, including avatars restricted to their creator. No multiplayer support.
+
+**Import local file** is independent of the Hub API. Only choose an original you own or a separately obtained file whose terms allow adaptation and the intended use, including gameplay. Never point it at an app cache. No meshes start selected in a VRM. Select separate garment meshes for fitting. Both provider tabs offer **Import as character** for independently acquired VRM, GLB and glTF files, plus **Import as clothing** for individual garment meshes. The local path cannot retrieve Hub preview data. Local VRM import is conservative. VRM 1 needs everyone, violent use allowed and modification allowed. VRM 0 needs Everyone, violent use allowed and CC0, BY, BY-SA, BY-NC or BY-NC-SA. The importer cannot verify author-only or case-by-case exceptions. For your own originals, export an eligible source using the authoring tool. It cannot verify ownership or any separate agreement. Check those before continuing.
+
+### Playable characters
+
+Choose an upright humanoid with a skin and inverse bind matrices. Modmee reads the bone names of Mixamo, Unreal, VRoid, VRM, Rigify, Daz, Biped, MMD, Maya and VRChat rigs, and works from the shape of the skeleton when the names say nothing. A missing chest, neck, hand or foot bone is placed for you. For an unskinned model in a neutral A or T pose, switch **Skeleton** to **Auto-rig unskinned**. This is an estimate. The preview shows source geometry, not a test of animations, expressions or live loading. A model may have up to 500,000 triangles, 256 MiB and colour pictures of up to 8192 x 8192. The game holds 65,535 triangles per character, so Modmee brings a heavier one down to 60,000, face and hands last. Keep local glTF buffers and PNG, JPEG, WebP or BMP colour textures beside the file, in regular folders. Modmee does not use normal, metal or roughness pictures, so those may be missing. Embed GLB and VRM resources. Cut-out and see-through materials are cut along the edge of their picture. Objects under a bone come along, scenery stays out. The diffuse atlas does not reproduce toon shading, half transparency, lighting or metallic effects. `CREDIT.json` in the character's slot lists what was left out, placed or brought down.
+
+**I have permission / Add character** runs the FR1 converter on the whole file. It checks the rig, verifies mesh and texture output, adds a fresh numbered slot, saves the credits in its `CREDIT.json` and `CREDIT.txt`, and selects it. The preview counts occupied and reserved slots. With all eight taken no Add action appears: remove one under **Models → Your imported characters** first. The converter checks again before writing. Existing slots stay intact. After a normal restart in free roam, open **F5 → Character → Imported characters**, select the model and choose **Play as**. The character tools require a compatible VISE host with ABI 1.6 or later in the 1.x series, hooks, script tick and natives. The release package contains no VISE runtime or decoded game files.
+
+Use a dedicated environment with dependencies installed inside it. Isolated Python ignores user-site packages. The optional character path requires the `tools` folder from this release, 64-bit Python 3.12 with NumPy, SciPy and Pillow, the six decoded rig files and the normal editor installation with character support. See [playable character setup](tools/README.md#import-a-playable-character). Set these user environment variables to trusted absolute paths before launch. Without them, **I have permission / Add character** stops with `Could not finish: Character import needs its optional setup (Python with the character tools and six decoded rig files): see Playable characters in GARMENT-STUDIO.md. Garments work without it.` Clothing import and fitting do not need this setup.
+
+| Variable | Value |
+| --- | --- |
+| `MODMEE_MODEL_PYTHON` | Python executable containing the character dependencies |
+| `MODMEE_CHARACTER_PACK` | This build's `tools\characters\pack.py` |
+| `MODMEE_FR1_RIG` | Directory of the six decoded FR1 reference files |
+
+Use the six files listed in [character setup](tools/README.md#set-up) for game 1.0.2.1. They are version checked. Run `py -3.12 -IB tools/characters/pack.py hero.glb --rig "$rig" --check` for a detailed offline diagnostic. Set `$rig` to the decoded folder and substitute your own model. Add `--static` only for an unskinned model. The command also supports explicit joint mappings such as `--joint root=Hips`. Local garment fitting uses the bundled converter without Python.
+
+A confirmed character conversion continues across a lead change. Cancel explicitly from the progress page. If interrupted near the end, check **Imported characters** before trying again. If a matching verified import already exists, use that slot. If the folder, module or reservation exists without its counterpart, the importer skips that number. With the game closed, back up the entire affected slot and its matching module before recovery. Keep any `.install-N` reservation until all conversions have stopped and the folder has been inspected. If the module predates dual-lead support, see the [module refresh procedure](tools/README.md#fit-and-play). A missing slot log after restart warrants checking VISE and the module. A failed safety check can leave a slot unavailable for the session. Keep working slots intact.
+
+Before downgrading, preserve any newly created numbered slots, their modules and the garment library together. The older 0.40 plan parser rejects the added credit field. It cannot edit or rebuild those new garments. Restoring program files alone does not revert new user content.
+
+### Accounts
+
+**Sketchfab.** Choose **Sign in with Sketchfab** from the shelf or a model. A Modmee window opens on the Sketchfab website. Sign in there as you would in a browser. The window closes by itself when you are signed in. Your login stays in that Modmee window on this PC. Modmee never sees your password and does not read other browsers' cookies. Signing in alone does not download anything. Review the author, source and terms before choosing a direct import.
+
+**Sign out on this PC** clears the Sketchfab login of the Modmee window on this PC. It does not sign you out in your browsers.
+
+**VRoid Hub.** The Hub tab shows **Sign-in unavailable**. Hub search and previews need a verified app registration, which this build does not include.
+
+[Sketchfab download guidelines](https://sketchfab.com/developers/download-api/guidelines) · [Sketchfab developer terms](https://sketchfab.com/developers/terms) · [Hub access limits](https://developer.vroid.com/en/api/recognize.html) · [VRoid SDK guidelines](https://vroid.pixiv.help/hc/en-us/articles/900000213643-VRoid-SDK-Guidelines)
+
+## Use it
+
+1. Play as Lucia or Jason in free roam. Open **F5 → Clothes → Custom clothing**. Fitting, preview and saving work in any clothing mode. **Wearing** needs **Clothing fit: Layered**, the chip row at the top of the Clothes page, because Modmee adds an import as a layer. With Classic or Solo the studio says so and offers **Use Layered fit**, and each saved garment offers **Switch to Layered and wear** instead of **Wear**. Both do the same as the chip and save `layered_clothing=1` in `modmee.ini`; the second one also wears the garment in the same press.
+2. **Import a garment file.** Browse Downloads, Documents, Desktop or a drive and choose a `.glb`, `.gltf`, `.vrm`, `.obj`, `.fbx`, `.stl` or `.ply`. The file is read where it is and never copied or changed. A self-contained GLB works best. A glTF may use plainly named files in the same folder. For an OBJ or PLY, Modmee also looks for the pictures in the folders below and in a `textures` folder beside it, whatever path the author's computer had. An FBX needs a local Blender, which Modmee runs hidden.
+3. **Meshes and type.** Tick the meshes that belong to the garment. Meshes that look like a body or mannequin start unticked. Choose the type (Top, Dress, Bottoms, Shoes, Hat, Glasses, Bag, Vest), the lead it is fitted to and up to eight fabric colours. Then **Fit to Lucia** or **Fit to Jason**, at the bottom of the page (the first rows say so).
+4. **Adjust.** The preview shows the fitted garment in its colours on a grey body. Turn the preview, then change Size, Width, Depth, Length, Left/right, Up/down, Back/front, Turn, Tilt and Lean. The preview follows at once and the exact fit follows when the slider rests. **Undo** steps back, **Reset fit** returns to the automatic fit.
+5. **Fabric colours.** Each region lists its share of the garment. Select a region to recolour it with the wheel or RGB sliders. **Use the file's colour** reverts it. The preview shows these colours; the game does not show them yet (see Limits).
+6. **Save as "…"**, at the bottom of the fit page, stores it under **Saved for Lucia** or **Saved for Jason**. Right after the save the page offers **Wear now** for it. Saving again after **Edit the fit** replaces that garment (the old one can be put back with **Put back the last deleted**), unless it is worn.
+7. **Wear.** Choose the saved garment, then **Wear** and close F5. Only the lead it was fitted to can wear it. **Take off**, **Edit the fit**, **Delete** and **Put back the last deleted** are on the same row. The next time F5 opens, the Clothes page shows what happened (for example "Wearing '…' on Jason." or "Not worn: …"), and `modmee.log` has a `garment studio:` line for it.
+
+The converter runs hidden, below normal priority. Every step shows progress and can be cancelled. You can keep playing. Closing F5 does not stop it: its result is waiting when F5 opens again. If **Wear** has to build the kit first, the garment is queued once you open F5 after the build, so wait for **Kit ready** before closing F5. When F5 opens on the other lead, that lead's unsaved fit is closed and its fit, save or kit build is cancelled. Setting up the game files is not cancelled.
+
+## Game files (one time)
+
+Wearing an import needs three of the game's own garment files, called the carrier, and preferably the lead's body. Modmee ships no game data and cannot open the game's archives itself.
+
+**Automatic with an existing AutoFit converter.** When `modmee.ini` has `import_conv=` pointing to an AutoFit converter (its `conv.exe` or its folder), opening Custom clothing looks in `fitsrc` beside it, or one folder up, and in its `bodysrc-fr1`. It checks the files and copies them into Modmee's own cache once, with progress and Cancel. The ini, the converter and its folder are only read. Nothing is asked of you.
+
+Otherwise **Custom clothing → Game files** finds them in any of these places:
+
+- **Look again** uses Modmee's cache, the AutoFit data beside `import_conv`, or an AutoFit folder at `plugins\modmee_conv\fitsrc`. All are read only.
+- **Use a folder of decoded files** accepts a folder such as the character importer's rig folder.
+- **Read them with my vicerpf.exe** runs your own `vicerpf.exe` hidden against the game's `packs.rpf` and takes about a minute.
+- **Choose the game folder** picks the folder with `packs.rpf` when Modmee does not find it. With Vodka it is the folder Vodka runs the game from. Modmee keeps it as `game_dir=` in `modmee.ini`. From 0.41.2 your choice comes before the folder Vodka reports. If the game itself runs from another folder with `packs.rpf`, Modmee keeps reading that one and says which folder it is.
+
+Modmee needs vicerpf 0.2.1 or newer from [github.com/0x000NULL/vicerpf](https://github.com/0x000NULL/vicerpf). When vicerpf fails, the message ends with vicerpf's own error; `modmee.log` has the same line. If the running game keeps `packs.rpf` locked, close the game and double-click `set-up-game-files.cmd` in `plugins\modmee_garments` once. It runs the same step and only reads `packs.rpf`.
+
+The carrier and Lucia's body are checked against the SHA-256 values the character importer already pins. Copies go to `plugins\modmee_garments\reference`. Without game files you can still fit, preview, recolour and save. The fit then uses Modmee's approximate body, which the preview indicates, and the kit is built when you first choose **Wear** after setup.
+
+**Manual prerequisite.** On a machine with no AutoFit data and no rig folder you need your own `vicerpf.exe` once. No other setup is needed. Python, pip, a command line and a restart are not required.
+
+## Settings and existing installs
+
+Custom clothing adds one setting in 0.41.2, `wear_waits`, and the character import one in 0.42.0, `character_limbs`. With an existing `modmee.ini`:
+
+| Key | Effect |
+| --- | --- |
+| `character_limbs=0` | New in 0.42.0, off by default. `1` lets the arms and legs of an imported character turn on the game's own joints, for elbows and knees that bend in the right place. `0` places them as 0.41.2 did. It counts for the next import: after changing it, remove the character under **Models → Your imported characters** and import it again. Experimental: made from the game's skeleton. |
+| `wear_waits=1` | New in 0.41.2, on by default. A garment you chose **Wear** for waits, at most 10 seconds, for the outfit or look that closing F5 puts on, so that outfit does not take it off again. `0` puts it on at once, as in 0.41.1. Experimental: made from the code, not yet tried in the game. |
+| `enabled=0` | The look switch: Lucia keeps her own look. Custom clothing does not use it. |
+| `layered_clothing=0` | Classic. Custom clothing fits and saves. **Wear** asks for Layered, see step 1. `1` is Layered, `2` is Solo. |
+| `additem=1` | The additem path is always on in this build. |
+| `import_swap=1` | It has no effect. |
+| `import_conv=…` | Custom clothing only reads it to find AutoFit's `fitsrc`. The existing AutoFit import still needs its own `plugins\modmee_conv` setup. |
+
+**Imports from an earlier version** keep the files they were made with and work as before. What 0.42.0 changes about pieces seen from far away needs new files. For a garment: take it off, open **Edit the fit** and save it again. For a character: remove it under **Models → Your imported characters** and import it again. The new files show after the next game start.
+
+The studio never writes `modmee.ini` on its own. It writes only at your request: **Use Layered fit** or **Switch to Layered and wear** through the editor's own setting, and **Choose the game folder** as `game_dir=`.
+
+## What happens to your garment
+
+- **Reading.** Meshes, materials, base colours, colours painted onto the points, texture layouts with their shifts and turns, skins and bones are read. Textures may be PNG, JPEG (also progressive and CMYK), TGA, BMP or DDS (DXT1, DXT3, DXT5). WebP, KTX2, newer DDS kinds, Draco or meshopt compression and web addresses are refused with a reason. When a texture cannot be read, its material colour is used and F5 says so. When an OBJ names no texture, Modmee uses a picture beside it that carries the material's name, and says so. An STL holds no colour: choose one in the preview. Files are limited to 256 MiB, two million points and two million triangles, and textures to 8192 x 8192.
+- **Fitting.** With recognised bones (Mixamo, VRM, Unreal, Blender, Character Creator or game names) each part follows its bone onto the body's joints, in any pose. Without them the garment is placed by its type and size. Common units (m, cm, inches, mm) are detected. Long sleeves held straight out are lowered onto the arms. Without bones, sleeves that hang straight down beside the body stay there and do not follow the arms yet. Points inside or within 3.5 mm of the body are pushed out, with the push spread over the garment. Hats and glasses move as one piece.
+- **Colours.** Each triangle takes the colour its texture shows at seven points. Triangles where the texture changes are split. The colours are gathered into at most eight regions, as the eye tells them apart. Each region is meant to get one colour in the game, so prints, logos and fine detail do not transfer. In our game test the game did not take these colours yet (see Limits).
+- **Binding.** Each point follows the joints of the nearest body points of the same limb, smoothed over the garment. Hats and glasses follow the head joint only.
+- **Kit.** The fitted garment is written into the carrier's layout at all three detail levels, with at most 40,000 triangles. The kit includes a 72-joint table, weights summing to 255, region marks and grown bounds, and every file is read back before it is accepted. Kit names are `modmee_imp_gs<8 hex>_<m|f>`.
+- **Wearing.** The kit is added through Modmee's existing additem path as a **new** wardrobe piece copied from a donor of the same kind and body. It is bound to a spare cutscene slot and put on the played lead, Jason or Lucia, after F5 closes. The lead, load and player are checked again first. A garment put on just before it in the same visit goes on first. With `wear_waits=1`, an outfit or look that closing F5 puts on goes on first too, for at most 10 seconds. The donor, anyone else wearing it and the game's files are not changed. Region colours are requested on the worn piece with Garment RGB's per-piece route.
+
+## Files
+
+Everything new lives in `plugins\modmee_garments`: `library\lucia|jason\<name>` (saved garments), `reference` (game files you set up), `live` (copies bound while the game runs), `jobs` (scratch, cleaned when Custom clothing next opens) and `trash` (deleted garments, restorable). The converter is `plugins\modmee_core\modmee_garment.exe`, beside a list of spare host slots, `additem-hosts.txt`. To remove the feature's data, close the game and delete `modmee_garments`.
+
+**Install the complete Universal package**, all from the same build: `plugins\modmee.asi`, `plugins\modmee_core\modmee_core.dll` (it holds Custom clothing), `plugins\modmee_core\modmee_garment.exe` and `plugins\modmee_core\additem-hosts.txt`. `character.bin` and the shipped data files come with the same package. Without `modmee_garment.exe` the studio opens but says the converter is missing.
+
+## Limits and live checks still needed
+
+- **Little tested in the game.** In a test of 0.42.0 with VISE 0.9.5 a shirt, a backpack and a denim jacket went on Lucia and stayed on, and the jacket kept its size and shape from 19 m away. Everything else was checked offline: synthetic fixtures, the real F5 rows on a Windows panel and a replay of the F5 pages with the real converter.
+- **Wrong colours in the game.** All three garments showed the wrong colours in that test: the blue jacket was black, the grey and orange backpack plain yellow. The kit marks its regions as Vice City Studio does for garments that tell their materials by vertex, but the game did not take Modmee's colours for an imported piece. The F5 preview shows the colours as they are meant to be.
+- **Hanging sleeves do not follow the arms.** Without bones, a jacket or hoodie whose arms hang straight down in the file keeps its sleeves beside the body. In that test the jacket's sleeves hung next to the arms, the upper arms were bare, and skin showed through at the chest. 0.41.2 places the same file the same way. In our offline checks a file with a skeleton Modmee recognises puts its sleeves on the arms.
+- The carrier's own textures (folds, seams) still shade the garment, sampled from one plain patch. Normal and roughness maps are not imported.
+- The garment follows the body but does not simulate cloth. Fits can clip in motion. Very loose or long garments, capes and skirts work best with bones.
+- Wearing requires Layered fit, free roam and an available host slot. Only one garment per wardrobe place can be worn. A piece added in one session must be worn again (from Custom clothing or My imports) after the game restarts.
+- File paths with characters outside the system code page are passed as UTF-8 to the converter and the additem path. Other paths have not been tested on Windows.
+
+## Offline checks
+
+See [REBUILD.md](REBUILD.md#garment-studio) for the exact commands, the Windows panel mode and the package checks.
